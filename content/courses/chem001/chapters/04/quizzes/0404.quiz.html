@@ -2,126 +2,290 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Exploring Limiting Reactant and Percent Yield</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 4 – Lesson 4 Quiz: Molecular Formulas from Empirical Formulas</title>
 
 <style>
-/* SAME STYLE AS TEMPLATE */
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #e8f9f1, #f7faff);
-  margin: 0;
-  padding: 40px 20px;
-  color: #222;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-}
-.quiz-container {
-  background: #ffffff;
-  border-radius: 18px;
-  padding: 40px 50px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
-  width: 95%;
-  max-width: 850px;
-  text-align: center;
-}
-h2 { color: #136f63; margin-bottom: 25px; }
-.progress-wrapper { background:#e9f5ef; border-radius:8px; height:14px; width:100%; margin-bottom:25px; overflow:hidden;}
-.progress-bar { height:100%; background:linear-gradient(to right,#136f63,#2b7de9); width:0%; transition:width 0.4s;}
-.progress-text { text-align:right; font-size:0.95em; color:#174ea6; margin-bottom:10px; font-weight:600;}
-.question { font-size:1.3em; font-weight:600; color:#174ea6; margin-bottom:20px;}
-.choices { display:flex; flex-direction:column; gap:12px; margin-bottom:20px;}
-.choice { background:#e8ecf8; border:none; border-radius:10px; padding:14px; cursor:pointer; text-align:left;}
-.choice:hover { background:#d3dbf8; transform:translateY(-2px);}
-.choice.correct {background: #2b7de9;color: #fff;}
-.choice.incorrect {background: #e57373;color: #fff;}
-.explanation { background:#eef3ff; border-radius:10px; padding:14px; text-align:left; margin-bottom:20px; display:none;}
-.next-btn { background:#136f63; color:#fff; border:none; padding:12px 26px; border-radius:10px; cursor:pointer;}
-.result { font-size:1.4em; font-weight:bold; color:#174ea6;}
-.stars { font-size:2.5em; margin-top:10px;}
-.quiz-nav { margin-top:25px; display:flex; justify-content:center; gap:10px;}
-.quiz-btn { background:#e8ecf8; border:none; border-radius:8px; padding:10px 20px; cursor:pointer;}
-.quiz-btn.primary { background:#136f63; color:#fff;}
-@media (max-width: 600px) {
-    .quiz-container { padding: 25px; }
-    .question { font-size: 1.1em; }
-    .stars { font-size: 2em; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
   }
 
-.diagram-box {margin: 12px 0 20px; background: #f7fbff; border: 1px dashed #d8e9ff; padding: 10px; border-radius: 8px; }
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
 
-svg {
-  width: 100%;
-  max-width: 600px;
-  margin: auto;
-  display: block;
-}
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
 </style>
 </head>
 
 <body>
 
 <div class="quiz-container">
+  <h2>Lesson 4 Quiz – Molecular Formulas from Empirical Formulas</h2>
 
-<h2>Chapter 5 Assessment: Rotational Motion and Gravitation</h2>
+  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 10</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
 
-<div class="progress-text" id="progressText"></div>
-<div class="progress-wrapper">
-<div id="progressBar" class="progress-bar"></div>
-</div>
-
-<div id="quizBox"></div>
-
-<button id="nextBtn" class="next-btn" style="display:none;">Next</button>
-
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
 </div>
 
 <script>
+/* ============================
+     QUIZ DATA
+============================= */
 
 const quizData = [
-
-{q:"What is a limiting reactant?",c:["The reactant with the greatest mass","The reactant that remains after the reaction","The reactant consumed completely first","The product formed in the smallest amount"],a:2,e:"The limiting reactant is consumed first and determines the maximum amount of product that can be formed."},
-
-{q:"What is an excess reactant?",c:["The reactant consumed first","The reactant remaining after the reaction stops","The reactant with the smallest coefficient","The product formed in excess"],a:1,e:"The excess reactant remains after the limiting reactant has been completely consumed."},
-
-{q:"Which substance determines the maximum amount of product that can be formed?",c:["Excess reactant","Catalyst","Limiting reactant","Product"],a:2,e:"The limiting reactant controls how much product can be produced."},
-
-{q:"What is theoretical yield?",c:["The amount of product actually collected","The maximum amount of product predicted by stoichiometry","The amount of excess reactant remaining","The percentage of product recovered"],a:1,e:"Theoretical yield is the maximum possible product calculated from the balanced equation."},
-
-{q:"What is actual yield?",c:["The maximum possible product","The amount of product actually obtained","The amount of reactant consumed","The percentage of product formed"],a:1,e:"Actual yield is the amount of product obtained from the experiment or process."},
-
-{q:"Which yield is usually larger?",c:["Actual yield","Theoretical yield","They are always equal","Cannot be determined"],a:1,e:"Actual yield is usually less than theoretical yield because of losses and inefficiencies."},
-
-{q:"Percent yield is a measure of:",c:["Reaction speed","Reaction efficiency","Reaction temperature","Reaction type"],a:1,e:"Percent yield indicates how efficiently a reaction produces the desired product."},
-
-{q:"Which formula is used to calculate percent yield?",c:["(Theoretical Yield ÷ Actual Yield) × 100","(Actual Yield ÷ Theoretical Yield) × 100","Actual Yield − Theoretical Yield","Actual Yield + Theoretical Yield"],a:1,e:"Percent yield compares the actual yield to the theoretical yield."},
-
-{q:"A reaction has an actual yield of 45 g and a theoretical yield of 50 g. What is the percent yield?",c:["80%","85%","90%","95%"],a:2,e:"(45 ÷ 50) × 100 = 90%."},
-
-{q:"A reaction has a theoretical yield of 120 g and an actual yield of 96 g. What is the percent yield?",c:["75%","80%","85%","90%"],a:1,e:"(96 ÷ 120) × 100 = 80%."},
-
-{q:"Why is actual yield usually less than theoretical yield?",c:["Matter is destroyed","Products are often lost and reactions may be incomplete","The balanced equation is incorrect","Reactants disappear"],a:1,e:"Product losses and incomplete reactions reduce actual yield."},
-
-{q:"In the reaction N₂ + 3H₂ → 2NH₃, if 2.0 mol N₂ and 4.0 mol H₂ are available, which is the limiting reactant?",c:["N₂","H₂","NH₃","Neither"],a:1,e:"4.0 mol H₂ can produce only 2.67 mol NH₃, making H₂ the limiting reactant."},
-
-{q:"In the reaction N₂ + 3H₂ → 2NH₃, if 2.0 mol N₂ and 10.0 mol H₂ are available, which is the limiting reactant?",c:["N₂","H₂","NH₃","Neither"],a:0,e:"2.0 mol N₂ requires only 6.0 mol H₂, so nitrogen is limiting."},
-
-{q:"What is the best way to identify a limiting reactant?",c:["Choose the reactant with the smallest mass","Choose the reactant with the smallest coefficient","Calculate the amount of product each reactant can produce","Choose the reactant with the smallest molar mass"],a:2,e:"The limiting reactant is the one that produces the smaller amount of product."},
-
-{q:"Which statement is TRUE regarding limiting reactants?",c:["The reactant with the smallest mass is always limiting","The reactant with the smallest coefficient is always limiting","The limiting reactant depends on stoichiometric ratios","The excess reactant determines product yield"],a:2,e:"The limiting reactant is determined using stoichiometric relationships, not simply the amount present."},
-
-{q:"A reaction has a percent yield of 100%. What does this mean?",c:["The reaction did not occur","Actual yield equals theoretical yield","No reactants were consumed","The reaction was very slow"],a:1,e:"A 100% yield means the actual yield matched the theoretical prediction."},
-
-{q:"Can percent yield be greater than 100%?",c:["Never","Always","Sometimes due to impurities or measurement errors","Only for decomposition reactions"],a:2,e:"Impurities or measurement errors can make the measured product mass appear greater than expected."},
-
-{q:"Which industrial goal is directly related to maximizing percent yield?",c:["Increasing waste","Reducing product quality","Improving production efficiency","Increasing reaction temperature only"],a:2,e:"Higher percent yields mean more efficient use of resources and lower waste."},
-
-{q:"A chemist calculates a theoretical yield of 75 g and obtains 60 g experimentally. What is the percent yield?",c:["70%","75%","80%","85%"],a:2,e:"(60 ÷ 75) × 100 = 80%."},
-
-{q:"Which statement best summarizes the relationship among limiting reactant, theoretical yield, and percent yield?",c:["Limiting reactants determine theoretical yield, while percent yield measures how closely actual results match it","Percent yield determines the limiting reactant","Theoretical yield determines reaction type","Actual yield determines the balanced equation"],a:0,e:"The limiting reactant sets the maximum product possible, and percent yield measures how efficiently that amount was obtained."}
-
+  {
+    "q": "What does a molecular formula show?",
+    "c": [
+      "The actual number of atoms of each element in one molecule",
+      "The simplest whole-number ratio only",
+      "The mass of any sample of the compound",
+      "The arrangement of every bond in the molecule"
+    ],
+    a: 0,
+    "e": "A molecular formula gives the actual number of atoms of each element in one molecule. It does not by itself show how the atoms are connected."
+  },
+  {
+    "q": "Which relationship is correct for a molecular compound?",
+    "c": [
+      "Its molecular subscripts can be unrelated to its empirical subscripts.",
+      "Every molecular subscript is the same positive whole-number multiple of the corresponding empirical subscript.",
+      "Its molecular formula must always differ from its empirical formula.",
+      "Its molecular subscripts are always half the empirical subscripts."
+    ],
+    a: 1,
+    "e": "The molecular formula is a common positive whole-number multiple of the empirical formula; that multiplier may be 1."
+  },
+  {
+    "q": "Using C = 12.01, H = 1.01, and O = 16.00 g/mol, what is the empirical-formula molar mass of CH₂O?",
+    "c": [
+      "29.02 g/mol",
+      "30.02 g/mol",
+      "30.03 g/mol",
+      "44.02 g/mol"
+    ],
+    a: 2,
+    "e": "Add all contributions: 12.01 + 2(1.01) + 16.00 = 30.03 g/mol."
+  },
+  {
+    "q": "A compound has empirical formula CH₂O and a molar mass of 60.06 g/mol. If the empirical-formula molar mass is 30.03 g/mol, what is its molecular formula?",
+    "c": [
+      "CH₂O",
+      "CH₄O",
+      "C₂H₂O₂",
+      "C₂H₄O₂"
+    ],
+    a: 3,
+    "e": "The multiplier is 60.06 ÷ 30.03 = 2. Multiply every subscript in CH₂O by 2 to obtain C₂H₄O₂."
+  },
+  {
+    "q": "If a compound’s molecular molar mass equals its empirical-formula molar mass, what is true?",
+    "c": [
+      "The molecular formula and empirical formula are the same.",
+      "The multiplier is zero.",
+      "The empirical formula must be incorrect.",
+      "The molecular formula must contain twice as many atoms."
+    ],
+    a: 0,
+    "e": "The multiplier n is 1, so the empirical and molecular formulas have the same subscripts."
+  },
+  {
+    "q": "A compound has empirical formula HO and molecular molar mass 34.02 g/mol. Use H = 1.01 and O = 16.00 g/mol. What is its molecular formula?",
+    "c": [
+      "H₂O",
+      "H₂O₂",
+      "HO",
+      "H₃O₂"
+    ],
+    a: 1,
+    "e": "The empirical-formula molar mass is 17.01 g/mol. The multiplier is 34.02 ÷ 17.01 = 2, giving H₂O₂."
+  },
+  {
+    "q": "A student divides a precise measured molar mass by an empirical-formula molar mass and obtains 2.47. What is the best response?",
+    "c": [
+      "Use 2.47 as a formula subscript.",
+      "Round to 2 without checking.",
+      "Recheck the empirical formula, measurements, units, and arithmetic.",
+      "Round to 3 without checking."
+    ],
+    a: 2,
+    "e": "The multiplier must be a positive whole number. A value far from an integer relative to the measurement uncertainty calls for checking the data and calculations."
+  },
+  {
+    "q": "Which statement about a molecular formula is correct?",
+    "c": [
+      "It always identifies a unique molecular structure.",
+      "It can be determined from percent composition alone in every case.",
+      "It gives the formula of every ionic crystal as a discrete molecule.",
+      "It can be shared by compounds with different atom connections."
+    ],
+    a: 3,
+    "e": "Structural isomers can share a molecular formula but differ in how their atoms are connected; further evidence is needed to establish structure."
+  },
+  {
+    "q": "A compound contains only carbon and hydrogen: 85.60% C and 14.40% H by mass. Its molar mass is 56.12 g/mol. Use C = 12.01 and H = 1.01 g/mol. What is its molecular formula?",
+    "c": [
+      "CH₂",
+      "C₂H₄",
+      "C₄H₈",
+      "C₄H₄"
+    ],
+    a: 2,
+    "e": "For 100 g, the mole ratio C : H is approximately 7.13 : 14.26, or 1 : 2. CH₂ has mass 14.03 g/mol; 56.12 ÷ 14.03 = 4, so the formula is C₄H₈."
+  },
+  {
+    "q": "A compound has empirical formula C₂H₅ and molecular molar mass 58.14 g/mol. Using C = 12.01 and H = 1.01 g/mol, which formula fits and reduces to the given empirical formula?",
+    "c": [
+      "C₄H₁₀",
+      "C₂H₁₀",
+      "C₂H₅",
+      "C₄H₅"
+    ],
+    a: 0,
+    "e": "The empirical-formula mass is 2(12.01) + 5(1.01) = 29.07 g/mol. The multiplier is 58.14 ÷ 29.07 = 2, giving C₄H₁₀; its subscripts reduce to 2 : 5."
+  }
 ];
 
 let current = 0, score = 0, selected = null, showingExplanation = false;
@@ -135,9 +299,8 @@ function showQuestion() {
   updateProgress();
   quizBox.innerHTML = `
     <div class='question'>${q.q}</div>
-	${q.svg || ""}
     <div class='choices'></div>
-    <div class='explanation' id='explanationBox'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
   `;
   const choicesContainer = quizBox.querySelector(".choices");
   q.c.forEach((choice, i) => {
@@ -154,27 +317,20 @@ function showQuestion() {
 
 function selectChoice(i) {
   if (showingExplanation) return;
-
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
   const q = quizData[current];
-  const buttons = document.querySelectorAll(".choice");
   const expBox = document.getElementById("explanationBox");
   const correct = i === q.a;
 
   if (correct) score++;
 
-  buttons.forEach((btn, idx) => {
-    btn.disabled = true;
-
-    if (idx === q.a) {
-      btn.classList.add("correct");
-    }
-
-    if (idx === i && idx !== q.a) {
-      btn.classList.add("incorrect");
-    }
-  });
-
-  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br>${q.e}`;
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
   expBox.style.display = "block";
   nextBtn.style.display = "inline-block";
   showingExplanation = true;
@@ -211,7 +367,7 @@ function showResult() {
   quizBox.innerHTML = `
     <div class='stars'>${getStarRating(percent)}</div>
     <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
-    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Saving progress...</p>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
     <div class='quiz-nav'>
       <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
       <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
@@ -233,8 +389,8 @@ function showResult() {
     const nextLessonBtn = document.getElementById("nextLessonBtn");
 
     if (status) status.textContent = passed
-      ? "Progress sent. You may proceed after it is saved."
-      : "Attempt recorded. Retake the quiz to unlock the next lesson.";
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
 
     if (backBtn) backBtn.disabled = false;
     if (retryBtn) retryBtn.disabled = false;
@@ -258,6 +414,7 @@ function retryQuiz() {
 }
 
 showQuestion();
+
 </script>
 </body>
 </html>
