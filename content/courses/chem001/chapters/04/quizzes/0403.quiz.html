@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Chapter 4 – Lesson 2 Quiz: Percent Composition of Compounds</title>
+<title>Chapter 4 – Lesson 3 Quiz: Empirical Formulas from Composition Data</title>
 
 <style>
   body {
@@ -160,7 +160,7 @@
 <body>
 
 <div class="quiz-container">
-  <h2>Lesson 2 Quiz – Percent Composition of Compounds</h2>
+  <h2>Lesson 3 Quiz – Empirical Formulas from Composition Data</h2>
 
   <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
   <div id="progressText" class="progress-text">Question 1 of 10</div>
@@ -177,114 +177,114 @@
 
 const quizData = [
   {
-    "q": "What does the percent composition by mass of an element in a compound describe?",
+    "q": "What does an empirical formula represent?",
     "c": [
-      "The percentage of the compound’s mass contributed by that element",
-      "The percentage of atoms that are that element",
-      "The mass of one atom in grams",
-      "The number of moles in 100 mL"
+      "The simplest whole-number ratio of atoms of each element",
+      "The exact number of atoms in every molecule",
+      "The arrangement of bonds in a molecule",
+      "The mass of one mole of a compound"
     ],
     a: 0,
-    "e": "Percent composition by mass compares the mass contributed by an element with the total mass of the compound."
+    "e": "An empirical formula expresses the simplest whole-number ratio of the elements, not necessarily the molecular atom count or structure."
   },
   {
-    "q": "A 40.0 g sample of a compound contains 12.0 g of carbon. What is the percent composition by mass of carbon?",
+    "q": "What is the empirical formula of C₄H₈O₄?",
     "c": [
-      "12.0%",
-      "30.0%",
-      "40.0%",
-      "75.0%"
+      "C₂H₄O₂",
+      "CH₂O",
+      "CHO",
+      "C₄H₈O₄"
     ],
     a: 1,
-    "e": "(12.0 g ÷ 40.0 g) × 100 = 30.0%."
+    "e": "Divide all subscripts by 4: 4 : 8 : 4 becomes 1 : 2 : 1, so the empirical formula is CH₂O."
   },
   {
-    "q": "For a pure compound, what should the mass percentages of all its elements add up to, allowing for rounding?",
+    "q": "A compound contains 0.30 mol of A atoms and 0.60 mol of B atoms. What is its empirical formula?",
     "c": [
-      "10%",
-      "50%",
-      "100%",
-      "The compound’s molar mass"
+      "A₂B",
+      "AB",
+      "AB₂",
+      "A₂B₄"
     ],
     a: 2,
-    "e": "All elemental masses together make up the compound’s total mass, so their percentages total approximately 100%."
+    "e": "Divide both mole amounts by 0.30 mol. The ratio A : B is 1 : 2, giving AB₂."
   },
   {
-    "q": "Using an atomic mass of O = 16.00 g/mol, what mass of oxygen is present in one mole of CO₂?",
+    "q": "Why are elemental masses converted to moles when determining an empirical formula?",
     "c": [
-      "16.00 g",
-      "28.01 g",
-      "32.00 g",
-      "44.01 g"
-    ],
-    a: 2,
-    "e": "Each formula unit has two oxygen atoms. One mole of CO₂ therefore contains 2 × 16.00 = 32.00 g of oxygen."
-  },
-  {
-    "q": "Using H = 1.01 g/mol and O = 16.00 g/mol, what is the percent by mass of oxygen in H₂O?",
-    "c": [
-      "11.21%",
-      "50.00%",
-      "88.79%",
-      "94.06%"
-    ],
-    a: 2,
-    "e": "Molar mass of H₂O = 2(1.01) + 16.00 = 18.02 g/mol. Oxygen is (16.00 ÷ 18.02) × 100 = 88.79%."
-  },
-  {
-    "q": "A compound contains 40.0% calcium, 12.0% carbon, and 48.0% oxygen by mass. Which element contributes the greatest mass?",
-    "c": [
-      "Calcium",
-      "Carbon",
-      "Oxygen",
-      "All contribute equally"
-    ],
-    a: 2,
-    "e": "Oxygen contributes 48.0% of the mass, the largest of the three percentages."
-  },
-  {
-    "q": "A compound is 25.0% nitrogen by mass. How much nitrogen is in an 80.0 g sample?",
-    "c": [
-      "3.20 g",
-      "20.0 g",
-      "25.0 g",
-      "55.0 g"
-    ],
-    a: 1,
-    "e": "Nitrogen mass = 0.250 × 80.0 g = 20.0 g."
-  },
-  {
-    "q": "Using Mg = 24.31, O = 16.00, and H = 1.01 g/mol, what is the percent by mass of oxygen in Mg(OH)₂?",
-    "c": [
-      "27.43%",
-      "32.00%",
-      "41.68%",
-      "54.86%"
+      "Moles make all elements have the same mass.",
+      "Mass percentages always equal atom percentages.",
+      "Moles determine the compound’s molecular structure.",
+      "Mole amounts compare numbers of atoms despite different atomic masses."
     ],
     a: 3,
-    "e": "Molar mass = 24.31 + 2(16.00 + 1.01) = 58.33 g/mol. Oxygen contributes 32.00 g, so its percentage is (32.00 ÷ 58.33) × 100 = 54.86%."
+    "e": "The empirical formula is based on an atom ratio. Moles compare numbers of atoms, while equal masses of different elements generally contain different numbers of atoms."
   },
   {
-    "q": "A hypothetical compound XY₃ has atomic masses X = 40.0 g/mol and Y = 16.0 g/mol. What is its percent by mass of Y?",
+    "q": "A compound contains only C and O and is 27.29% C and 72.71% O by mass. Using C = 12.01 and O = 16.00 g/mol, what is its empirical formula?",
     "c": [
-      "18.18%",
-      "40.00%",
-      "45.45%",
-      "54.55%"
-    ],
-    a: 3,
-    "e": "Three Y atoms contribute 3(16.0) = 48.0 g per mole; the molar mass is 40.0 + 48.0 = 88.0 g/mol. Thus, (48.0 ÷ 88.0) × 100 = 54.55%."
-  },
-  {
-    "q": "A 50.0 g sample contains 16.0 g of sulfur and 24.0 g of oxygen; the rest is another element. What percent by mass is the other element?",
-    "c": [
-      "10.0%",
-      "20.0%",
-      "32.0%",
-      "48.0%"
+      "CO",
+      "CO₂",
+      "C₂O",
+      "C₂O₃"
     ],
     a: 1,
-    "e": "The remaining mass is 50.0 − 16.0 − 24.0 = 10.0 g. Its mass percentage is (10.0 ÷ 50.0) × 100 = 20.0%."
+    "e": "For 100 g, C: 27.29 ÷ 12.01 ≈ 2.272 mol; O: 72.71 ÷ 16.00 ≈ 4.544 mol. Dividing by 2.272 gives 1 : 2, or CO₂."
+  },
+  {
+    "q": "A compound contains 7.29 g Mg and 4.80 g O. Using Mg = 24.3 and O = 16.0 g/mol, what is its empirical formula?",
+    "c": [
+      "MgO",
+      "Mg₂O",
+      "MgO₂",
+      "Mg₂O₃"
+    ],
+    a: 0,
+    "e": "Mg: 7.29 ÷ 24.3 = 0.300 mol; O: 4.80 ÷ 16.0 = 0.300 mol. The 1 : 1 ratio gives MgO."
+  },
+  {
+    "q": "A normalized mole ratio for A : B is 1.00 : 1.50. What is the correct next step?",
+    "c": [
+      "Round only 1.50 to 2.",
+      "Write AB₁.₅.",
+      "Multiply only the B ratio by 2.",
+      "Multiply both ratios by 2."
+    ],
+    a: 3,
+    "e": "Multiplying both terms by 2 preserves the ratio and gives 2 : 3, or A₂B₃."
+  },
+  {
+    "q": "Which statement about empirical and molecular formulas is correct?",
+    "c": [
+      "An empirical formula always identifies one molecular structure.",
+      "They must have different subscripts.",
+      "They can be identical, and different molecules can share an empirical formula.",
+      "An empirical formula always gives the actual number of atoms in a molecule."
+    ],
+    a: 2,
+    "e": "A molecular formula can already be in the simplest ratio, and multiple molecular formulas may reduce to the same empirical formula."
+  },
+  {
+    "q": "An oxide contains only Fe and O: 69.94% Fe and 30.06% O by mass. Using Fe = 55.85 and O = 16.00 g/mol, what is the empirical formula?",
+    "c": [
+      "FeO",
+      "Fe₂O₃",
+      "FeO₂",
+      "Fe₃O₂"
+    ],
+    a: 1,
+    "e": "In 100 g, Fe ≈ 1.252 mol and O ≈ 1.879 mol. The normalized ratio is about 1 : 1.5; multiplying both by 2 gives Fe₂O₃."
+  },
+  {
+    "q": "A compound contains only C, H, and O. In a 100.0 g sample there are 52.14 g C, 13.13 g H, and 34.73 g O. Using C = 12.01, H = 1.01, and O = 16.00 g/mol, what is its empirical formula?",
+    "c": [
+      "CH₃O",
+      "C₂H₄O",
+      "C₂H₆O",
+      "C₃H₆O₂"
+    ],
+    a: 2,
+    "e": "The mole amounts are approximately C 4.34, H 13.0, and O 2.17. Divide by 2.17 to get approximately 2 : 6 : 1, or C₂H₆O."
   }
 ];
 
