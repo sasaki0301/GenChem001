@@ -2,126 +2,290 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Types of Chemical Reactions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 4 – Lesson 2 Quiz: Percent Composition of Compounds</title>
 
 <style>
-/* SAME STYLE AS TEMPLATE */
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #e8f9f1, #f7faff);
-  margin: 0;
-  padding: 40px 20px;
-  color: #222;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-}
-.quiz-container {
-  background: #ffffff;
-  border-radius: 18px;
-  padding: 40px 50px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
-  width: 95%;
-  max-width: 850px;
-  text-align: center;
-}
-h2 { color: #136f63; margin-bottom: 25px; }
-.progress-wrapper { background:#e9f5ef; border-radius:8px; height:14px; width:100%; margin-bottom:25px; overflow:hidden;}
-.progress-bar { height:100%; background:linear-gradient(to right,#136f63,#2b7de9); width:0%; transition:width 0.4s;}
-.progress-text { text-align:right; font-size:0.95em; color:#174ea6; margin-bottom:10px; font-weight:600;}
-.question { font-size:1.3em; font-weight:600; color:#174ea6; margin-bottom:20px;}
-.choices { display:flex; flex-direction:column; gap:12px; margin-bottom:20px;}
-.choice { background:#e8ecf8; border:none; border-radius:10px; padding:14px; cursor:pointer; text-align:left;}
-.choice:hover { background:#d3dbf8; transform:translateY(-2px);}
-.choice.correct {background: #2b7de9;color: #fff;}
-.choice.incorrect {background: #e57373;color: #fff;}
-.explanation { background:#eef3ff; border-radius:10px; padding:14px; text-align:left; margin-bottom:20px; display:none;}
-.next-btn { background:#136f63; color:#fff; border:none; padding:12px 26px; border-radius:10px; cursor:pointer;}
-.result { font-size:1.4em; font-weight:bold; color:#174ea6;}
-.stars { font-size:2.5em; margin-top:10px;}
-.quiz-nav { margin-top:25px; display:flex; justify-content:center; gap:10px;}
-.quiz-btn { background:#e8ecf8; border:none; border-radius:8px; padding:10px 20px; cursor:pointer;}
-.quiz-btn.primary { background:#136f63; color:#fff;}
-@media (max-width: 600px) {
-    .quiz-container { padding: 25px; }
-    .question { font-size: 1.1em; }
-    .stars { font-size: 2em; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
   }
 
-.diagram-box {margin: 12px 0 20px; background: #f7fbff; border: 1px dashed #d8e9ff; padding: 10px; border-radius: 8px; }
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
 
-svg {
-  width: 100%;
-  max-width: 600px;
-  margin: auto;
-  display: block;
-}
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
 </style>
 </head>
 
 <body>
 
 <div class="quiz-container">
+  <h2>Lesson 2 Quiz – Percent Composition of Compounds</h2>
 
-<h2>Types of Chemical Reactions - Quiz</h2>
+  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 10</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
 
-<div class="progress-text" id="progressText"></div>
-<div class="progress-wrapper">
-<div id="progressBar" class="progress-bar"></div>
-</div>
-
-<div id="quizBox"></div>
-
-<button id="nextBtn" class="next-btn" style="display:none;">Next</button>
-
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
 </div>
 
 <script>
+/* ============================
+     QUIZ DATA
+============================= */
 
 const quizData = [
-
-{q:"Which reaction type follows the general pattern A + B → AB?",c:["Decomposition","Single Replacement","Synthesis","Combustion"],a:2,e:"Synthesis reactions combine two or more substances into a single product."},
-
-{q:"Which reaction type follows the general pattern AB → A + B?",c:["Combustion","Decomposition","Double Replacement","Synthesis"],a:1,e:"Decomposition reactions break a compound into simpler substances."},
-
-{q:"Which reaction type follows the pattern A + BC → AC + B?",c:["Single Replacement","Double Replacement","Synthesis","Combustion"],a:0,e:"A single replacement reaction occurs when one element replaces another in a compound."},
-
-{q:"Which reaction type follows the pattern AB + CD → AD + CB?",c:["Combustion","Single Replacement","Double Replacement","Synthesis"],a:2,e:"Double replacement reactions involve the exchange of ions between compounds."},
-
-{q:"What is always a reactant in a combustion reaction?",c:["Hydrogen","Nitrogen","Oxygen","Carbon dioxide"],a:2,e:"Combustion reactions require oxygen gas (O₂)."},
-
-{q:"Identify the reaction type: 2Na + Cl₂ → 2NaCl",c:["Combustion","Synthesis","Single Replacement","Decomposition"],a:1,e:"Two reactants combine to form one product."},
-
-{q:"Identify the reaction type: 2HgO → 2Hg + O₂",c:["Synthesis","Combustion","Decomposition","Double Replacement"],a:2,e:"One compound breaks into simpler substances."},
-
-{q:"Identify the reaction type: Zn + CuSO₄ → ZnSO₄ + Cu",c:["Double Replacement","Combustion","Single Replacement","Synthesis"],a:2,e:"Zinc replaces copper in the compound."},
-
-{q:"Identify the reaction type: AgNO₃ + NaCl → AgCl + NaNO₃",c:["Synthesis","Combustion","Single Replacement","Double Replacement"],a:3,e:"The ions exchange partners."},
-
-{q:"Identify the reaction type: CH₄ + 2O₂ → CO₂ + 2H₂O",c:["Combustion","Synthesis","Single Replacement","Double Replacement"],a:0,e:"Methane reacts with oxygen to produce carbon dioxide and water."},
-
-{q:"Which reaction type usually produces only one product?",c:["Double Replacement","Combustion","Synthesis","Decomposition"],a:2,e:"Synthesis reactions typically form a single product."},
-
-{q:"Which reaction type usually starts with only one reactant?",c:["Combustion","Single Replacement","Decomposition","Double Replacement"],a:2,e:"Decomposition reactions begin with a single compound."},
-
-{q:"In a single replacement reaction, whether a reaction occurs often depends on:",c:["Temperature only","Reactivity of the elements","Color of the compounds","Number of products"],a:1,e:"The replacing element must be more reactive than the element being replaced."},
-
-{q:"Which reaction type commonly occurs when two ionic compounds in solution are mixed?",c:["Combustion","Double Replacement","Synthesis","Decomposition"],a:1,e:"Double replacement reactions frequently occur in aqueous solutions."},
-
-{q:"Which reaction type is represented by photosynthesis?",c:["Decomposition","Combustion","Synthesis","Single Replacement"],a:2,e:"Photosynthesis combines simpler substances to form glucose."},
-
-{q:"Which reaction type is represented by the breakdown of hydrogen peroxide into water and oxygen?",c:["Combustion","Double Replacement","Synthesis","Decomposition"],a:3,e:"Hydrogen peroxide decomposes into simpler substances."},
-
-{q:"A hydrocarbon reacts completely with oxygen. The products are most likely:",c:["CO₂ and H₂O","CO and H₂","NaCl and H₂O","H₂O only"],a:0,e:"Complete combustion of hydrocarbons produces carbon dioxide and water."},
-
-{q:"Which reaction is an example of a single replacement reaction?",c:["2KClO₃ → 2KCl + 3O₂","Mg + 2HCl → MgCl₂ + H₂","H₂ + Cl₂ → 2HCl","AgNO₃ + NaCl → AgCl + NaNO₃"],a:1,e:"Magnesium replaces hydrogen in hydrochloric acid."},
-
-{q:"Which reaction is an example of a double replacement reaction?",c:["Zn + CuSO₄ → ZnSO₄ + Cu","2Na + Cl₂ → 2NaCl","BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl","2H₂O → 2H₂ + O₂"],a:2,e:"The ions exchange partners, forming new compounds."},
-
-{q:"Why do chemists classify reactions into types?",c:["To determine atomic masses","To predict products and understand reaction patterns","To calculate molar masses","To balance equations automatically"],a:1,e:"Recognizing reaction patterns helps predict products and understand chemical behavior."}
-
+  {
+    "q": "What does the percent composition by mass of an element in a compound describe?",
+    "c": [
+      "The percentage of the compound’s mass contributed by that element",
+      "The percentage of atoms that are that element",
+      "The mass of one atom in grams",
+      "The number of moles in 100 mL"
+    ],
+    "a": 0,
+    "e": "Percent composition by mass compares the mass contributed by an element with the total mass of the compound."
+  },
+  {
+    "q": "A 40.0 g sample of a compound contains 12.0 g of carbon. What is the percent composition by mass of carbon?",
+    "c": [
+      "12.0%",
+      "30.0%",
+      "40.0%",
+      "75.0%"
+    ],
+    "a": 1,
+    "e": "(12.0 g ÷ 40.0 g) × 100 = 30.0%."
+  },
+  {
+    "q": "For a pure compound, what should the mass percentages of all its elements add up to, allowing for rounding?",
+    "c": [
+      "10%",
+      "50%",
+      "100%",
+      "The compound’s molar mass"
+    ],
+    "a": 2,
+    "e": "All elemental masses together make up the compound’s total mass, so their percentages total approximately 100%."
+  },
+  {
+    "q": "Using an atomic mass of O = 16.00 g/mol, what mass of oxygen is present in one mole of CO₂?",
+    "c": [
+      "16.00 g",
+      "28.01 g",
+      "32.00 g",
+      "44.01 g"
+    ],
+    "a": 2,
+    "e": "Each formula unit has two oxygen atoms. One mole of CO₂ therefore contains 2 × 16.00 = 32.00 g of oxygen."
+  },
+  {
+    "q": "Using H = 1.01 g/mol and O = 16.00 g/mol, what is the percent by mass of oxygen in H₂O?",
+    "c": [
+      "11.21%",
+      "50.00%",
+      "88.79%",
+      "94.06%"
+    ],
+    "a": 2,
+    "e": "Molar mass of H₂O = 2(1.01) + 16.00 = 18.02 g/mol. Oxygen is (16.00 ÷ 18.02) × 100 = 88.79%."
+  },
+  {
+    "q": "A compound contains 40.0% calcium, 12.0% carbon, and 48.0% oxygen by mass. Which element contributes the greatest mass?",
+    "c": [
+      "Calcium",
+      "Carbon",
+      "Oxygen",
+      "All contribute equally"
+    ],
+    "a": 2,
+    "e": "Oxygen contributes 48.0% of the mass, the largest of the three percentages."
+  },
+  {
+    "q": "A compound is 25.0% nitrogen by mass. How much nitrogen is in an 80.0 g sample?",
+    "c": [
+      "3.20 g",
+      "20.0 g",
+      "25.0 g",
+      "55.0 g"
+    ],
+    "a": 1,
+    "e": "Nitrogen mass = 0.250 × 80.0 g = 20.0 g."
+  },
+  {
+    "q": "Using Mg = 24.31, O = 16.00, and H = 1.01 g/mol, what is the percent by mass of oxygen in Mg(OH)₂?",
+    "c": [
+      "27.43%",
+      "32.00%",
+      "41.68%",
+      "54.86%"
+    ],
+    "a": 3,
+    "e": "Molar mass = 24.31 + 2(16.00 + 1.01) = 58.33 g/mol. Oxygen contributes 32.00 g, so its percentage is (32.00 ÷ 58.33) × 100 = 54.86%."
+  },
+  {
+    "q": "A hypothetical compound XY₃ has atomic masses X = 40.0 g/mol and Y = 16.0 g/mol. What is its percent by mass of Y?",
+    "c": [
+      "18.18%",
+      "40.00%",
+      "45.45%",
+      "54.55%"
+    ],
+    "a": 3,
+    "e": "Three Y atoms contribute 3(16.0) = 48.0 g per mole; the molar mass is 40.0 + 48.0 = 88.0 g/mol. Thus, (48.0 ÷ 88.0) × 100 = 54.55%."
+  },
+  {
+    "q": "A 50.0 g sample contains 16.0 g of sulfur and 24.0 g of oxygen; the rest is another element. What percent by mass is the other element?",
+    "c": [
+      "10.0%",
+      "20.0%",
+      "32.0%",
+      "48.0%"
+    ],
+    "a": 1,
+    "e": "The remaining mass is 50.0 − 16.0 − 24.0 = 10.0 g. Its mass percentage is (10.0 ÷ 50.0) × 100 = 20.0%."
+  }
 ];
 
 let current = 0, score = 0, selected = null, showingExplanation = false;
@@ -135,9 +299,8 @@ function showQuestion() {
   updateProgress();
   quizBox.innerHTML = `
     <div class='question'>${q.q}</div>
-	${q.svg || ""}
     <div class='choices'></div>
-    <div class='explanation' id='explanationBox'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
   `;
   const choicesContainer = quizBox.querySelector(".choices");
   q.c.forEach((choice, i) => {
@@ -154,27 +317,20 @@ function showQuestion() {
 
 function selectChoice(i) {
   if (showingExplanation) return;
-
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
   const q = quizData[current];
-  const buttons = document.querySelectorAll(".choice");
   const expBox = document.getElementById("explanationBox");
   const correct = i === q.a;
 
   if (correct) score++;
 
-  buttons.forEach((btn, idx) => {
-    btn.disabled = true;
-
-    if (idx === q.a) {
-      btn.classList.add("correct");
-    }
-
-    if (idx === i && idx !== q.a) {
-      btn.classList.add("incorrect");
-    }
-  });
-
-  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br>${q.e}`;
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
   expBox.style.display = "block";
   nextBtn.style.display = "inline-block";
   showingExplanation = true;
@@ -211,7 +367,7 @@ function showResult() {
   quizBox.innerHTML = `
     <div class='stars'>${getStarRating(percent)}</div>
     <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
-    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Saving progress...</p>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
     <div class='quiz-nav'>
       <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
       <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
@@ -233,8 +389,8 @@ function showResult() {
     const nextLessonBtn = document.getElementById("nextLessonBtn");
 
     if (status) status.textContent = passed
-      ? "Progress sent. You may proceed after it is saved."
-      : "Attempt recorded. Retake the quiz to unlock the next lesson.";
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
 
     if (backBtn) backBtn.disabled = false;
     if (retryBtn) retryBtn.disabled = false;
@@ -258,6 +414,7 @@ function retryQuiz() {
 }
 
 showQuestion();
+
 </script>
 </body>
 </html>
