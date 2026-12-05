@@ -1,838 +1,801 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>Gas Laws</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>Gas Laws</h1>
-
-<div class="key-box">
-<strong>Real-World Scenario</strong><br><br>
-
-Why does a syringe become harder to push when the opening is blocked? Why does a balloon shrink when placed in a freezer? Why do vehicle tire pressures increase on hot days?
-
-These everyday observations are explained by gas laws. Gas laws describe the mathematical relationships among pressure, volume, temperature, and the amount of gas. Understanding these relationships allows scientists and engineers to predict gas behavior in laboratories, industrial systems, engines, refrigeration units, weather forecasting, and aerospace applications.
-</div>
-
-<div class="section">
-<h2>Learning Objectives</h2>
-
-<ul>
-<li>Explain the relationships among pressure, volume, temperature, and amount of gas.</li>
-<li>Apply Boyle's Law.</li>
-<li>Apply Charles's Law.</li>
-<li>Apply Gay-Lussac's Law.</li>
-<li>Apply Avogadro's Law.</li>
-<li>Solve gas law problems using appropriate formulas.</li>
-</ul>
-
-</div>
-
-<div class="section">
-<h2>The Four Variables of Gases</h2>
-
-<p>
-Gas behavior can be described using four major variables:
-</p>
-
-<table>
-<tr>
-<th>Variable</th>
-<th>Symbol</th>
-<th>Common Units</th>
-</tr>
-
-<tr>
-<td>Pressure</td>
-<td>P</td>
-<td>atm, kPa, mmHg</td>
-</tr>
-
-<tr>
-<td>Volume</td>
-<td>V</td>
-<td>L, mL</td>
-</tr>
-
-<tr>
-<td>Temperature</td>
-<td>T</td>
-<td>K (Kelvin)</td>
-</tr>
-
-<tr>
-<td>Amount of Gas</td>
-<td>n</td>
-<td>mol</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-Gas laws examine how one variable changes when another variable changes.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Temperature Must Be in Kelvin</h2>
-
-<p>
-All gas law calculations involving temperature must use the Kelvin scale.
-</p>
-
-<div class="formula">
-K = °C + 273.15
-</div>
-
-<div class="example-box">
-
-<h3>Examples</h3>
-
-<div class="formula">
-25°C = 298 K
-</div>
-
-<br>
-
-<div class="formula">
-0°C = 273 K
-</div>
-
-<br>
-
-<div class="formula">
-100°C = 373 K
-</div>
-
-</div>
-
-<div class="key-box">
-Never substitute Celsius values directly into gas law equations.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Boyle's Law</h2>
-
-<p>
-In 1662, Robert Boyle discovered that pressure and volume are inversely related when temperature and the amount of gas remain constant.
-</p>
-
-<div class="key-box">
-As volume decreases, pressure increases.
-<br><br>
-As volume increases, pressure decreases.
-</div>
-
-<div class="formula">
-P₁V₁ = P₂V₂
-</div>
-
-<table>
-<tr>
-<th>Variable Held Constant</th>
-<th>Relationship</th>
-</tr>
-
-<tr>
-<td>Temperature and moles</td>
-<td>Pressure ∝ 1/Volume</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Boyle's Law Example</h2>
-
-<div class="example-box">
-
-<p>
-A gas occupies 4.0 L at 1.5 atm. What volume will it occupy at 3.0 atm?
-</p>
-
-<p><strong>Given:</strong></p>
-
-<ul>
-<li>P₁ = 1.5 atm</li>
-<li>V₁ = 4.0 L</li>
-<li>P₂ = 3.0 atm</li>
-<li>V₂ = ?</li>
-</ul>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">P₁V₁</span>
-<span class="fraction-bottom">P₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">(1.5)(4.0)</span>
-<span class="fraction-bottom">3.0</span>
-</span>
-
-<span>= 2.0 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Charles's Law</h2>
-
-<p>
-Jacques Charles discovered that volume and temperature are directly proportional when pressure and the amount of gas remain constant.
-</p>
-
-<div class="key-box">
-As temperature increases, volume increases.
-<br><br>
-As temperature decreases, volume decreases.
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">V₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">V₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Charles's Law Example</h2>
-
-<div class="example-box">
-
-<p>
-A balloon occupies 3.0 L at 300 K. What volume will it occupy at 450 K?
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">V₁T₂</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">(3.0)(450)</span>
-<span class="fraction-bottom">300</span>
-</span>
-
-<span>= 4.5 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Gay-Lussac's Law</h2>
-
-<p>
-Joseph Gay-Lussac found that pressure and temperature are directly proportional when volume and the amount of gas remain constant.
-</p>
-
-<div class="key-box">
-As temperature increases, pressure increases.
-<br><br>
-As temperature decreases, pressure decreases.
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">P₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">P₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Gay-Lussac's Law Example</h2>
-
-<div class="example-box">
-
-<p>
-A gas has a pressure of 1.20 atm at 300 K. What pressure will it have at 450 K?
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>P₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">P₁T₂</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>P₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">(1.20)(450)</span>
-<span class="fraction-bottom">300</span>
-</span>
-
-<span>= 1.80 atm</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Avogadro's Law</h2>
-
-<p>
-Amedeo Avogadro proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of particles.
-</p>
-
-<div class="key-box">
-Volume is directly proportional to the number of moles.
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">V₁</span>
-<span class="fraction-bottom">n₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">V₂</span>
-<span class="fraction-bottom">n₂</span>
-</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Avogadro's Law Example</h2>
-
-<div class="example-box">
-
-<p>
-A gas occupies 5.0 L and contains 0.50 mol. What volume will it occupy if the amount increases to 1.50 mol?
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">V₁n₂</span>
-<span class="fraction-bottom">n₁</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">(5.0)(1.50)</span>
-<span class="fraction-bottom">0.50</span>
-</span>
-
-<span>= 15.0 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Summary of Gas Laws</h2>
-
-<table>
-<tr>
-<th>Gas Law</th>
-<th>Variables</th>
-<th>Relationship</th>
-</tr>
-
-<tr>
-<td>Boyle's Law</td>
-<td>Pressure and Volume</td>
-<td>Inverse</td>
-</tr>
-
-<tr>
-<td>Charles's Law</td>
-<td>Volume and Temperature</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Gay-Lussac's Law</td>
-<td>Pressure and Temperature</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Avogadro's Law</td>
-<td>Volume and Moles</td>
-<td>Direct</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Visualizing Gas Law Relationships</h2>
-
-<div class="key-box">
-
-<strong>Boyle's Law</strong><br>
-Pressure ↑ → Volume ↓
-
-<br><br>
-
-<strong>Charles's Law</strong><br>
-Temperature ↑ → Volume ↑
-
-<br><br>
-
-<strong>Gay-Lussac's Law</strong><br>
-Temperature ↑ → Pressure ↑
-
-<br><br>
-
-<strong>Avogadro's Law</strong><br>
-Moles ↑ → Volume ↑
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Media and Interactive Resources</h2>
-
-<div class="visual-box">
-
-<iframe
-height="450"
-src="https://www.youtube.com/embed/Hd7OoTLBZDA"
-title="Gas Laws Overview"
-allowfullscreen>
-</iframe>
-
-<p class="caption">
-Video: Understanding Boyle's, Charles's, Gay-Lussac's, and Avogadro's Laws
-</p>
-
-</div>
-
-<div class="visual-box">
-
-<iframe
-height="600"
-src="https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html">
-</iframe>
-
-<p class="caption">
-Interactive Simulation: Observe how pressure, volume, temperature, and amount affect gas behavior.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Common Mistakes</h2>
-
-<div class="key-box">
-
-<ul>
-<li>Using Celsius instead of Kelvin.</li>
-<li>Forgetting which variables remain constant.</li>
-<li>Confusing direct and inverse relationships.</li>
-<li>Substituting values into the wrong gas law formula.</li>
-<li>Failing to check units before calculations.</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Check Your Understanding</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> A gas occupies 8.0 L at 2.0 atm. What volume will it occupy at 4.0 atm?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-
-<div class="formula">
-V₂ = 4.0 L
-</div>
-
-Pressure doubles, so volume is reduced by half.
-
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> Why must Kelvin be used in gas law calculations?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas laws are based on absolute temperature. Using Celsius can produce incorrect results.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> According to Charles's Law, what happens to volume when temperature increases?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Volume increases because volume and temperature are directly proportional.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> According to Gay-Lussac's Law, what happens to pressure when temperature increases at constant volume?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Pressure increases because pressure and temperature are directly proportional.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> A gas occupies 6.0 L at 1.0 mol. What volume will it occupy at 2.0 mol?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-
-<div class="formula">
-V₂ = 12.0 L
-</div>
-
-Doubling the number of moles doubles the volume.
-
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> Which gas law explains why a balloon expands when heated?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Charles's Law
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Lesson Summary</h2>
-
-<ul>
-<li>Gas laws describe relationships among pressure, volume, temperature, and amount of gas.</li>
-<li>Boyle's Law relates pressure and volume inversely.</li>
-<li>Charles's Law relates volume and temperature directly.</li>
-<li>Gay-Lussac's Law relates pressure and temperature directly.</li>
-<li>Avogadro's Law relates volume and number of moles directly.</li>
-<li>Temperature must always be expressed in Kelvin for gas law calculations.</li>
-<li>Gas laws allow scientists and engineers to predict gas behavior in real-world systems.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Quiz →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 2: Variable-Charge Metals and Polyatomic Ions</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 2 · SAS #17</div>
+                <h1>Naming Ionic Compounds: Variable-Charge Metals and Polyatomic Ions</h1>
+                <p>
+                    FeCl₂ and FeCl₃ contain the same elements, yet they represent different compounds. How can their
+                    names distinguish them? What changes when an ion contains several atoms?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#metals">Variable charges</a
+                    ><a href="#polyatomic">Polyatomic ions</a><a href="#naming">Naming</a
+                    ><a href="#formulas">Formula writing</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>After this lesson, you should be able to:</p>
+                <ul>
+                    <li>Determine the charge of a variable-charge metal using overall electrical neutrality.</li>
+                    <li>
+                        Use Roman numerals to name ionic compounds containing metals with more than one common charge.
+                    </li>
+                    <li>
+                        Recognize, name, and use the charges of common polyatomic ions, including ammonium, nitrate,
+                        sulfate, carbonate, hydroxide, and phosphate.
+                    </li>
+                    <li>Name ionic compounds with variable-charge metals and polyatomic ions.</li>
+                    <li>
+                        Write and check neutral formulas from ionic names, including formulas requiring parentheses.
+                    </li>
+                </ul>
+                <div class="note">
+                    <strong>Connect to Lesson 1:</strong> The cation is named before the anion and the total charge in a
+                    neutral ionic formula is zero. Now we will use those ideas when the cation’s charge must be
+                    specified or when an ion is a group of atoms.
+                </div>
+            </section>
+            <section class="card" id="metals">
+                <h2>1. Metals with more than one charge</h2>
+                <p>
+                    Some metals form more than one common cation. Iron, for example, can form Fe²⁺ and Fe³⁺; copper can
+                    form Cu⁺ and Cu²⁺. A <strong>Roman numeral in parentheses</strong> after the metal name states the
+                    charge on each metal ion.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Ion</th>
+                                <th>Name</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Fe²⁺</td>
+                                <td>iron(II)</td>
+                                <td>FeCl₂: iron(II) chloride</td>
+                            </tr>
+                            <tr>
+                                <td>Fe³⁺</td>
+                                <td>iron(III)</td>
+                                <td>FeCl₃: iron(III) chloride</td>
+                            </tr>
+                            <tr>
+                                <td>Cu⁺</td>
+                                <td>copper(I)</td>
+                                <td>Cu₂O: copper(I) oxide</td>
+                            </tr>
+                            <tr>
+                                <td>Cu²⁺</td>
+                                <td>copper(II)</td>
+                                <td>CuO: copper(II) oxide</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Common fixed-charge metals in this course, such as sodium, calcium, and aluminum, do not normally
+                    need a Roman numeral in these names. Not all variable-charge metals are transition metals; the
+                    important question is whether the charge needs to be specified.
+                </p>
+                <div class="worked">
+                    <h3>Worked example · Fe₂O₃</h3>
+                    <ol>
+                        <li>Each oxide ion is O²⁻. Three oxide ions contribute 3(−2) = −6.</li>
+                        <li>The compound is neutral, so the two iron ions together contribute +6.</li>
+                        <li>Each iron ion is +6 ÷ 2 = +3, or Fe³⁺.</li>
+                        <li>Name the cation and anion: <strong>iron(III) oxide</strong>.</li>
+                    </ol>
+                </div>
+                <div class="note">
+                    <strong>Do not confuse charge with subscript.</strong> In Cu₂O, the subscript 2 counts copper ions
+                    in a formula unit. Oxide is 2−, so the two copper ions contribute +2 in total: each is 1+. The
+                    correct name is copper(I) oxide, not copper(II) oxide.
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>What is the name of FeCl₃? Each chloride ion is Cl⁻.</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Three Cl⁻ ions contribute −3, so the one iron ion is +3. The name is
+                            <strong>iron(III) chloride</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="polyatomic">
+                <h2>2. Meet the polyatomic ions</h2>
+                <p>
+                    A <strong>polyatomic ion</strong> is a group of bonded atoms with an overall charge. The whole group
+                    behaves as one ion in an ionic formula. Learn the formula, charge, and established name together.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Ion</th>
+                                <th>Name</th>
+                                <th>Charge</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>NH₄⁺</td>
+                                <td>ammonium</td>
+                                <td>1+</td>
+                            </tr>
+                            <tr>
+                                <td>NO₃⁻</td>
+                                <td>nitrate</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>NO₂⁻</td>
+                                <td>nitrite</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>OH⁻</td>
+                                <td>hydroxide</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>HCO₃⁻</td>
+                                <td>hydrogen carbonate (bicarbonate)</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>SO₄²⁻</td>
+                                <td>sulfate</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>SO₃²⁻</td>
+                                <td>sulfite</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>CO₃²⁻</td>
+                                <td>carbonate</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>PO₄³⁻</td>
+                                <td>phosphate</td>
+                                <td>3−</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Related oxyanions can differ in oxygen count: nitrate is NO₃⁻ and nitrite is NO₂⁻; sulfate is SO₄²⁻
+                    and sulfite is SO₃²⁻. The endings are part of each ion’s established name. Do not change a
+                    polyatomic ion’s ending to <em>-ide</em> simply because it is an anion.
+                </p>
+                <div class="note">
+                    <strong>Ammonium is a cation.</strong> (NH₄)₂SO₄ is ionic even though it has no metal: it contains
+                    NH₄⁺ and SO₄²⁻. The formula represents a ratio of ions, not a discrete molecule of the salt.
+                </div>
+            </section>
+            <section class="card" id="naming">
+                <h2>3. Name compounds with polyatomic ions</h2>
+                <ol>
+                    <li>
+                        <strong>Recognize the ions.</strong> Identify the positive ion and the negative ion. Treat a
+                        polyatomic ion as one unit.
+                    </li>
+                    <li>
+                        <strong>Name the cation first.</strong> If the metal has a variable charge, find its charge from
+                        the formula and include a Roman numeral.
+                    </li>
+                    <li>
+                        <strong>Name the anion second.</strong> Use the polyatomic ion’s established name unchanged.
+                    </li>
+                    <li>
+                        <strong>Check the charge.</strong> Count the ions and verify that their total charge is zero.
+                    </li>
+                </ol>
+                <div class="worked">
+                    <h3>Worked example · Fe(NO₃)₃</h3>
+                    <p>
+                        NO₃⁻ is <strong>nitrate</strong>. The outer subscript 3 means three nitrate ions, contributing
+                        3(−1) = −3. The one Fe ion must therefore be +3. Name Fe³⁺ as iron(III), then add the unchanged
+                        anion name: <strong>iron(III) nitrate</strong>.
+                    </p>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Formula</th>
+                                <th>Ions and check</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>NaNO₃</td>
+                                <td>Na⁺ and NO₃⁻: +1 − 1 = 0</td>
+                                <td>sodium nitrate</td>
+                            </tr>
+                            <tr>
+                                <td>CaCO₃</td>
+                                <td>Ca²⁺ and CO₃²⁻: +2 − 2 = 0</td>
+                                <td>calcium carbonate</td>
+                            </tr>
+                            <tr>
+                                <td>(NH₄)₂SO₄</td>
+                                <td>2 NH₄⁺ and SO₄²⁻: +2 − 2 = 0</td>
+                                <td>ammonium sulfate</td>
+                            </tr>
+                            <tr>
+                                <td>CuSO₄</td>
+                                <td>Cu²⁺ and SO₄²⁻: +2 − 2 = 0</td>
+                                <td>copper(II) sulfate</td>
+                            </tr>
+                            <tr>
+                                <td>NaHCO₃</td>
+                                <td>Na⁺ and HCO₃⁻: +1 − 1 = 0</td>
+                                <td>sodium hydrogen carbonate (sodium bicarbonate)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>Name Cu(NO₃)₂. Nitrate has a 1− charge.</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Two nitrate ions contribute −2. Copper must be Cu²⁺, so the name is
+                            <strong>copper(II) nitrate</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="formulas">
+                <h2>4. From an ionic name to a formula</h2>
+                <p>
+                    Formula writing is a useful check and an extension of the naming rules. The goal is the smallest
+                    whole-number ratio that makes the total charge zero.
+                </p>
+                <ol>
+                    <li>Write each ion with its charge. A Roman numeral states the metal ion charge.</li>
+                    <li>Find the smallest numbers of each ion that balance positive and negative charges.</li>
+                    <li>
+                        Write the cation first. Use parentheses when more than one of a polyatomic ion is needed; put
+                        the ion count outside the parentheses.
+                    </li>
+                    <li>Check the total charge and reduce the ratio if possible.</li>
+                </ol>
+                <div class="worked">
+                    <h3>Example A · calcium nitrate</h3>
+                    <p>
+                        Calcium is Ca²⁺; nitrate is NO₃⁻. One calcium ion requires two nitrate ions: (+2) + 2(−1) = 0.
+                        The formula is <strong>Ca(NO₃)₂</strong>. Parentheses mean two entire NO₃⁻ groups, for a total
+                        of two N and six O atoms.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · aluminum sulfate</h3>
+                    <p>
+                        Aluminum is Al³⁺; sulfate is SO₄²⁻. Two Al³⁺ ions give +6 and three sulfate ions give −6. The
+                        simplest neutral formula is <strong>Al₂(SO₄)₃</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · copper(II) oxide</h3>
+                    <p>
+                        Copper(II) is Cu²⁺ and oxide is O²⁻. A 1 : 1 ratio balances the charges, giving
+                        <strong>CuO</strong>. Do not leave the formula as Cu₂O₂; the ratio reduces to 1 : 1.
+                    </p>
+                </div>
+                <div class="note">
+                    Parentheses do not go around a single polyatomic ion: write NaNO₃, not Na(NO₃)₁. Do not change the
+                    internal subscripts of the ion to balance charges: Ca(NO₃)₂ contains nitrate, whereas CaNO₆ does not
+                    clearly preserve two nitrate ions.
+                </div>
+            </section>
+            <section class="card">
+                <h2>5. Common mistakes and how to correct them</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Attempt</th>
+                                <th>Better reasoning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>FeCl₂ = iron(III) chloride</td>
+                                <td>Two Cl⁻ give −2, so Fe is 2+: iron(II) chloride.</td>
+                            </tr>
+                            <tr>
+                                <td>Na₂SO₄ = sodium sulfide</td>
+                                <td>SO₄²⁻ is sulfate; sulfide is the monatomic ion S²⁻.</td>
+                            </tr>
+                            <tr>
+                                <td>CaNO₃ = calcium nitrate</td>
+                                <td>Ca²⁺ requires two NO₃⁻ ions: Ca(NO₃)₂.</td>
+                            </tr>
+                            <tr>
+                                <td>Cu₂O = copper(II) oxide because there are two Cu atoms</td>
+                                <td>Each copper is +1; the Roman numeral gives charge, not ion count.</td>
+                            </tr>
+                            <tr>
+                                <td>(NH₄)₂SO₄ is molecular because it has no metal</td>
+                                <td>It is an ionic compound of ammonium cations and sulfate anions.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Practice and drills</h2>
+                <p>
+                    Select an answer and choose <strong>Check answer</strong>. Practice provides feedback and does not
+                    record a quiz score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. What does the Roman numeral in iron(III) chloride indicate?</legend>
+                        <label><input type="radio" name="q1" value="0" /> Three iron atoms in each formula unit</label
+                        ><label><input type="radio" name="q1" value="1" /> The charge of each iron ion is 3+</label
+                        ><label><input type="radio" name="q1" value="2" /> The charge of each chloride ion is 3−</label
+                        ><label><input type="radio" name="q1" value="3" /> There are three different elements</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What is the name of FeCl₂?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Iron(II) chloride</label
+                        ><label><input type="radio" name="q2" value="1" /> Iron(III) chloride</label
+                        ><label><input type="radio" name="q2" value="2" /> Iron dichloride</label
+                        ><label><input type="radio" name="q2" value="3" /> Iron(II) chlorate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. What is the name of Fe₂O₃?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Iron(II) oxide</label
+                        ><label><input type="radio" name="q3" value="1" /> Iron oxide</label
+                        ><label><input type="radio" name="q3" value="2" /> Iron(III) oxide</label
+                        ><label><input type="radio" name="q3" value="3" /> Iron(III) peroxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. Which formula represents copper(II) chloride?</legend>
+                        <label><input type="radio" name="q4" value="0" /> CuCl</label
+                        ><label><input type="radio" name="q4" value="1" /> Cu₂Cl</label
+                        ><label><input type="radio" name="q4" value="2" /> CuCl₃</label
+                        ><label><input type="radio" name="q4" value="3" /> CuCl₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. Which formula is the nitrate ion?</legend>
+                        <label><input type="radio" name="q5" value="0" /> NO₂⁻</label
+                        ><label><input type="radio" name="q5" value="1" /> NO₃⁻</label
+                        ><label><input type="radio" name="q5" value="2" /> N³⁻</label
+                        ><label><input type="radio" name="q5" value="3" /> NH₄⁺</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. What is the correct name of Na₂SO₄?</legend>
+                        <label><input type="radio" name="q6" value="0" /> Sodium sulfate</label
+                        ><label><input type="radio" name="q6" value="1" /> Sodium sulfide</label
+                        ><label><input type="radio" name="q6" value="2" /> Sodium sulfur oxide</label
+                        ><label><input type="radio" name="q6" value="3" /> Disodium sulfate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. What is the name of (NH₄)₂CO₃?</legend>
+                        <label><input type="radio" name="q7" value="0" /> Nitrogen hydrogen carbonate</label
+                        ><label><input type="radio" name="q7" value="1" /> Ammonium chloride</label
+                        ><label><input type="radio" name="q7" value="2" /> Ammonium carbonate</label
+                        ><label><input type="radio" name="q7" value="3" /> Ammonium carbon oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. What is the name of Fe(NO₃)₃?</legend>
+                        <label><input type="radio" name="q8" value="0" /> Iron(II) nitrite</label
+                        ><label><input type="radio" name="q8" value="1" /> Iron nitrate(III)</label
+                        ><label><input type="radio" name="q8" value="2" /> Iron(III) nitride</label
+                        ><label><input type="radio" name="q8" value="3" /> Iron(III) nitrate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. What is the formula for calcium nitrate?</legend>
+                        <label><input type="radio" name="q9" value="0" /> CaNO₃</label
+                        ><label><input type="radio" name="q9" value="1" /> Ca(NO₃)₂</label
+                        ><label><input type="radio" name="q9" value="2" /> Ca₂NO₃</label
+                        ><label><input type="radio" name="q9" value="3" /> CaNO₆</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. Which formula is aluminum sulfate?</legend>
+                        <label><input type="radio" name="q10" value="0" /> Al₂(SO₄)₃</label
+                        ><label><input type="radio" name="q10" value="1" /> AlSO₄</label
+                        ><label><input type="radio" name="q10" value="2" /> Al₃(SO₄)₂</label
+                        ><label><input type="radio" name="q10" value="3" /> Al₂SO₁₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. A student calls Cu₂O “copper(II) oxide” because there are two Cu atoms. What is the
+                            correct name?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q11" value="0" /> Copper(II) oxide, because II counts Cu
+                            atoms</label
+                        ><label><input type="radio" name="q11" value="1" /> Copper dioxide</label
+                        ><label><input type="radio" name="q11" value="2" /> Copper(I) oxide</label
+                        ><label><input type="radio" name="q11" value="3" /> Copper(III) oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which pair is correctly matched?</legend>
+                        <label><input type="radio" name="q12" value="0" /> SO₃²⁻, sulfate</label
+                        ><label><input type="radio" name="q12" value="1" /> NO₂⁻, nitrate</label
+                        ><label><input type="radio" name="q12" value="2" /> OH⁻, oxide</label
+                        ><label><input type="radio" name="q12" value="3" /> PO₄³⁻, phosphate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>7. Key takeaways</h2>
+                <ul>
+                    <li>
+                        Use charge neutrality to determine a variable-charge metal ion’s charge; include that charge as
+                        a Roman numeral in its name.
+                    </li>
+                    <li>Name the cation first, then use the polyatomic anion’s established name.</li>
+                    <li>Learn each polyatomic ion’s name, formula, and charge; ammonium is a polyatomic cation.</li>
+                    <li>
+                        Balance charges to write a neutral formula, using parentheses around multiple polyatomic ions
+                        and the simplest whole-number ratio.
+                    </li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Teacher’s Guide #17, “Chemical Nomenclature |
+                    IUPAC Naming.” Formula writing and additional worked examples extend the module’s naming material.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation: "The Roman numeral indicates the positive charge of the iron ion: iron(III) is Fe³⁺.",
+                },
+                q2: {
+                    answer: "0",
+                    explanation: "Two Cl⁻ ions have a total charge of −2, so Fe is 2+. The name is iron(II) chloride.",
+                },
+                q3: {
+                    answer: "2",
+                    explanation:
+                        "Three O²⁻ ions contribute −6. The two Fe ions together are +6, so each is Fe³⁺: iron(III) oxide.",
+                },
+                q4: { answer: "3", explanation: "Cu²⁺ is balanced by two Cl⁻ ions, giving CuCl₂." },
+                q5: { answer: "1", explanation: "Nitrate is NO₃⁻; nitrite is NO₂⁻ and ammonium is NH₄⁺." },
+                q6: {
+                    answer: "0",
+                    explanation: "Na⁺ is sodium and SO₄²⁻ is sulfate. Use the unchanged ion name: sodium sulfate.",
+                },
+                q7: {
+                    answer: "2",
+                    explanation:
+                        "NH₄⁺ is ammonium and CO₃²⁻ is carbonate. Two ammonium ions balance one carbonate ion.",
+                },
+                q8: {
+                    answer: "3",
+                    explanation:
+                        "Each nitrate is NO₃⁻; three contribute −3. Fe is therefore 3+, giving iron(III) nitrate.",
+                },
+                q9: {
+                    answer: "1",
+                    explanation:
+                        "Ca²⁺ needs two nitrate ions, NO₃⁻. Parentheses show that the subscript 2 applies to the entire nitrate ion.",
+                },
+                q10: {
+                    answer: "0",
+                    explanation: "Two Al³⁺ ions give +6 and three SO₄²⁻ ions give −6; the formula is Al₂(SO₄)₃.",
+                },
+                q11: {
+                    answer: "2",
+                    explanation:
+                        "O²⁻ has charge −2. Two copper ions total +2, so each is Cu⁺. The Roman numeral I indicates that charge.",
+                },
+                q12: {
+                    answer: "3",
+                    explanation: "PO₄³⁻ is phosphate. SO₃²⁻ is sulfite, NO₂⁻ is nitrite, and OH⁻ is hydroxide.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson2_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
 </html>
