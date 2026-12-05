@@ -2,126 +2,290 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>The Combined Gas Law and Ideal Gas Law</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 5 – Lesson 3 Quiz: Naming Binary Molecular Compounds</title>
 
 <style>
-/* SAME STYLE AS TEMPLATE */
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #e8f9f1, #f7faff);
-  margin: 0;
-  padding: 40px 20px;
-  color: #222;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-}
-.quiz-container {
-  background: #ffffff;
-  border-radius: 18px;
-  padding: 40px 50px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
-  width: 95%;
-  max-width: 850px;
-  text-align: center;
-}
-h2 { color: #136f63; margin-bottom: 25px; }
-.progress-wrapper { background:#e9f5ef; border-radius:8px; height:14px; width:100%; margin-bottom:25px; overflow:hidden;}
-.progress-bar { height:100%; background:linear-gradient(to right,#136f63,#2b7de9); width:0%; transition:width 0.4s;}
-.progress-text { text-align:right; font-size:0.95em; color:#174ea6; margin-bottom:10px; font-weight:600;}
-.question { font-size:1.3em; font-weight:600; color:#174ea6; margin-bottom:20px;}
-.choices { display:flex; flex-direction:column; gap:12px; margin-bottom:20px;}
-.choice { background:#e8ecf8; border:none; border-radius:10px; padding:14px; cursor:pointer; text-align:left;}
-.choice:hover { background:#d3dbf8; transform:translateY(-2px);}
-.choice.correct {background: #2b7de9;color: #fff;}
-.choice.incorrect {background: #e57373;color: #fff;}
-.explanation { background:#eef3ff; border-radius:10px; padding:14px; text-align:left; margin-bottom:20px; display:none;}
-.next-btn { background:#136f63; color:#fff; border:none; padding:12px 26px; border-radius:10px; cursor:pointer;}
-.result { font-size:1.4em; font-weight:bold; color:#174ea6;}
-.stars { font-size:2.5em; margin-top:10px;}
-.quiz-nav { margin-top:25px; display:flex; justify-content:center; gap:10px;}
-.quiz-btn { background:#e8ecf8; border:none; border-radius:8px; padding:10px 20px; cursor:pointer;}
-.quiz-btn.primary { background:#136f63; color:#fff;}
-@media (max-width: 600px) {
-    .quiz-container { padding: 25px; }
-    .question { font-size: 1.1em; }
-    .stars { font-size: 2em; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
   }
 
-.diagram-box {margin: 12px 0 20px; background: #f7fbff; border: 1px dashed #d8e9ff; padding: 10px; border-radius: 8px; }
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
 
-svg {
-  width: 100%;
-  max-width: 600px;
-  margin: auto;
-  display: block;
-}
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
 </style>
 </head>
 
 <body>
 
 <div class="quiz-container">
+  <h2>Lesson 3 Quiz – Naming Binary Molecular Compounds</h2>
 
-<h2>The Combined Gas Law and Ideal Gas Law - Quiz</h2>
+  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 10</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
 
-<div class="progress-text" id="progressText"></div>
-<div class="progress-wrapper">
-<div id="progressBar" class="progress-bar"></div>
-</div>
-
-<div id="quizBox"></div>
-
-<button id="nextBtn" class="next-btn" style="display:none;">Next</button>
-
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
 </div>
 
 <script>
+/* ============================
+     QUIZ DATA
+============================= */
 
 const quizData = [
-
-{q:"Which gas law should be used when pressure, volume, and temperature change while the amount of gas remains constant?",c:["Boyle's Law","Charles's Law","Combined Gas Law","Ideal Gas Law"],a:2,e:"The Combined Gas Law relates pressure, volume, and temperature when the number of moles remains constant."},
-
-{q:"Which equation represents the Combined Gas Law?",c:["PV = nRT","P₁V₁ = P₂V₂","V₁/T₁ = V₂/T₂","(P₁V₁)/T₁ = (P₂V₂)/T₂"],a:3,e:"The Combined Gas Law combines Boyle's, Charles's, and Gay-Lussac's Laws."},
-
-{q:"Which equation represents the Ideal Gas Law?",c:["P₁V₁ = P₂V₂","PV = nRT","V₁/T₁ = V₂/T₂","P₁/T₁ = P₂/T₂"],a:1,e:"The Ideal Gas Law relates pressure, volume, moles, and temperature."},
-
-{q:"In the equation PV = nRT, what does the symbol n represent?",c:["Pressure","Temperature","Gas constant","Number of moles"],a:3,e:"n represents the amount of gas measured in moles."},
-
-{q:"In the equation PV = nRT, what does the symbol R represent?",c:["Reaction constant","Rate constant","Gas constant","Relative pressure"],a:2,e:"R is the universal gas constant."},
-
-{q:"Which value of R is most commonly used when pressure is expressed in atmospheres?",c:["8.314 L·kPa/mol·K","0.0821 L·atm/mol·K","22.4 L/mol","1.00 atm"],a:1,e:"0.0821 L·atm/mol·K is used when pressure is measured in atmospheres."},
-
-{q:"Why must temperature always be expressed in Kelvin when using the Combined Gas Law or Ideal Gas Law?",c:["Kelvin measures pressure","Kelvin is an absolute temperature scale","Kelvin values are easier to calculate","Gas laws only work above 0°C"],a:1,e:"Gas laws require absolute temperature values."},
-
-{q:"What are the standard conditions of STP?",c:["273 K and 1 atm","298 K and 1 atm","273 K and 100 kPa","300 K and 1 atm"],a:0,e:"STP is defined as 273 K and 1 atm."},
-
-{q:"At STP, one mole of an ideal gas occupies approximately:",c:["11.2 L","22.4 L","44.8 L","24.5 L"],a:1,e:"One mole of an ideal gas occupies approximately 22.4 L at STP."},
-
-{q:"Which variable remains constant when using the Combined Gas Law?",c:["Pressure","Volume","Temperature","Number of moles"],a:3,e:"The Combined Gas Law assumes a constant amount of gas."},
-
-{q:"A gas occupies 2.00 L at 1.00 atm and 300 K. What volume will it occupy at 2.00 atm and 300 K?",c:["0.50 L","1.00 L","2.00 L","4.00 L"],a:1,e:"Using Boyle's Law or the Combined Gas Law, doubling pressure halves volume."},
-
-{q:"A gas occupies 4.00 L at 300 K. What volume will it occupy at 600 K if pressure remains constant?",c:["2.00 L","4.00 L","6.00 L","8.00 L"],a:3,e:"Doubling Kelvin temperature doubles volume."},
-
-{q:"Using PV = nRT, what happens to pressure if volume decreases while all other variables remain constant?",c:["Pressure decreases","Pressure increases","Pressure remains constant","Pressure becomes zero"],a:1,e:"Pressure and volume are inversely related."},
-
-{q:"What is the pressure of 1.00 mol of gas occupying 10.0 L at 273 K? (R = 0.0821 L·atm/mol·K)",c:["1.12 atm","2.24 atm","3.36 atm","4.48 atm"],a:1,e:"P=(1.00×0.0821×273)/10.0 ≈ 2.24 atm."},
-
-{q:"What volume will 2.00 mol of gas occupy at STP?",c:["11.2 L","22.4 L","33.6 L","44.8 L"],a:3,e:"2.00 mol × 22.4 L/mol = 44.8 L."},
-
-{q:"A gas occupies 5.00 L at 300 K and 1.00 atm. What volume will it occupy at 450 K and 1.00 atm?",c:["3.33 L","5.00 L","7.50 L","10.0 L"],a:2,e:"V₂=(5.00×450)/300 = 7.50 L."},
-
-{q:"Which law would be most appropriate if pressure, volume, temperature, and moles are all involved in the problem?",c:["Boyle's Law","Charles's Law","Combined Gas Law","Ideal Gas Law"],a:3,e:"The Ideal Gas Law incorporates all four gas variables."},
-
-{q:"A gas sample has a pressure of 2.00 atm and a volume of 4.00 L. What is the value of PV?",c:["2.00 atm·L","4.00 atm·L","6.00 atm·L","8.00 atm·L"],a:3,e:"PV = 2.00 × 4.00 = 8.00 atm·L."},
-
-{q:"A weather balloon rises into the atmosphere where pressure decreases and volume increases. Which gas law relationship is most directly observed?",c:["Pressure and volume inverse relationship","Pressure and temperature direct relationship","Volume and moles direct relationship","Temperature and moles inverse relationship"],a:0,e:"As pressure decreases, volume tends to increase."},
-
-{q:"Which statement best distinguishes the Ideal Gas Law from the Combined Gas Law?",c:["The Combined Gas Law includes moles","The Ideal Gas Law includes moles as a variable","The Ideal Gas Law does not use temperature","The Combined Gas Law applies only at STP"],a:1,e:"The Ideal Gas Law includes the amount of gas (n), while the Combined Gas Law assumes n remains constant."}
-
+  {
+    "q": "What does the prefix penta- indicate in a binary molecular name?",
+    "c": [
+      "Three atoms",
+      "Five atoms",
+      "Six atoms",
+      "Ten atoms"
+    ],
+    a: 1,
+    "e": "Penta- indicates five atoms of the element it immediately precedes."
+  },
+  {
+    "q": "Which formula represents a binary molecular compound?",
+    "c": [
+      "SO₂",
+      "NaCl",
+      "CaO",
+      "MgBr₂"
+    ],
+    a: 0,
+    "e": "SO₂ is a molecular compound of sulfur and oxygen. The other listed formulas represent ionic compounds."
+  },
+  {
+    "q": "What is the correct name of CO?",
+    "c": [
+      "Carbon dioxide",
+      "Monocarbon dioxide",
+      "Carbon monoxide",
+      "Carbon oxide"
+    ],
+    a: 2,
+    "e": "The first element is carbon without mono-. One oxygen atom is indicated by monoxide."
+  },
+  {
+    "q": "What is the correct name of N₂O₅?",
+    "c": [
+      "Nitrogen pentoxide",
+      "Dinitrogen trioxide",
+      "Dinitrogen oxide",
+      "Dinitrogen pentoxide"
+    ],
+    a: 3,
+    "e": "Di- indicates two nitrogen atoms; penta- indicates five oxygen atoms. The standard spelling is pentoxide."
+  },
+  {
+    "q": "What is the correct name of PCl₃?",
+    "c": [
+      "Triphosphorus chloride",
+      "Phosphorus trichloride",
+      "Phosphorus chloride",
+      "Phosphorus(III) chloride"
+    ],
+    a: 1,
+    "e": "One phosphorus atom is named without mono-, and three chlorine atoms are represented by trichloride."
+  },
+  {
+    "q": "Which formula represents sulfur hexafluoride?",
+    "c": [
+      "SF₆",
+      "S₆F",
+      "SF₂",
+      "S₆F₆"
+    ],
+    a: 0,
+    "e": "An unprefixed first element means one sulfur atom, and hexa- specifies six fluorine atoms: SF₆."
+  },
+  {
+    "q": "What is the formula for dinitrogen trioxide?",
+    "c": [
+      "NO₃",
+      "N₃O₂",
+      "N₂O₃",
+      "N₂O₅"
+    ],
+    a: 2,
+    "e": "Di- indicates two nitrogen atoms and tri- indicates three oxygen atoms, giving N₂O₃."
+  },
+  {
+    "q": "A student calls CO₂ “carbon oxide.” What change makes the name specify the formula?",
+    "c": [
+      "Add mono- before carbon.",
+      "Replace oxide with oxygen.",
+      "Use a Roman numeral after carbon.",
+      "Add di- before oxide to indicate two oxygen atoms."
+    ],
+    a: 3,
+    "e": "The correct name is carbon dioxide. The prefix di- identifies the two oxygen atoms in CO₂."
+  },
+  {
+    "q": "Why should the molecular formula N₂O₄ not be replaced by NO₂ when naming dinitrogen tetroxide?",
+    "c": [
+      "Molecular formulas always contain even subscripts.",
+      "The name specifies two nitrogen and four oxygen atoms per molecule.",
+      "NO₂ contains nitrogen but no oxygen.",
+      "The two formulas have different simplest atom ratios."
+    ],
+    a: 1,
+    "e": "A molecular formula records the specified atom counts per molecule. N₂O₄ and NO₂ share a simplest ratio, but they specify different molecular compositions."
+  },
+  {
+    "q": "A learner names both NaCl and PCl₃ using numerical prefixes. Which revision is correct?",
+    "c": [
+      "Use sodium chloride for NaCl and phosphorus trichloride for PCl₃.",
+      "Use sodium monochloride for NaCl and phosphorus chloride for PCl₃.",
+      "Use sodium(I) chloride for NaCl and phosphorus(III) chloride for PCl₃.",
+      "Use sodium chloride for both formulas."
+    ],
+    a: 0,
+    "e": "NaCl is named by the introductory ionic naming pattern; PCl₃ is a binary molecular compound named using prefixes."
+  }
 ];
 
 let current = 0, score = 0, selected = null, showingExplanation = false;
@@ -135,9 +299,8 @@ function showQuestion() {
   updateProgress();
   quizBox.innerHTML = `
     <div class='question'>${q.q}</div>
-	${q.svg || ""}
     <div class='choices'></div>
-    <div class='explanation' id='explanationBox'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
   `;
   const choicesContainer = quizBox.querySelector(".choices");
   q.c.forEach((choice, i) => {
@@ -154,27 +317,20 @@ function showQuestion() {
 
 function selectChoice(i) {
   if (showingExplanation) return;
-
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
   const q = quizData[current];
-  const buttons = document.querySelectorAll(".choice");
   const expBox = document.getElementById("explanationBox");
   const correct = i === q.a;
 
   if (correct) score++;
 
-  buttons.forEach((btn, idx) => {
-    btn.disabled = true;
-
-    if (idx === q.a) {
-      btn.classList.add("correct");
-    }
-
-    if (idx === i && idx !== q.a) {
-      btn.classList.add("incorrect");
-    }
-  });
-
-  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br>${q.e}`;
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
   expBox.style.display = "block";
   nextBtn.style.display = "inline-block";
   showingExplanation = true;
@@ -211,7 +367,7 @@ function showResult() {
   quizBox.innerHTML = `
     <div class='stars'>${getStarRating(percent)}</div>
     <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
-    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Saving progress...</p>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
     <div class='quiz-nav'>
       <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
       <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
@@ -233,8 +389,8 @@ function showResult() {
     const nextLessonBtn = document.getElementById("nextLessonBtn");
 
     if (status) status.textContent = passed
-      ? "Progress sent. You may proceed after it is saved."
-      : "Attempt recorded. Retake the quiz to unlock the next lesson.";
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
 
     if (backBtn) backBtn.disabled = false;
     if (retryBtn) retryBtn.disabled = false;
@@ -258,6 +414,7 @@ function retryQuiz() {
 }
 
 showQuestion();
+
 </script>
 </body>
 </html>
