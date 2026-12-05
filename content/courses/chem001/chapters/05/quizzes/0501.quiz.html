@@ -2,126 +2,290 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Describing the Properties of Gases</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 5 – Lesson 1 Quiz: Introduction to Chemical Nomenclature</title>
 
 <style>
-/* SAME STYLE AS TEMPLATE */
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #e8f9f1, #f7faff);
-  margin: 0;
-  padding: 40px 20px;
-  color: #222;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-}
-.quiz-container {
-  background: #ffffff;
-  border-radius: 18px;
-  padding: 40px 50px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
-  width: 95%;
-  max-width: 850px;
-  text-align: center;
-}
-h2 { color: #136f63; margin-bottom: 25px; }
-.progress-wrapper { background:#e9f5ef; border-radius:8px; height:14px; width:100%; margin-bottom:25px; overflow:hidden;}
-.progress-bar { height:100%; background:linear-gradient(to right,#136f63,#2b7de9); width:0%; transition:width 0.4s;}
-.progress-text { text-align:right; font-size:0.95em; color:#174ea6; margin-bottom:10px; font-weight:600;}
-.question { font-size:1.3em; font-weight:600; color:#174ea6; margin-bottom:20px;}
-.choices { display:flex; flex-direction:column; gap:12px; margin-bottom:20px;}
-.choice { background:#e8ecf8; border:none; border-radius:10px; padding:14px; cursor:pointer; text-align:left;}
-.choice:hover { background:#d3dbf8; transform:translateY(-2px);}
-.choice.correct {background: #2b7de9;color: #fff;}
-.choice.incorrect {background: #e57373;color: #fff;}
-.explanation { background:#eef3ff; border-radius:10px; padding:14px; text-align:left; margin-bottom:20px; display:none;}
-.next-btn { background:#136f63; color:#fff; border:none; padding:12px 26px; border-radius:10px; cursor:pointer;}
-.result { font-size:1.4em; font-weight:bold; color:#174ea6;}
-.stars { font-size:2.5em; margin-top:10px;}
-.quiz-nav { margin-top:25px; display:flex; justify-content:center; gap:10px;}
-.quiz-btn { background:#e8ecf8; border:none; border-radius:8px; padding:10px 20px; cursor:pointer;}
-.quiz-btn.primary { background:#136f63; color:#fff;}
-@media (max-width: 600px) {
-    .quiz-container { padding: 25px; }
-    .question { font-size: 1.1em; }
-    .stars { font-size: 2em; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
   }
 
-.diagram-box {margin: 12px 0 20px; background: #f7fbff; border: 1px dashed #d8e9ff; padding: 10px; border-radius: 8px; }
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
 
-svg {
-  width: 100%;
-  max-width: 600px;
-  margin: auto;
-  display: block;
-}
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
 </style>
 </head>
 
 <body>
 
 <div class="quiz-container">
+  <h2>Lesson 1 Quiz – Introduction to Chemical Nomenclature</h2>
 
-<h2>Describing the Properties of Gases - Quiz</h2>
+  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 10</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
 
-<div class="progress-text" id="progressText"></div>
-<div class="progress-wrapper">
-<div id="progressBar" class="progress-bar"></div>
-</div>
-
-<div id="quizBox"></div>
-
-<button id="nextBtn" class="next-btn" style="display:none;">Next</button>
-
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
 </div>
 
 <script>
+/* ============================
+     QUIZ DATA
+============================= */
 
 const quizData = [
-
-{q:"Which property best explains why a gas expands to fill its entire container?",c:["High density","Constant random particle motion","Strong intermolecular forces","Fixed particle positions"],a:1,e:"Gas particles move continuously and randomly, causing them to spread throughout the available space."},
-
-{q:"Why are gases much more compressible than liquids?",c:["Gas particles are larger","Gas particles have greater mass","Large empty spaces exist between gas particles","Gas particles stop moving when compressed"],a:2,e:"Most of the volume of a gas consists of empty space between particles."},
-
-{q:"Which state of matter has neither a definite shape nor a definite volume?",c:["Solid","Liquid","Gas","Plasma"],a:2,e:"Gases take both the shape and volume of their containers."},
-
-{q:"According to the Kinetic Molecular Theory, gas particles are in:",c:["Circular motion","Constant random motion","Stationary vibration only","Uniform motion in one direction"],a:1,e:"Gas particles move randomly in all directions."},
-
-{q:"What causes gas pressure inside a container?",c:["Gravity acting on the gas","Mass of the container","Collisions of gas particles with container walls","Intermolecular attractions"],a:2,e:"Pressure results from collisions between gas particles and the walls of the container."},
-
-{q:"Which statement is a major assumption of the Kinetic Molecular Theory?",c:["Gas particles occupy most of the container volume","Gas particles experience strong attractions","Gas particles move in constant random motion","Gas particles eventually stop moving"],a:2,e:"Continuous random motion is one of the central assumptions of KMT."},
-
-{q:"What is meant by an elastic collision?",c:["Particles stick together after collision","Energy is lost as heat","Total kinetic energy is conserved","Particles become larger"],a:2,e:"Elastic collisions conserve total kinetic energy."},
-
-{q:"According to KMT, the average kinetic energy of gas particles depends primarily on:",c:["Pressure","Volume","Temperature","Density"],a:2,e:"Temperature directly affects average kinetic energy."},
-
-{q:"When the temperature of a gas increases, what happens to the average kinetic energy of its particles?",c:["Decreases","Remains constant","Increases","Becomes zero"],a:2,e:"Higher temperatures correspond to higher average kinetic energies."},
-
-{q:"Which property explains why the smell of perfume spreads throughout a room?",c:["Effusion","Compression","Diffusion","Condensation"],a:2,e:"Diffusion is the spontaneous mixing of particles."},
-
-{q:"What is diffusion?",c:["Movement through a tiny hole","Mixing caused by random particle motion","Gas compression","Gas expansion under pressure"],a:1,e:"Diffusion is the mixing of particles due to their random motion."},
-
-{q:"What is effusion?",c:["Mixing of gases","Escape of gas through a tiny opening","Compression of gas","Cooling of gas"],a:1,e:"Effusion involves gas particles passing through a small opening."},
-
-{q:"Which example best demonstrates effusion?",c:["Perfume spreading through a room","A balloon inflating","Air slowly leaking from a tire","Steam rising from water"],a:2,e:"Leaking air escapes through tiny openings, illustrating effusion."},
-
-{q:"Why do gases generally have lower densities than solids and liquids?",c:["Gas particles are smaller","Gas particles have less mass","Gas particles are farther apart","Gas particles do not move"],a:2,e:"The large spacing between gas particles results in low density."},
-
-{q:"A hot-air balloon rises primarily because heating the air:",c:["Increases molecular mass","Decreases particle motion","Increases particle kinetic energy and expansion","Creates new gas particles"],a:2,e:"Heating increases kinetic energy, causing the gas to expand."},
-
-{q:"Which factor would increase the pressure inside a sealed rigid container?",c:["Lowering temperature","Removing gas particles","Increasing temperature","Increasing volume"],a:2,e:"Higher temperature increases particle speed and collision frequency."},
-
-{q:"According to KMT, gas particles occupy:",c:["Most of the volume of the container","Negligible volume compared to the container","Exactly half the container volume","Variable volume depending on pressure"],a:1,e:"Gas particles themselves occupy very little space compared to the container."},
-
-{q:"Which statement best explains why gases fill any container completely?",c:["Gas particles attract the container walls","Gas particles are highly dense","Gas particles move freely and randomly","Gas particles expand in size"],a:2,e:"Continuous random motion allows gases to spread throughout the container."},
-
-{q:"Why are attractive forces between ideal gas particles considered negligible?",c:["Particles move too slowly","Particles are extremely large","Particles are far apart most of the time","Particles are electrically neutral"],a:2,e:"The large distances between particles minimize attractive forces."},
-
-{q:"Which statement best summarizes the Kinetic Molecular Theory?",c:["Gas behavior is governed primarily by particle motion","Gas particles remain stationary until heated","Gas particles occupy most of the container volume","Gas pressure depends only on particle mass"],a:0,e:"KMT explains gas properties through the motion and collisions of particles."}
-
+  {
+    "q": "Why are standardized chemical names useful?",
+    "c": [
+      "They describe a substance’s color in every case.",
+      "They allow chemists to communicate clearly about substances.",
+      "They replace the need for chemical formulas.",
+      "They make every compound contain the same elements."
+    ],
+    a: 1,
+    "e": "Standardized nomenclature helps people identify and discuss chemical substances consistently."
+  },
+  {
+    "q": "Which formula is a binary ionic compound containing a metal and a nonmetal?",
+    "c": [
+      "CaO",
+      "CO₂",
+      "NH₃",
+      "N₂O₅"
+    ],
+    a: 0,
+    "e": "Calcium is a metal and oxygen is a nonmetal. CaO is an ionic compound containing two elements."
+  },
+  {
+    "q": "Which formula represents a binary molecular compound?",
+    "c": [
+      "KBr",
+      "MgO",
+      "CO₂",
+      "Na₂S"
+    ],
+    a: 2,
+    "e": "CO₂ consists of carbon and oxygen, two nonmetals. It is a binary molecular compound."
+  },
+  {
+    "q": "What does “binary” mean when describing a compound?",
+    "c": [
+      "It has two atoms in every formula unit.",
+      "It contains two positive ions.",
+      "It has exactly two compounds mixed together.",
+      "It contains two different elements."
+    ],
+    a: 3,
+    "e": "A binary compound contains two element types; it can have more than two atoms in a formula unit, as in Al₂O₃."
+  },
+  {
+    "q": "What is the correct name of LiF?",
+    "c": [
+      "Lithium fluorine",
+      "Lithium fluoride",
+      "Lithium monofluoride",
+      "Lithium fluorate"
+    ],
+    a: 1,
+    "e": "Name the fixed-charge metal first, then change the nonmetal ending to -ide: lithium fluoride."
+  },
+  {
+    "q": "What is the correct name of Mg₃N₂?",
+    "c": [
+      "Magnesium nitride",
+      "Magnesium nitrogen",
+      "Trimagnesium dinitride",
+      "Magnesium nitrate"
+    ],
+    a: 0,
+    "e": "Mg is magnesium and the monatomic anion N³⁻ is nitride. Use ion names without numerical prefixes."
+  },
+  {
+    "q": "A student names CaBr₂ “calcium dibromide.” What is the best correction?",
+    "c": [
+      "Name it calcium bromine because the nonmetal name is unchanged.",
+      "Name it calcium bromate because all anions end in -ate.",
+      "Name it calcium bromide because this ionic naming pattern does not use numerical prefixes.",
+      "Keep calcium dibromide because all compounds require prefixes."
+    ],
+    a: 2,
+    "e": "CaBr₂ is a binary ionic compound. Its name is calcium bromide; the 2 in the formula reflects charge balance."
+  },
+  {
+    "q": "Why does the formula for sodium sulfide contain two sodium ions for each sulfide ion?",
+    "c": [
+      "Sodium ions have 2− charge and sulfide has 1+ charge.",
+      "Every ionic formula must contain three ions.",
+      "Sulfide has the formula SO₄²⁻.",
+      "Two Na⁺ ions balance the 2− charge of one S²⁻ ion."
+    ],
+    a: 3,
+    "e": "Each Na⁺ contributes +1 and S²⁻ contributes −2. Two sodium ions balance one sulfide ion in Na₂S."
+  },
+  {
+    "q": "Which name correctly identifies HCl(aq)?",
+    "c": [
+      "Hydrogen chloride gas",
+      "Hydrochloric acid",
+      "Chloric acid",
+      "Sodium chloride"
+    ],
+    a: 1,
+    "e": "The notation (aq) indicates an aqueous solution, HCl(aq), called hydrochloric acid. HCl(g) is hydrogen chloride gas."
+  },
+  {
+    "q": "A student says every binary compound must contain exactly two atoms per formula unit. Which evidence best challenges this claim?",
+    "c": [
+      "Al₂O₃ contains two elements but five atoms per formula unit.",
+      "NaCl contains one sodium and one chlorine atom.",
+      "Carbon and oxygen are different elements.",
+      "Nitrogen is a nonmetal."
+    ],
+    a: 0,
+    "e": "Binary means two different elements. Al₂O₃ contains aluminum and oxygen, but 2 + 3 = 5 atoms per formula unit."
+  }
 ];
 
 let current = 0, score = 0, selected = null, showingExplanation = false;
@@ -135,9 +299,8 @@ function showQuestion() {
   updateProgress();
   quizBox.innerHTML = `
     <div class='question'>${q.q}</div>
-	${q.svg || ""}
     <div class='choices'></div>
-    <div class='explanation' id='explanationBox'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
   `;
   const choicesContainer = quizBox.querySelector(".choices");
   q.c.forEach((choice, i) => {
@@ -154,27 +317,20 @@ function showQuestion() {
 
 function selectChoice(i) {
   if (showingExplanation) return;
-
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
   const q = quizData[current];
-  const buttons = document.querySelectorAll(".choice");
   const expBox = document.getElementById("explanationBox");
   const correct = i === q.a;
 
   if (correct) score++;
 
-  buttons.forEach((btn, idx) => {
-    btn.disabled = true;
-
-    if (idx === q.a) {
-      btn.classList.add("correct");
-    }
-
-    if (idx === i && idx !== q.a) {
-      btn.classList.add("incorrect");
-    }
-  });
-
-  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br>${q.e}`;
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
   expBox.style.display = "block";
   nextBtn.style.display = "inline-block";
   showingExplanation = true;
@@ -211,7 +367,7 @@ function showResult() {
   quizBox.innerHTML = `
     <div class='stars'>${getStarRating(percent)}</div>
     <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
-    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Saving progress...</p>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
     <div class='quiz-nav'>
       <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
       <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
@@ -233,8 +389,8 @@ function showResult() {
     const nextLessonBtn = document.getElementById("nextLessonBtn");
 
     if (status) status.textContent = passed
-      ? "Progress sent. You may proceed after it is saved."
-      : "Attempt recorded. Retake the quiz to unlock the next lesson.";
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
 
     if (backBtn) backBtn.disabled = false;
     if (retryBtn) retryBtn.disabled = false;
@@ -258,6 +414,7 @@ function retryQuiz() {
 }
 
 showQuestion();
+
 </script>
 </body>
 </html>
