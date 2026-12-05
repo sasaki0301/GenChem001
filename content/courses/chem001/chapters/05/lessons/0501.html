@@ -1,722 +1,805 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>Describing the Properties of Gases</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>Describing the Properties of Gases</h1>
-
-<div class="key-box">
-<strong>Real-World Scenario</strong><br><br>
-
-Why does a basketball become harder when inflated? Why does the smell of perfume spread throughout a room? Why does a balloon expand when heated and shrink when cooled?
-
-The answers to these questions lie in the behavior of gases. Unlike solids and liquids, gases have unique properties that can be explained through the motion of their particles. Understanding these properties helps scientists and engineers design engines, refrigeration systems, weather models, industrial processes, and even spacecraft.
-</div>
-
-<div class="section">
-<h2>Learning Objectives</h2>
-
-<ul>
-<li>Describe the physical properties of gases.</li>
-<li>Explain gas behavior using the Kinetic Molecular Theory.</li>
-<li>Differentiate gases from solids and liquids.</li>
-<li>Describe pressure, temperature, volume, and particle motion.</li>
-<li>Explain diffusion and effusion.</li>
-<li>Relate gas behavior to real-world applications.</li>
-</ul>
-
-</div>
-
-<div class="section">
-<h2>The Three Common States of Matter</h2>
-
-<p>
-Matter commonly exists as solids, liquids, or gases. The difference between these states depends largely on how particles are arranged and how they move.
-</p>
-
-<table>
-<tr>
-<th>Property</th>
-<th>Solid</th>
-<th>Liquid</th>
-<th>Gas</th>
-</tr>
-
-<tr>
-<td>Shape</td>
-<td>Definite</td>
-<td>Takes container shape</td>
-<td>Fills entire container</td>
-</tr>
-
-<tr>
-<td>Volume</td>
-<td>Definite</td>
-<td>Definite</td>
-<td>Variable</td>
-</tr>
-
-<tr>
-<td>Particle Motion</td>
-<td>Vibrate in place</td>
-<td>Slide past one another</td>
-<td>Move freely and rapidly</td>
-</tr>
-
-<tr>
-<td>Compressibility</td>
-<td>Very low</td>
-<td>Low</td>
-<td>High</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Characteristics of Gases</h2>
-
-<p>
-Gases possess several unique properties that distinguish them from solids and liquids.
-</p>
-
-<div class="key-box">
-
-Major Properties of Gases:
-
-<ul>
-<li>No definite shape</li>
-<li>No definite volume</li>
-<li>Highly compressible</li>
-<li>Low density</li>
-<li>Expand to fill containers</li>
-<li>Diffuse easily</li>
-<li>Exert pressure on container walls</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Property 1: Expansion</h2>
-
-<p>
-A gas expands to occupy all available space within its container.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-When air is pumped into a balloon, the gas particles spread throughout the balloon and occupy the entire available volume.
-</p>
-
-</div>
-
-<p>
-Unlike liquids, gases do not settle at the bottom of a container.
-</p>
-
-</div>
-
-<div class="section">
-<h2>Property 2: Compressibility</h2>
-
-<p>
-Gases can be compressed because large spaces exist between their particles.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-Compressed air tanks store large amounts of gas in relatively small containers.
-</p>
-
-</div>
-
-<div class="key-box">
-Most of the volume of a gas consists of empty space between particles.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Property 3: Low Density</h2>
-
-<p>
-Gas particles are spread far apart, resulting in much lower densities than solids and liquids.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-A room may contain billions of air molecules, but because they are widely spaced, the density of air remains relatively low.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Property 4: Diffusion</h2>
-
-<p>
-Diffusion is the spontaneous mixing of particles due to random motion.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-When perfume is sprayed in one corner of a room, its scent gradually spreads throughout the room.
-</p>
-
-</div>
-
-<div class="key-box">
-Diffusion occurs because gas particles are constantly moving and colliding.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Property 5: Effusion</h2>
-
-<p>
-Effusion is the movement of gas particles through a tiny opening into a vacuum or lower-pressure area.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-A slowly leaking tire loses air because gas molecules escape through very small openings.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Kinetic Molecular Theory (KMT)</h2>
-
-<p>
-The Kinetic Molecular Theory explains gas behavior by describing the motion of gas particles.
-</p>
-
-<div class="key-box">
-
-The main assumptions of KMT are:
-
-<ol>
-<li>Gases consist of tiny particles.</li>
-<li>Particles move in constant random motion.</li>
-<li>Collisions between particles are elastic.</li>
-<li>Particles occupy negligible volume compared to the container.</li>
-<li>There are minimal attractive forces between particles.</li>
-<li>The average kinetic energy depends on temperature.</li>
-</ol>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Constant Random Motion</h2>
-
-<p>
-Gas particles move continuously in all directions.
-</p>
-
-<div class="example-box">
-
-<h3>Imagine a Ping-Pong Ball Machine</h3>
-
-<p>
-Imagine thousands of ping-pong balls bouncing randomly inside a box. Gas particles behave similarly, constantly colliding with each other and the container walls.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Elastic Collisions</h2>
-
-<p>
-When gas particles collide, no kinetic energy is lost overall.
-</p>
-
-<div class="key-box">
-Elastic collisions allow gas particles to continue moving without permanently losing energy.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Temperature and Kinetic Energy</h2>
-
-<p>
-Temperature is directly related to the average kinetic energy of gas particles.
-</p>
-
-<div class="key-box">
-
-Higher Temperature
-<br>
-→ Faster Particle Motion
-<br>
-→ Greater Kinetic Energy
-
-</div>
-
-<p>
-When temperature increases, gas particles move faster and collide more frequently.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-A hot-air balloon rises because heating the air increases particle motion and causes the gas to expand.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Gas Pressure</h2>
-
-<p>
-Gas pressure results from collisions between gas particles and the walls of a container.
-</p>
-
-<div class="key-box">
-Pressure is the force exerted per unit area.
-</div>
-
-<p>
-The more frequent and forceful the collisions, the greater the pressure.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-Inflating a bicycle tire increases the number of air particles inside the tire, increasing collision frequency and pressure.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Factors Affecting Gas Pressure</h2>
-
-<table>
-<tr>
-<th>Factor</th>
-<th>Effect on Pressure</th>
-</tr>
-
-<tr>
-<td>Increase Temperature</td>
-<td>Pressure increases</td>
-</tr>
-
-<tr>
-<td>Increase Number of Particles</td>
-<td>Pressure increases</td>
-</tr>
-
-<tr>
-<td>Decrease Volume</td>
-<td>Pressure increases</td>
-</tr>
-
-</table>
-
-<p>
-These relationships will be explored in detail in the next lesson on Gas Laws.
-</p>
-
-</div>
-
-<div class="section">
-<h2>Real-World Applications of Gas Properties</h2>
-
-<table>
-<tr>
-<th>Application</th>
-<th>Gas Property Involved</th>
-</tr>
-
-<tr>
-<td>Balloons</td>
-<td>Expansion</td>
-</tr>
-
-<tr>
-<td>Compressed Air Tanks</td>
-<td>Compressibility</td>
-</tr>
-
-<tr>
-<td>Perfume Spreading</td>
-<td>Diffusion</td>
-</tr>
-
-<tr>
-<td>Tire Pressure</td>
-<td>Gas Pressure</td>
-</tr>
-
-<tr>
-<td>Hot-Air Balloons</td>
-<td>Temperature and Expansion</td>
-</tr>
-
-<tr>
-<td>Weather Systems</td>
-<td>Pressure Changes</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Media and Interactive Resources</h2>
-
-<div class="visual-box">
-
-<iframe
-height="450"
-src="https://www.youtube.com/embed/HkSXiHz9vUc"
-title="Kinetic Molecular Theory of Gases"
-allowfullscreen>
-</iframe>
-
-<p class="caption">
-Video: Introduction to the Kinetic Molecular Theory and Gas Behavior
-</p>
-
-</div>
-
-<div class="visual-box">
-
-<iframe
-height="600"
-src="https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html">
-</iframe>
-
-<p class="caption">
-Interactive Simulation: Explore how particle motion, temperature, volume, and pressure affect gases.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Common Misconceptions</h2>
-
-<div class="key-box">
-
-<ul>
-<li>Gas particles are not stationary; they move constantly.</li>
-<li>Gas particles do not expand themselves; the space between them increases.</li>
-<li>Pressure is not caused by the weight of the gas but by particle collisions.</li>
-<li>Heating does not create particles; it increases particle kinetic energy.</li>
-<li>Gas particles still have mass even though gases have low density.</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Check Your Understanding</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> Why are gases much more compressible than liquids?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas particles are separated by large empty spaces, allowing them to be compressed significantly.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> What causes gas pressure?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas pressure is caused by collisions of gas particles with the walls of a container.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> Explain diffusion using a real-life example.</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-The smell of perfume spreading across a room is an example of diffusion.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> What happens to particle motion when temperature increases?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Particles move faster because their average kinetic energy increases.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> Which Kinetic Molecular Theory assumption explains why gases have low density?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas particles occupy negligible volume compared to the size of the container, leaving large spaces between particles.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> Why does a balloon expand when heated?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Heating increases particle kinetic energy, causing particles to move faster and spread farther apart.
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Lesson Summary</h2>
-
-<ul>
-<li>Gases have no definite shape or volume and expand to fill their containers.</li>
-<li>Gases are highly compressible because large spaces exist between particles.</li>
-<li>Diffusion and effusion result from constant random particle motion.</li>
-<li>The Kinetic Molecular Theory explains gas behavior through particle motion and collisions.</li>
-<li>Temperature is directly related to average kinetic energy.</li>
-<li>Gas pressure results from particle collisions with container walls.</li>
-<li>The properties of gases explain many everyday and industrial phenomena.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Quiz →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 1: Introduction to Chemical Nomenclature</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 1 · SAS #17</div>
+                <h1>Introduction to Chemical Nomenclature</h1>
+                <p>
+                    One formula can tell us which atoms are present. A systematic name lets people communicate that
+                    composition clearly. How do we decide which naming rules to use?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#classify">Classify</a><a href="#ions">Ions</a
+                    ><a href="#naming">Ionic names</a><a href="#examples">Examples</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>By the end of this lesson, you should be able to:</p>
+                <ul>
+                    <li>Explain why standardized chemical names are useful.</li>
+                    <li>
+                        Use the formula and context to recognize common ionic compounds, binary molecular compounds,
+                        acids, and hydroxide bases.
+                    </li>
+                    <li>Identify common monatomic ions and their charges.</li>
+                    <li>
+                        Name binary ionic compounds containing fixed-charge metals using the cation name followed by the
+                        anion name ending in <em>-ide</em>.
+                    </li>
+                    <li>Explain how charges support a compound’s formula and check common naming errors.</li>
+                </ul>
+                <div class="note">
+                    <strong>Chapter connection:</strong> Chapter 4 explored what chemical formulas tell us about
+                    composition. In Chapter 5, we use formula patterns to select appropriate naming rules. This lesson
+                    focuses on classification and fixed-charge binary ionic names; subsequent lessons develop
+                    variable-charge and polyatomic ions, molecular names, and acids and bases.
+                </div>
+            </section>
+            <section class="card" id="classify">
+                <h2>1. Start by identifying the compound</h2>
+                <p>
+                    <strong>Chemical nomenclature</strong> is the system of rules for naming substances. IUPAC provides
+                    internationally used recommendations for chemical names. Common names such as water and ammonia are
+                    also widely used, so a label or context helps us decide which name is intended.
+                </p>
+                <p>
+                    Before applying a naming pattern, look at the elements, recognizable ions, and physical-state or
+                    solution information. The table shows useful introductory patterns, not rules that classify every
+                    substance.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Look for</th>
+                                <th>Typical example</th>
+                                <th>How it helps</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Metal with a nonmetal</td>
+                                <td>NaCl</td>
+                                <td>Typically ionic: sodium chloride.</td>
+                            </tr>
+                            <tr>
+                                <td>Nonmetals in a discrete molecule</td>
+                                <td>CO₂</td>
+                                <td>Typically molecular: carbon dioxide; prefixes will be developed later.</td>
+                            </tr>
+                            <tr>
+                                <td>Acid identified in water</td>
+                                <td>HCl(aq)</td>
+                                <td>Hydrochloric acid; <em>aq</em> means dissolved in water.</td>
+                            </tr>
+                            <tr>
+                                <td>Metal with hydroxide</td>
+                                <td>Ca(OH)₂</td>
+                                <td>
+                                    An ionic hydroxide named calcium hydroxide; a common introductory example of a base.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Ammonium or another polyatomic ion</td>
+                                <td>(NH₄)₂SO₄</td>
+                                <td>
+                                    Ionic even though the formula contains only nonmetals; it contains ammonium and
+                                    sulfate ions.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    <strong>Watch the context:</strong> HCl(g) is hydrogen chloride gas; HCl(aq) is hydrochloric acid. A
+                    formula beginning with H is not automatically an acid in every context. Likewise, not every base
+                    contains OH⁻: ammonia, NH₃, acts as a base in water. Recognizing OH⁻ does not mean every substance
+                    containing an O–H group is an ionic hydroxide.
+                </div>
+                <div class="practice">
+                    <h3>Pause and think</h3>
+                    <p>Do NaCl and CO₂ use the same naming pattern?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            No. NaCl is ionic and is named sodium chloride. CO₂ is a binary molecular compound and is
+                            named carbon dioxide; the prefix <em>di-</em> indicates two oxygen atoms.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="ions">
+                <h2>2. Ions and electrical neutrality</h2>
+                <p>
+                    An <strong>ion</strong> is an atom or group of atoms with a net electrical charge. A
+                    <strong>cation</strong> is positive; an <strong>anion</strong> is negative. Ionic compounds consist
+                    of cations and anions in an electrically neutral overall ratio.
+                </p>
+                <p>
+                    A <strong>binary</strong> compound contains exactly two different elements. In the binary ionic
+                    examples here, a metal forms a cation and a nonmetal forms a monatomic anion. An ionic formula
+                    represents a <strong>formula unit</strong>, the simplest whole-number ratio of ions, rather than a
+                    separate molecule.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Common fixed-charge cation</th>
+                                <th>Charge</th>
+                                <th>Monatomic anion</th>
+                                <th>Charge</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Li⁺ lithium, Na⁺ sodium, K⁺ potassium</td>
+                                <td>1+</td>
+                                <td>F⁻ fluoride, Cl⁻ chloride, Br⁻ bromide, I⁻ iodide</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>Mg²⁺ magnesium, Ca²⁺ calcium</td>
+                                <td>2+</td>
+                                <td>O²⁻ oxide, S²⁻ sulfide</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>Al³⁺ aluminum</td>
+                                <td>3+</td>
+                                <td>N³⁻ nitride</td>
+                                <td>3−</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Why is magnesium chloride MgCl₂?</h3>
+                    <p>
+                        Mg²⁺ has a 2+ charge. Each Cl⁻ has a 1− charge. Two chloride ions balance one magnesium ion:
+                        (+2) + 2(−1) = 0. The formula is MgCl₂ and its name is <strong>magnesium chloride</strong>.
+                    </p>
+                </div>
+                <div class="note">
+                    The subscript records the ratio needed in the neutral formula; the name does not say “magnesium
+                    dichloride.” Forming a simple ionic compound is often introduced in terms of electron transfer and
+                    attraction between oppositely charged ions; real bonding is best treated as a spectrum.
+                </div>
+            </section>
+            <section class="card" id="naming">
+                <h2>3. Name a binary ionic compound</h2>
+                <ol>
+                    <li>
+                        <strong>Identify the ions.</strong> Find the metal cation first and the nonmetal anion second.
+                    </li>
+                    <li>
+                        <strong>Name the cation.</strong> For the fixed-charge metals in this lesson, use the element
+                        name: Na⁺ is sodium, Ca²⁺ is calcium.
+                    </li>
+                    <li>
+                        <strong>Name the anion.</strong> Use the nonmetal root plus <em>-ide</em>: chlorine becomes
+                        chloride; oxygen becomes oxide.
+                    </li>
+                    <li>
+                        <strong>Check.</strong> Confirm that the formula has the correct ion ratio and that the total
+                        charge is zero. Do not use mono-, di-, or other numerical prefixes for these ionic names.
+                    </li>
+                </ol>
+                <div class="worked">
+                    <h3>Worked example · Al₂O₃</h3>
+                    <p>
+                        <strong>Identify:</strong> Al is aluminum, a fixed-charge metal; O is oxygen, a nonmetal.<br /><strong
+                            >Check charges:</strong
+                        >
+                        2(Al³⁺) + 3(O²⁻) = +6 − 6 = 0.<br /><strong>Name:</strong> aluminum + oxide =
+                        <strong>aluminum oxide</strong>.
+                    </p>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Element</th>
+                                <th>Monatomic anion name</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Fluorine</td>
+                                <td>Fluoride</td>
+                                <td>LiF: lithium fluoride</td>
+                            </tr>
+                            <tr>
+                                <td>Chlorine</td>
+                                <td>Chloride</td>
+                                <td>KCl: potassium chloride</td>
+                            </tr>
+                            <tr>
+                                <td>Bromine</td>
+                                <td>Bromide</td>
+                                <td>CaBr₂: calcium bromide</td>
+                            </tr>
+                            <tr>
+                                <td>Oxygen</td>
+                                <td>Oxide</td>
+                                <td>MgO: magnesium oxide</td>
+                            </tr>
+                            <tr>
+                                <td>Sulfur</td>
+                                <td>Sulfide</td>
+                                <td>Na₂S: sodium sulfide</td>
+                            </tr>
+                            <tr>
+                                <td>Nitrogen</td>
+                                <td>Nitride</td>
+                                <td>Mg₃N₂: magnesium nitride</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    <strong>Coming next:</strong> Some metals can form ions with different charges. For example, FeCl₂
+                    is iron(II) chloride, while FeCl₃ is iron(III) chloride. The Roman numeral indicates the iron ion’s
+                    charge, not the number of iron atoms. Polyatomic ions also have their own names.
+                </div>
+            </section>
+            <section class="card" id="examples">
+                <h2>4. Try the naming process</h2>
+                <div class="grid">
+                    <div>
+                        <h3>Example A · K₂S</h3>
+                        <p>
+                            Potassium is a metal and sulfur is a nonmetal. K⁺ and S²⁻ balance in a 2 : 1 ratio. Name:
+                            <strong>potassium sulfide</strong>.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Example B · CaF₂</h3>
+                        <p>
+                            Calcium forms Ca²⁺ and fluorine forms F⁻. Two fluoride ions balance one calcium ion. Name:
+                            <strong>calcium fluoride</strong>.
+                        </p>
+                    </div>
+                </div>
+                <div class="practice">
+                    <h3>Think before opening</h3>
+                    <p>How would you name Li₃N? Explain why its subscripts are 3 and 1.</p>
+                    <details>
+                        <summary>Show one solution</summary>
+                        <p>
+                            Li⁺ is lithium and N³⁻ is nitride. Three lithium ions balance one nitride ion, giving Li₃N.
+                            Its name is <strong>lithium nitride</strong>.
+                        </p>
+                    </details>
+                </div>
+                <h3>Common errors</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Claim</th>
+                                <th>Better reasoning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>“NaCl is sodium chlorine.”</td>
+                                <td>The anion name ends in <em>-ide</em>: sodium chloride.</td>
+                            </tr>
+                            <tr>
+                                <td>“CaCl₂ is calcium dichloride.”</td>
+                                <td>Use the ions’ names without numerical prefixes: calcium chloride.</td>
+                            </tr>
+                            <tr>
+                                <td>“Na₂S is sodium sulfate.”</td>
+                                <td>S²⁻ is sulfide; sulfate is the different polyatomic ion SO₄²⁻.</td>
+                            </tr>
+                            <tr>
+                                <td>“A formula with more than two atoms must contain more than two elements.”</td>
+                                <td>Binary refers to the number of different elements. Al₂O₃ has two elements.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>5. Practice and drills</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong> to see an explanation. This practice
+                    does not record a quiz score; you may change your answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. Why do chemists use standardized names?</legend>
+                        <label><input type="radio" name="q1" value="0" /> To communicate clearly about substances</label
+                        ><label><input type="radio" name="q1" value="1" /> To replace all chemical formulas</label
+                        ><label
+                            ><input type="radio" name="q1" value="2" /> To make all compounds have the same
+                            properties</label
+                        ><label><input type="radio" name="q1" value="3" /> To show the color of every substance</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. Which formula is an ionic compound containing a metal and a nonmetal?</legend>
+                        <label><input type="radio" name="q2" value="0" /> CO₂</label
+                        ><label><input type="radio" name="q2" value="1" /> MgO</label
+                        ><label><input type="radio" name="q2" value="2" /> N₂O₅</label
+                        ><label><input type="radio" name="q2" value="3" /> PCl₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. Which compound is a binary molecular compound?</legend>
+                        <label><input type="radio" name="q3" value="0" /> NaCl</label
+                        ><label><input type="radio" name="q3" value="1" /> Ca(OH)₂</label
+                        ><label><input type="radio" name="q3" value="2" /> CO₂</label
+                        ><label><input type="radio" name="q3" value="3" /> KBr</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the correct name of KBr?</legend>
+                        <label><input type="radio" name="q4" value="0" /> Potassium bromine</label
+                        ><label><input type="radio" name="q4" value="1" /> Potassium bromate</label
+                        ><label><input type="radio" name="q4" value="2" /> Potassium monobromide</label
+                        ><label><input type="radio" name="q4" value="3" /> Potassium bromide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. What is the correct name of Al₂O₃?</legend>
+                        <label><input type="radio" name="q5" value="0" /> Aluminum oxide</label
+                        ><label><input type="radio" name="q5" value="1" /> Dialuminum trioxide</label
+                        ><label><input type="radio" name="q5" value="2" /> Aluminum oxygen</label
+                        ><label><input type="radio" name="q5" value="3" /> Aluminum(II) oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. What is the name of CaF₂?</legend>
+                        <label><input type="radio" name="q6" value="0" /> Calcium fluorine</label
+                        ><label><input type="radio" name="q6" value="1" /> Calcium fluoride</label
+                        ><label><input type="radio" name="q6" value="2" /> Calcium difluoride</label
+                        ><label><input type="radio" name="q6" value="3" /> Calcium fluorate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. Which name correctly matches Na₂S?</legend>
+                        <label><input type="radio" name="q7" value="0" /> Sodium sulfur</label
+                        ><label><input type="radio" name="q7" value="1" /> Disodium sulfide</label
+                        ><label><input type="radio" name="q7" value="2" /> Sodium sulfide</label
+                        ><label><input type="radio" name="q7" value="3" /> Sodium sulfate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. A student writes “magnesium dioxide” for MgO. Which correction is best?</legend>
+                        <label
+                            ><input type="radio" name="q8" value="0" /> Use magnesium oxygen because oxygen is
+                            unchanged.</label
+                        ><label
+                            ><input type="radio" name="q8" value="1" /> Use monomagnesium monoxide because both elements
+                            need prefixes.</label
+                        ><label
+                            ><input type="radio" name="q8" value="2" /> Use magnesium peroxide for every oxide.</label
+                        ><label
+                            ><input type="radio" name="q8" value="3" /> Use magnesium oxide; ionic names use the ion
+                            names without these prefixes.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. What is the charge of the oxide ion in a simple binary ionic compound?</legend>
+                        <label><input type="radio" name="q9" value="0" /> 2−</label
+                        ><label><input type="radio" name="q9" value="1" /> 1−</label
+                        ><label><input type="radio" name="q9" value="2" /> 1+</label
+                        ><label><input type="radio" name="q9" value="3" /> 2+</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. A sample is labeled HCl(aq). Which name and context match this notation?</legend>
+                        <label
+                            ><input type="radio" name="q10" value="0" /> Hydrogen chloride gas; the sample is
+                            gaseous.</label
+                        ><label
+                            ><input type="radio" name="q10" value="1" /> Hydrochloric acid; the compound is in aqueous
+                            solution.</label
+                        ><label
+                            ><input type="radio" name="q10" value="2" /> Hydrochlorite; the sample is an ionic
+                            oxide.</label
+                        ><label><input type="radio" name="q10" value="3" /> Hydrogen chloride; (aq) means solid.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. Which compound contains a polyatomic ion and therefore is not a binary compound?
+                        </legend>
+                        <label><input type="radio" name="q11" value="0" /> LiF</label
+                        ><label><input type="radio" name="q11" value="1" /> MgO</label
+                        ><label><input type="radio" name="q11" value="2" /> CaCO₃</label
+                        ><label><input type="radio" name="q11" value="3" /> K₂S</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which statement correctly describes FeCl₃?</legend>
+                        <label
+                            ><input type="radio" name="q12" value="0" /> It is named iron chloride with no charge
+                            information in every case.</label
+                        ><label
+                            ><input type="radio" name="q12" value="1" /> It is a molecular compound named iron
+                            trichloride.</label
+                        ><label><input type="radio" name="q12" value="2" /> Each chloride is 3−.</label
+                        ><label
+                            ><input type="radio" name="q12" value="3" /> The iron is Fe³⁺, so the name is iron(III)
+                            chloride.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>6. Key takeaways</h2>
+                <ul>
+                    <li>Identify the substance and relevant context before choosing a naming pattern.</li>
+                    <li>
+                        A binary ionic compound contains two elements; its formula unit represents an electrically
+                        neutral ratio of ions.
+                    </li>
+                    <li>
+                        For fixed-charge binary ionic compounds, name the metal cation first and the monatomic nonmetal
+                        anion with an <em>-ide</em> ending.
+                    </li>
+                    <li>
+                        Numerical prefixes such as di- are used in the binary molecular naming system, not in the
+                        fixed-charge ionic names practiced here.
+                    </li>
+                    <li>
+                        Formula patterns are helpful clues, but acids, bases, ammonium compounds, and polyatomic ions
+                        require context and further rules.
+                    </li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Teacher’s Guide #17, “Chemical Nomenclature |
+                    IUPAC Naming.”
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "0",
+                    explanation: "A shared naming system helps people identify and discuss substances consistently.",
+                },
+                q2: {
+                    answer: "1",
+                    explanation: "Magnesium is a metal and oxygen is a nonmetal; MgO is an ionic compound.",
+                },
+                q3: {
+                    answer: "2",
+                    explanation: "Carbon and oxygen are nonmetals; CO₂ is molecular and contains two elements.",
+                },
+                q4: {
+                    answer: "3",
+                    explanation:
+                        "Name the metal potassium first, then change bromine to bromide. Binary ionic compounds do not use numerical prefixes in this naming system.",
+                },
+                q5: {
+                    answer: "0",
+                    explanation:
+                        "Aluminum commonly forms Al³⁺ and oxygen forms O²⁻. Name the ions aluminum and oxide; no prefixes are used.",
+                },
+                q6: {
+                    answer: "1",
+                    explanation: "CaF₂ is named calcium fluoride. Its subscripts balance the charges of Ca²⁺ and F⁻.",
+                },
+                q7: {
+                    answer: "2",
+                    explanation:
+                        "The metal name remains sodium; the monatomic sulfur anion is sulfide. Sulfate is a different, polyatomic ion.",
+                },
+                q8: {
+                    answer: "3",
+                    explanation:
+                        "MgO is ionic: Mg²⁺ is magnesium and O²⁻ is oxide. Numerical prefixes belong to the binary molecular naming pattern discussed later.",
+                },
+                q9: {
+                    answer: "0",
+                    explanation:
+                        "The oxide ion is O²⁻. Its charge helps determine the ratio in an electrically neutral ionic compound.",
+                },
+                q10: {
+                    answer: "1",
+                    explanation:
+                        "(aq) indicates an aqueous solution. HCl(aq) is hydrochloric acid; HCl(g) is hydrogen chloride gas.",
+                },
+                q11: {
+                    answer: "2",
+                    explanation:
+                        "CaCO₃ contains calcium and the carbonate ion CO₃²⁻. It contains three elements, so it is not binary.",
+                },
+                q12: {
+                    answer: "3",
+                    explanation:
+                        "Three chloride ions carry a total charge of −3. Neutrality requires Fe³⁺, identified by the Roman numeral III. Variable-charge metals will be developed in the next lesson.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson1_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
 </html>
