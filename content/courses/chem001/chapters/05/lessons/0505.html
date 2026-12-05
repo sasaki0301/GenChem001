@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 5: Writing Ionic Formulas</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 5 · SAS #18</div>
+                <h1>Writing Chemical Formulas: Ionic Compounds and Hydroxides</h1>
+                <p>
+                    You can name CaCl₂ as calcium chloride. How can you work backward from the name and determine that
+                    the formula needs two chloride ions?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#clues">Name clues</a><a href="#charges">Ion charges</a
+                    ><a href="#balance">Balance</a><a href="#polyatomic">Polyatomic ions</a
+                    ><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>After this lesson, you should be able to:</p>
+                <ul>
+                    <li>Identify an ionic compound from its name and identify its cation and anion.</li>
+                    <li>Use common ion charges, including a Roman numeral, to determine the simplest neutral ratio.</li>
+                    <li>Write formulas for binary ionic compounds and those containing polyatomic ions.</li>
+                    <li>Use parentheses correctly for multiple polyatomic ions, including hydroxide.</li>
+                    <li>Check a formula by calculating its total ionic charge and explain common errors.</li>
+                </ul>
+                <div class="note">
+                    <strong>Chapter connection:</strong> Lessons 1–4 developed naming rules. SAS 18 reverses the
+                    process: interpret a name to write a formula. This lesson concentrates on ionic compounds and
+                    hydroxides; Lesson 6 will address molecular compounds, acids, and familiar substances.
+                </div>
+            </section>
+            <section class="card" id="clues">
+                <h2>1. Read the name before writing a formula</h2>
+                <p>
+                    A chemical name gives clues about composition. First identify the kind of substance and the naming
+                    pattern. Then choose the appropriate method.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Clue</th>
+                                <th>Method</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>calcium chloride</td>
+                                <td>metal + monatomic anion</td>
+                                <td>ionic: balance Ca²⁺ and Cl⁻</td>
+                            </tr>
+                            <tr>
+                                <td>ammonium sulfate</td>
+                                <td>ammonium cation + polyatomic anion</td>
+                                <td>ionic: balance NH₄⁺ and SO₄²⁻</td>
+                            </tr>
+                            <tr>
+                                <td>carbon dioxide</td>
+                                <td>two nonmetals; di- indicates atom count</td>
+                                <td>molecular: translate prefixes; Lesson 6</td>
+                            </tr>
+                            <tr>
+                                <td>hydrochloric acid</td>
+                                <td>acid name</td>
+                                <td>identify the related anion and acid context; Lesson 6</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Many ionic compounds contain a metal cation and a nonmetal anion, but a metal is not required:
+                    ammonium compounds contain the polyatomic cation NH₄⁺. Ionic formulas specify the smallest
+                    whole-number <strong>ratio of ions</strong> in a neutral formula unit; they do not represent a
+                    discrete molecule.
+                </p>
+                <div class="practice">
+                    <h3>Pause and think</h3>
+                    <p>What information does the name iron(III) chloride provide?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Iron(III) is Fe³⁺. Chloride is Cl⁻. Three chloride ions balance one iron(III) ion, so the
+                            formula is <strong>FeCl₃</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="charges">
+                <h2>2. Identify ion symbols and charges</h2>
+                <p>
+                    A <strong>cation</strong> has a positive charge; an <strong>anion</strong> has a negative charge.
+                    For a neutral ionic compound, the total positive and negative charges must add to zero.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Common cations</th>
+                                <th>Charge</th>
+                                <th>Common anions</th>
+                                <th>Charge</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Li⁺, Na⁺, K⁺, NH₄⁺</td>
+                                <td>1+</td>
+                                <td>F⁻ fluoride, Cl⁻ chloride, Br⁻ bromide</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>Mg²⁺, Ca²⁺</td>
+                                <td>2+</td>
+                                <td>O²⁻ oxide, S²⁻ sulfide</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>Al³⁺</td>
+                                <td>3+</td>
+                                <td>N³⁻ nitride</td>
+                                <td>3−</td>
+                            </tr>
+                            <tr>
+                                <td>Fe²⁺ iron(II); Fe³⁺ iron(III)</td>
+                                <td>2+ or 3+</td>
+                                <td>NO₃⁻ nitrate, OH⁻ hydroxide</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>Cu⁺ copper(I); Cu²⁺ copper(II)</td>
+                                <td>1+ or 2+</td>
+                                <td>SO₄²⁻ sulfate, CO₃²⁻ carbonate, PO₄³⁻ phosphate</td>
+                                <td>2− or 3−</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    A Roman numeral indicates the charge on <em>each</em> metal ion, not the number of metal atoms. Thus
+                    iron(III) is Fe³⁺, while iron(II) is Fe²⁺. The resulting number of ions is found by balancing
+                    charge.
+                </div>
+            </section>
+            <section class="card" id="balance">
+                <h2>3. Build a neutral binary ionic formula</h2>
+                <ol>
+                    <li>
+                        <strong>Identify the ions.</strong> Write the cation symbol and charge, then the anion symbol
+                        and charge.
+                    </li>
+                    <li>
+                        <strong>Balance charge.</strong> Find the smallest whole numbers of ions for which positive and
+                        negative charges cancel.
+                    </li>
+                    <li>
+                        <strong>Write the formula.</strong> Place the cation first and use subscripts for ion counts;
+                        omit a subscript of 1. Do not carry the individual charges into the neutral formula.
+                    </li>
+                    <li>
+                        <strong>Check.</strong> Multiply each ion’s charge by its count and confirm the total is zero.
+                        Reduce a common factor if present.
+                    </li>
+                </ol>
+                <div class="worked">
+                    <h3>Example A · sodium fluoride</h3>
+                    <p>Na⁺ and F⁻ balance in a 1 : 1 ratio: (+1) + (−1) = 0. The formula is <strong>NaF</strong>.</p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · calcium chloride</h3>
+                    <p>
+                        Ca²⁺ and Cl⁻ have unequal charge magnitudes. One Ca²⁺ needs two Cl⁻: (+2) + 2(−1) = 0. The
+                        formula is <strong>CaCl₂</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · aluminum oxide</h3>
+                    <p>
+                        Al³⁺ and O²⁻ need charges of equal magnitude. Two Al³⁺ give +6; three O²⁻ give −6. The formula
+                        is <strong>Al₂O₃</strong>. Check: 2(+3) + 3(−2) = 0.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Check after a shortcut:</strong> Crossing charge magnitudes can suggest subscripts, but
+                    reduce when necessary. For Mg²⁺ and O²⁻, a 2 : 2 ratio reduces to 1 : 1, giving
+                    <strong>MgO</strong>, not Mg₂O₂. This charge-balance method applies to these ionic formulas; do not
+                    use it to determine subscripts from a molecular prefix name.
+                </div>
+                <div class="worked">
+                    <h3>Example D · iron(III) chloride</h3>
+                    <p>
+                        The numeral III gives Fe³⁺; chloride is Cl⁻. Three chloride ions balance one Fe³⁺:
+                        <strong>FeCl₃</strong>. Iron(II) chloride instead uses Fe²⁺ and has formula FeCl₂.
+                    </p>
+                </div>
+            </section>
+            <section class="card" id="polyatomic">
+                <h2>4. Formulas with polyatomic ions</h2>
+                <p>
+                    A polyatomic ion is a group of bonded atoms carrying an overall charge. Keep its internal formula
+                    intact when balancing ions. Use parentheses when more than one copy of that ion is needed.
+                </p>
+                <div class="worked">
+                    <h3>Example A · calcium nitrate</h3>
+                    <p>
+                        Calcium is Ca²⁺; nitrate is NO₃⁻. Two nitrate ions balance one calcium ion. Write
+                        <strong>Ca(NO₃)₂</strong>. The outside 2 multiplies the whole group: each formula unit has two
+                        nitrogen atoms and six oxygen atoms.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · aluminum sulfate</h3>
+                    <p>
+                        Al³⁺ and SO₄²⁻ balance as 2 Al³⁺ and 3 SO₄²⁻: <strong>Al₂(SO₄)₃</strong>. The total charge is
+                        2(+3) + 3(−2) = 0.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · ammonium phosphate</h3>
+                    <p>
+                        NH₄⁺ and PO₄³⁻ balance as 3 : 1. The formula is <strong>(NH₄)₃PO₄</strong>. Parentheses surround
+                        ammonium because there are three ammonium ions; phosphate has no parentheses because there is
+                        one.
+                    </p>
+                </div>
+                <div class="note">
+                    With one polyatomic ion, parentheses and a subscript 1 are unnecessary: write NaNO₃, not Na(NO₃)₁.
+                    Do not change NO₃⁻ to NO₆⁻ to represent two nitrates; write (NO₃)₂.
+                </div>
+            </section>
+            <section class="card" id="hydroxides">
+                <h2>5. Write common hydroxide formulas</h2>
+                <p>
+                    For ionic hydroxides, balance the cation’s charge with hydroxide, OH⁻, just as for other ionic
+                    compounds. Many hydroxides act as bases in water; solubility varies. Not every base contains OH in
+                    its original formula: ammonia, NH₃, can act as a base in water.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Ions</th>
+                                <th>Charge check</th>
+                                <th>Formula</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>sodium hydroxide</td>
+                                <td>Na⁺, OH⁻</td>
+                                <td>+1 − 1 = 0</td>
+                                <td>NaOH</td>
+                            </tr>
+                            <tr>
+                                <td>calcium hydroxide</td>
+                                <td>Ca²⁺, OH⁻</td>
+                                <td>+2 + 2(−1) = 0</td>
+                                <td>Ca(OH)₂</td>
+                            </tr>
+                            <tr>
+                                <td>iron(III) hydroxide</td>
+                                <td>Fe³⁺, OH⁻</td>
+                                <td>+3 + 3(−1) = 0</td>
+                                <td>Fe(OH)₃</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>Write the formula for copper(II) hydroxide and check the total charge.</p>
+                    <details>
+                        <summary>Show one solution</summary>
+                        <p>Cu²⁺ needs two OH⁻ ions. The formula is <strong>Cu(OH)₂</strong>, and (+2) + 2(−1) = 0.</p>
+                    </details>
+                </div>
+            </section>
+            <section class="card">
+                <h2>6. Check and correct</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Attempt</th>
+                                <th>Correction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CaCl for calcium chloride</td>
+                                <td>Ca²⁺ requires two Cl⁻ ions: CaCl₂.</td>
+                            </tr>
+                            <tr>
+                                <td>Mg₂O₂ for magnesium oxide</td>
+                                <td>The 2 : 2 ratio reduces to 1 : 1: MgO.</td>
+                            </tr>
+                            <tr>
+                                <td>CaNO₃ for calcium nitrate</td>
+                                <td>Ca²⁺ requires two nitrate ions: Ca(NO₃)₂.</td>
+                            </tr>
+                            <tr>
+                                <td>Al₃(SO₄)₂ for aluminum sulfate</td>
+                                <td>3(+3) + 2(−2) ≠ 0. Use Al₂(SO₄)₃.</td>
+                            </tr>
+                            <tr>
+                                <td>FeCl₂ for iron(III) chloride</td>
+                                <td>Iron(III) is Fe³⁺, requiring three chloride ions: FeCl₃.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>7. Practice and drills</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong>. Practice gives an explanation but does
+                    not record a quiz score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. What is the first useful step when writing a formula from a chemical name?</legend>
+                        <label
+                            ><input type="radio" name="q1" value="0" /> Identify the type of compound and the clues in
+                            its name</label
+                        ><label
+                            ><input type="radio" name="q1" value="1" /> Add subscripts 2 and 3 to every formula</label
+                        ><label><input type="radio" name="q1" value="2" /> Reduce every formula to one atom</label
+                        ><label
+                            ><input type="radio" name="q1" value="3" /> Assume every compound contains a metal</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. Which ions are present in magnesium chloride?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Mg⁺ and Cl²⁻</label
+                        ><label><input type="radio" name="q2" value="1" /> Mg²⁺ and Cl⁻</label
+                        ><label><input type="radio" name="q2" value="2" /> Mg²⁻ and Cl⁺</label
+                        ><label><input type="radio" name="q2" value="3" /> Mg³⁺ and Cl²⁻</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. What is the formula for sodium fluoride?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Na₂F</label
+                        ><label><input type="radio" name="q3" value="1" /> NaF₂</label
+                        ><label><input type="radio" name="q3" value="2" /> NaF</label
+                        ><label><input type="radio" name="q3" value="3" /> Na₂F₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the formula for calcium chloride?</legend>
+                        <label><input type="radio" name="q4" value="0" /> CaCl</label
+                        ><label><input type="radio" name="q4" value="1" /> Ca₂Cl</label
+                        ><label><input type="radio" name="q4" value="2" /> Ca₂Cl₂</label
+                        ><label><input type="radio" name="q4" value="3" /> CaCl₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. What is the formula for magnesium oxide?</legend>
+                        <label><input type="radio" name="q5" value="0" /> MgO</label
+                        ><label><input type="radio" name="q5" value="1" /> Mg₂O</label
+                        ><label><input type="radio" name="q5" value="2" /> MgO₂</label
+                        ><label><input type="radio" name="q5" value="3" /> Mg₂O₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. What is the formula for aluminum oxide?</legend>
+                        <label><input type="radio" name="q6" value="0" /> AlO</label
+                        ><label><input type="radio" name="q6" value="1" /> Al₂O₃</label
+                        ><label><input type="radio" name="q6" value="2" /> Al₃O₂</label
+                        ><label><input type="radio" name="q6" value="3" /> AlO₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. Which formula represents iron(III) chloride?</legend>
+                        <label><input type="radio" name="q7" value="0" /> FeCl</label
+                        ><label><input type="radio" name="q7" value="1" /> FeCl₂</label
+                        ><label><input type="radio" name="q7" value="2" /> FeCl₃</label
+                        ><label><input type="radio" name="q7" value="3" /> Fe₃Cl</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. What does the Roman numeral in copper(II) nitrate specify?</legend>
+                        <label><input type="radio" name="q8" value="0" /> Two copper atoms per formula unit</label
+                        ><label><input type="radio" name="q8" value="1" /> Two nitrate ions by definition</label
+                        ><label><input type="radio" name="q8" value="2" /> The mass number of copper</label
+                        ><label><input type="radio" name="q8" value="3" /> The 2+ charge of the copper ion</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. What is the formula for calcium nitrate? Nitrate is NO₃⁻.</legend>
+                        <label><input type="radio" name="q9" value="0" /> Ca(NO₃)₂</label
+                        ><label><input type="radio" name="q9" value="1" /> CaNO₃</label
+                        ><label><input type="radio" name="q9" value="2" /> Ca₂NO₃</label
+                        ><label><input type="radio" name="q9" value="3" /> CaNO₆</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. What is the formula for aluminum sulfate? Sulfate is SO₄²⁻.</legend>
+                        <label><input type="radio" name="q10" value="0" /> AlSO₄</label
+                        ><label><input type="radio" name="q10" value="1" /> Al₂(SO₄)₃</label
+                        ><label><input type="radio" name="q10" value="2" /> Al₃(SO₄)₂</label
+                        ><label><input type="radio" name="q10" value="3" /> Al₂SO₄</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. Which formula is ammonium phosphate? Ammonium is NH₄⁺ and phosphate is PO₄³⁻.
+                        </legend>
+                        <label><input type="radio" name="q11" value="0" /> NH₄PO₄</label
+                        ><label><input type="radio" name="q11" value="1" /> NH₄(PO₄)₃</label
+                        ><label><input type="radio" name="q11" value="2" /> (NH₄)₃PO₄</label
+                        ><label><input type="radio" name="q11" value="3" /> (NH₄)₂PO₄</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. What is the formula for calcium hydroxide?</legend>
+                        <label><input type="radio" name="q12" value="0" /> CaOH</label
+                        ><label><input type="radio" name="q12" value="1" /> Ca₂OH</label
+                        ><label><input type="radio" name="q12" value="2" /> CaOH₂</label
+                        ><label><input type="radio" name="q12" value="3" /> Ca(OH)₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. What is the formula for iron(II) hydroxide?</legend>
+                        <label><input type="radio" name="q13" value="0" /> Fe(OH)₂</label
+                        ><label><input type="radio" name="q13" value="1" /> FeOH</label
+                        ><label><input type="radio" name="q13" value="2" /> Fe(OH)₃</label
+                        ><label><input type="radio" name="q13" value="3" /> Fe₂OH</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>14. A student writes CaCl for calcium chloride. What is the best correction?</legend>
+                        <label
+                            ><input type="radio" name="q14" value="0" /> CaCl is neutral because all formulas have one
+                            of each ion.</label
+                        ><label
+                            ><input type="radio" name="q14" value="1" /> Use CaCl₂ because Ca²⁺ needs two Cl⁻
+                            ions.</label
+                        ><label
+                            ><input type="radio" name="q14" value="2" /> Use Ca₂Cl because two Ca²⁺ balance one
+                            Cl⁻.</label
+                        ><label
+                            ><input type="radio" name="q14" value="3" /> Use CaCl₃ because the numeral always
+                            increases.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>15. Which statement about bases is correct?</legend>
+                        <label
+                            ><input type="radio" name="q15" value="0" /> Every base must contain OH in its original
+                            formula.</label
+                        ><label
+                            ><input type="radio" name="q15" value="1" /> Only ionic hydroxides can act as bases.</label
+                        ><label
+                            ><input type="radio" name="q15" value="2" /> Ammonia can act as a base in water even though
+                            NH₃ has no OH group.</label
+                        ><label
+                            ><input type="radio" name="q15" value="3" /> Every substance with an O–H bond is an ionic
+                            hydroxide.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>8. Key takeaways</h2>
+                <ul>
+                    <li>
+                        Choose the method using the compound name; ionic compounds are built from cations and anions.
+                    </li>
+                    <li>Use ion charges and the smallest whole-number ratio that makes the total charge zero.</li>
+                    <li>A Roman numeral gives the charge of each specified metal ion.</li>
+                    <li>Keep a polyatomic ion intact and use parentheses when more than one of it is needed.</li>
+                    <li>
+                        Use the same charge-balance method for ionic hydroxides; remember that not all bases contain
+                        hydroxide.
+                    </li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Student Activity Sheet #18, “Writing Chemical
+                    Formulas of Common Compounds.” Variable-charge and polyatomic examples extend the supplied material.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "0",
+                    explanation: "Identifying the compound type helps you select the correct formula-writing method.",
+                },
+                q2: { answer: "1", explanation: "Magnesium forms Mg²⁺ and chloride is Cl⁻." },
+                q3: {
+                    answer: "2",
+                    explanation: "Na⁺ and F⁻ balance in a 1 : 1 ratio, so the simplest formula is NaF.",
+                },
+                q4: { answer: "3", explanation: "Ca²⁺ requires two Cl⁻ ions to balance the charge: CaCl₂." },
+                q5: {
+                    answer: "0",
+                    explanation: "Mg²⁺ and O²⁻ balance 1 : 1. Mg₂O₂ has a reducible ratio, so MgO is the formula unit.",
+                },
+                q6: {
+                    answer: "1",
+                    explanation: "Two Al³⁺ ions contribute +6 and three O²⁻ ions contribute −6, giving Al₂O₃.",
+                },
+                q7: {
+                    answer: "2",
+                    explanation: "Iron(III) means Fe³⁺. Three Cl⁻ ions balance one Fe³⁺, giving FeCl₃.",
+                },
+                q8: {
+                    answer: "3",
+                    explanation:
+                        "Copper(II) identifies the cation Cu²⁺. The number of nitrate ions follows from charge balance.",
+                },
+                q9: {
+                    answer: "0",
+                    explanation:
+                        "Ca²⁺ requires two NO₃⁻ ions. Parentheses show that 2 applies to the whole nitrate group.",
+                },
+                q10: {
+                    answer: "1",
+                    explanation: "Two Al³⁺ ions give +6 and three SO₄²⁻ ions give −6; Al₂(SO₄)₃ is neutral.",
+                },
+                q11: {
+                    answer: "2",
+                    explanation: "Three NH₄⁺ ions balance one PO₄³⁻ ion. Parentheses group the three ammonium ions.",
+                },
+                q12: { answer: "3", explanation: "Ca²⁺ needs two OH⁻ ions. Ca(OH)₂ preserves each hydroxide group." },
+                q13: { answer: "0", explanation: "Fe²⁺ is balanced by two OH⁻ ions, so the formula is Fe(OH)₂." },
+                q14: { answer: "1", explanation: "The charge sum in CaCl would be +1. CaCl₂ gives (+2) + 2(−1) = 0." },
+                q15: {
+                    answer: "2",
+                    explanation:
+                        "Ammonia accepts a proton from water. Hydroxides are common bases, but the category of bases is broader.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson5_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
+</html>
