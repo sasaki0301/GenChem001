@@ -1,769 +1,883 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>The Combined Gas Law and Ideal Gas Law</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>The Combined Gas Law and Ideal Gas Law</h1>
-
-<div class="key-box">
-<strong>Real-World Scenario</strong><br><br>
-
-A scuba diver descends into deeper water and experiences increasing pressure. A weather balloon rises into the atmosphere where both temperature and pressure change. Engineers designing compressed gas systems must predict how gases behave when multiple variables change simultaneously.
-
-Individual gas laws describe relationships between two variables at a time. However, real situations often involve several changing variables. The Combined Gas Law and Ideal Gas Law allow scientists and engineers to analyze these more complex situations.
-</div>
-
-<div class="section">
-<h2>Learning Objectives</h2>
-
-<ul>
-<li>Apply the Combined Gas Law.</li>
-<li>Apply the Ideal Gas Law.</li>
-<li>Convert temperatures to Kelvin.</li>
-<li>Use appropriate gas law units.</li>
-<li>Solve pressure-volume-temperature problems.</li>
-<li>Determine unknown gas quantities using PV = nRT.</li>
-</ul>
-
-</div>
-
-<div class="section">
-<h2>Review of Earlier Gas Laws</h2>
-
-<p>
-In the previous lesson, we learned four important gas laws:
-</p>
-
-<table>
-<tr>
-<th>Law</th>
-<th>Variables</th>
-<th>Relationship</th>
-</tr>
-
-<tr>
-<td>Boyle's Law</td>
-<td>Pressure and Volume</td>
-<td>Inverse</td>
-</tr>
-
-<tr>
-<td>Charles's Law</td>
-<td>Volume and Temperature</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Gay-Lussac's Law</td>
-<td>Pressure and Temperature</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Avogadro's Law</td>
-<td>Volume and Moles</td>
-<td>Direct</td>
-</tr>
-
-</table>
-
-<p>
-The Combined Gas Law merges Boyle's, Charles's, and Gay-Lussac's Laws into a single equation.
-</p>
-
-</div>
-
-<div class="section">
-<h2>The Combined Gas Law</h2>
-
-<p>
-The Combined Gas Law relates pressure, volume, and temperature when the amount of gas remains constant.
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">P₁V₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">P₂V₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="key-box">
-Use the Combined Gas Law when pressure, volume, and temperature change but the number of moles remains constant.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Worked Example 1: Combined Gas Law</h2>
-
-<div class="example-box">
-
-<p>
-A gas occupies 2.00 L at 1.00 atm and 300 K. What volume will it occupy at 2.00 atm and 450 K?
-</p>
-
-<p><strong>Given:</strong></p>
-
-<ul>
-<li>P₁ = 1.00 atm</li>
-<li>V₁ = 2.00 L</li>
-<li>T₁ = 300 K</li>
-<li>P₂ = 2.00 atm</li>
-<li>T₂ = 450 K</li>
-</ul>
-
-<p><strong>Rearrange for V₂:</strong></p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">P₁V₁T₂</span>
-<span class="fraction-bottom">P₂T₁</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V₂ =</span>
-
-<span class="fraction">
-<span class="fraction-top">(1.00)(2.00)(450)</span>
-<span class="fraction-bottom">(2.00)(300)</span>
-</span>
-
-<span>= 1.50 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>The Ideal Gas Law</h2>
-
-<p>
-The Ideal Gas Law combines all four gas variables into one equation.
-</p>
-
-<div class="formula">
-PV = nRT
-</div>
-
-<table>
-<tr>
-<th>Symbol</th>
-<th>Meaning</th>
-</tr>
-
-<tr>
-<td>P</td>
-<td>Pressure</td>
-</tr>
-
-<tr>
-<td>V</td>
-<td>Volume</td>
-</tr>
-
-<tr>
-<td>n</td>
-<td>Number of moles</td>
-</tr>
-
-<tr>
-<td>R</td>
-<td>Gas constant</td>
-</tr>
-
-<tr>
-<td>T</td>
-<td>Temperature (Kelvin)</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>The Gas Constant (R)</h2>
-
-<p>
-The value of R depends on the pressure units used.
-</p>
-
-<table>
-<tr>
-<th>Value of R</th>
-<th>Pressure Unit</th>
-</tr>
-
-<tr>
-<td>0.0821 L·atm/mol·K</td>
-<td>atm</td>
-</tr>
-
-<tr>
-<td>8.314 L·kPa/mol·K</td>
-<td>kPa</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-For most General Chemistry problems, use:
-<br><br>
-R = 0.0821 L·atm/mol·K
-</div>
-
-</div>
-
-<div class="section">
-<h2>Worked Example 2: Solving for Pressure</h2>
-
-<div class="example-box">
-
-<p>
-Calculate the pressure of 1.50 mol of gas occupying 10.0 L at 300 K.
-</p>
-
-<div class="formula">
-PV = nRT
-</div>
-
-<p><strong>Rearrange for P:</strong></p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>P =</span>
-
-<span class="fraction">
-<span class="fraction-top">nRT</span>
-<span class="fraction-bottom">V</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>P =</span>
-
-<span class="fraction">
-<span class="fraction-top">(1.50)(0.0821)(300)</span>
-<span class="fraction-bottom">10.0</span>
-</span>
-
-<span>= 3.69 atm</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Worked Example 3: Solving for Volume</h2>
-
-<div class="example-box">
-
-<p>
-What volume will 2.00 mol of gas occupy at 1.00 atm and 273 K?
-</p>
-
-<p><strong>Rearrange for V:</strong></p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V =</span>
-
-<span class="fraction">
-<span class="fraction-top">nRT</span>
-<span class="fraction-bottom">P</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>V =</span>
-
-<span class="fraction">
-<span class="fraction-top">(2.00)(0.0821)(273)</span>
-<span class="fraction-bottom">1.00</span>
-</span>
-
-<span>= 44.8 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Standard Temperature and Pressure (STP)</h2>
-
-<p>
-STP provides a standard reference condition for gases.
-</p>
-
-<table>
-<tr>
-<th>Variable</th>
-<th>Value</th>
-</tr>
-
-<tr>
-<td>Temperature</td>
-<td>273 K (0°C)</td>
-</tr>
-
-<tr>
-<td>Pressure</td>
-<td>1 atm</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-At STP, 1 mole of an ideal gas occupies approximately 22.4 L.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Molar Volume at STP</h2>
-
-<div class="formula">
-1 mol gas = 22.4 L
-</div>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-How many liters will 3.00 mol of gas occupy at STP?
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span>3.00 mol × 22.4 L/mol = 67.2 L</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>When Should Each Gas Law Be Used?</h2>
-
-<table>
-<tr>
-<th>Situation</th>
-<th>Law Used</th>
-</tr>
-
-<tr>
-<td>P and V change</td>
-<td>Boyle's Law</td>
-</tr>
-
-<tr>
-<td>V and T change</td>
-<td>Charles's Law</td>
-</tr>
-
-<tr>
-<td>P and T change</td>
-<td>Gay-Lussac's Law</td>
-</tr>
-
-<tr>
-<td>V and n change</td>
-<td>Avogadro's Law</td>
-</tr>
-
-<tr>
-<td>P, V, and T change</td>
-<td>Combined Gas Law</td>
-</tr>
-
-<tr>
-<td>P, V, T, and n involved</td>
-<td>Ideal Gas Law</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Media and Interactive Resources</h2>
-
-<div class="visual-box">
-
-<iframe
-height="450"
-src="https://www.youtube.com/embed/pFaYMR2UAGE"
-title="Combined Gas Law and Ideal Gas Law"
-allowfullscreen>
-</iframe>
-
-<p class="caption">
-Video: Solving Combined Gas Law and Ideal Gas Law Problems
-</p>
-
-</div>
-
-<div class="visual-box">
-
-<iframe
-height="600"
-src="https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html">
-</iframe>
-
-<p class="caption">
-Interactive Simulation: Explore the relationships among pressure, volume, temperature, and moles.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Common Mistakes</h2>
-
-<div class="key-box">
-
-<ul>
-<li>Using Celsius instead of Kelvin.</li>
-<li>Using the wrong gas law.</li>
-<li>Forgetting to rearrange formulas correctly.</li>
-<li>Using inconsistent units.</li>
-<li>Using the wrong value of R.</li>
-<li>Confusing STP conditions with ordinary room conditions.</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Check Your Understanding</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> What law should be used if pressure, volume, and temperature all change?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Combined Gas Law
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> Why must temperature be expressed in Kelvin?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas laws require absolute temperature measurements.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> What is the value of pressure at STP?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-1 atm
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> What volume does 1 mole of an ideal gas occupy at STP?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-22.4 L
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> Which law includes pressure, volume, temperature, and moles in a single equation?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Ideal Gas Law
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> What does the symbol n represent in PV = nRT?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Number of moles of gas
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Lesson Summary</h2>
-
-<ul>
-<li>The Combined Gas Law relates pressure, volume, and temperature when moles remain constant.</li>
-<li>The Ideal Gas Law combines pressure, volume, temperature, and moles into one equation.</li>
-<li>Temperature must always be expressed in Kelvin.</li>
-<li>The gas constant R links the variables in the Ideal Gas Law.</li>
-<li>STP is defined as 273 K and 1 atm.</li>
-<li>At STP, one mole of an ideal gas occupies approximately 22.4 L.</li>
-<li>Gas laws allow scientists and engineers to predict gas behavior in complex systems.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Quiz →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 3: Naming Binary Molecular Compounds</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 3 · SAS #17</div>
+                <h1>Naming Binary Molecular Compounds</h1>
+                <p>
+                    Carbon monoxide and carbon dioxide contain the same two elements, but they have different formulas
+                    and properties. How can a name tell us the number of atoms in each molecule?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#molecular">Identify</a><a href="#prefixes">Prefixes</a
+                    ><a href="#naming">Naming</a><a href="#writing">Formula writing</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>After this lesson, you should be able to:</p>
+                <ul>
+                    <li>
+                        Recognize common binary molecular compounds and distinguish their naming pattern from that of
+                        ionic compounds.
+                    </li>
+                    <li>Use numerical prefixes to indicate the number of atoms in a molecular formula.</li>
+                    <li>
+                        Name binary molecular compounds from their formulas and write formulas from their prefix names.
+                    </li>
+                    <li>Apply the conventions for mono- and common oxide spellings.</li>
+                    <li>
+                        Identify common errors and explain why molecular formulas are not reduced when naming a
+                        specified molecule.
+                    </li>
+                </ul>
+                <div class="note">
+                    <strong>Connect to Lessons 1 and 2:</strong> Ionic compounds are named from their cations and
+                    anions. Binary molecular compounds use a different naming pattern: prefixes indicate atom counts.
+                    Acids and bases have additional rules in Lesson 4.
+                </div>
+            </section>
+            <section class="card" id="molecular">
+                <h2>1. What is a binary molecular compound?</h2>
+                <p>
+                    A <strong>binary</strong> compound contains exactly two different elements. A
+                    <strong>molecular</strong> compound consists of discrete molecules whose atoms are joined by
+                    covalent bonds. Common examples in this lesson contain two nonmetals, such as CO₂ and PCl₃. “Binary”
+                    describes the number of element types, not the total number of atoms: N₂O₅ contains two elements and
+                    seven atoms per molecule.
+                </p>
+                <p>
+                    Two nonmetals in a formula are a useful clue, but context matters. Ammonium sulfate, (NH₄)₂SO₄, is
+                    ionic even though its elements are nonmetals. HCl(g) is hydrogen chloride, while HCl(aq) is
+                    hydrochloric acid. Use the stated substance and its context to choose a naming system.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Formula</th>
+                                <th>Classification</th>
+                                <th>Introductory naming pattern</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>MgCl₂</td>
+                                <td>Ionic: Mg²⁺ and Cl⁻</td>
+                                <td>magnesium chloride; no numerical prefixes</td>
+                            </tr>
+                            <tr>
+                                <td>PCl₃</td>
+                                <td>Binary molecular</td>
+                                <td>phosphorus trichloride; tri- shows three chlorine atoms</td>
+                            </tr>
+                            <tr>
+                                <td>CO and CO₂</td>
+                                <td>Binary molecular</td>
+                                <td>carbon monoxide and carbon dioxide; distinct atom counts</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    A molecular formula gives the actual numbers of atoms in a molecule. The empirical formula gives
+                    only the simplest whole-number ratio. Do not reduce a given molecular formula before applying its
+                    prefix name.
+                </div>
+            </section>
+            <section class="card" id="prefixes">
+                <h2>2. Numerical prefixes</h2>
+                <p>
+                    Prefixes tell us how many atoms of an element are present in one molecule. In the standard
+                    introductory binary naming pattern, the prefix belongs to the element that immediately follows it.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>mono-</td>
+                                <td>6</td>
+                                <td>hexa-</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>di-</td>
+                                <td>7</td>
+                                <td>hepta-</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>tri-</td>
+                                <td>8</td>
+                                <td>octa-</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>tetra-</td>
+                                <td>9</td>
+                                <td>nona-</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>penta-</td>
+                                <td>10</td>
+                                <td>deca-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Reading a name · dinitrogen trioxide</h3>
+                    <p>
+                        <strong>Di-</strong> nitrogen means two nitrogen atoms. <strong>Tri-</strong> oxide means three
+                        oxygen atoms. The molecular formula is <strong>N₂O₃</strong>.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Special use of mono-:</strong> Omit mono- for the first element when only one atom is
+                    present, but use it for a single atom of the second element. CO is carbon <strong>monoxide</strong>,
+                    not monocarbon monoxide.
+                </div>
+            </section>
+            <section class="card" id="naming">
+                <h2>3. From formula to name</h2>
+                <ol>
+                    <li>
+                        <strong>Identify the naming pattern.</strong> Confirm that the substance is a suitable binary
+                        molecular compound in the given context.
+                    </li>
+                    <li>
+                        <strong>Name the first element.</strong> Use its element name and add its prefix when there is
+                        more than one atom. Do not write mono- for a single first atom.
+                    </li>
+                    <li>
+                        <strong>Name the second element.</strong> Use the appropriate prefix, then the element root with
+                        the ending <em>-ide</em>. Include mono- when there is one second atom.
+                    </li>
+                    <li>
+                        <strong>Check atom counts.</strong> Read each prefix back against the formula and apply familiar
+                        spelling adjustments.
+                    </li>
+                </ol>
+                <div class="worked">
+                    <h3>Example A · PCl₃</h3>
+                    <p>
+                        There is one phosphorus atom, so write <strong>phosphorus</strong> without mono-. Three chlorine
+                        atoms become <strong>trichloride</strong>. The name is <strong>phosphorus trichloride</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · N₂O₅</h3>
+                    <p>
+                        Two nitrogen atoms give <strong>dinitrogen</strong>. Five oxygen atoms give
+                        <strong>pentoxide</strong>. The name is <strong>dinitrogen pentoxide</strong>.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Spelling before oxide:</strong> Prefix vowels are sometimes omitted for ease of
+                    pronunciation. Common examples are mono- + oxide → <strong>monoxide</strong>, tetra- + oxide →
+                    <strong>tetroxide</strong>, and penta- + oxide → <strong>pentoxide</strong>. Learn these spellings
+                    as part of the names.
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Formula</th>
+                                <th>Count per molecule</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CO</td>
+                                <td>1 C, 1 O</td>
+                                <td>carbon monoxide</td>
+                            </tr>
+                            <tr>
+                                <td>CO₂</td>
+                                <td>1 C, 2 O</td>
+                                <td>carbon dioxide</td>
+                            </tr>
+                            <tr>
+                                <td>N₂O</td>
+                                <td>2 N, 1 O</td>
+                                <td>dinitrogen monoxide</td>
+                            </tr>
+                            <tr>
+                                <td>NO₂</td>
+                                <td>1 N, 2 O</td>
+                                <td>nitrogen dioxide</td>
+                            </tr>
+                            <tr>
+                                <td>SF₆</td>
+                                <td>1 S, 6 F</td>
+                                <td>sulfur hexafluoride</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>Name N₂O₄ and explain both prefixes.</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Two nitrogen atoms give <strong>dinitrogen</strong>; four oxygen atoms give
+                            <strong>tetroxide</strong>. The name is dinitrogen tetroxide.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="writing">
+                <h2>4. From name to molecular formula</h2>
+                <p>
+                    The same prefixes can be read in reverse. This is a useful extension of the module’s naming rules.
+                </p>
+                <ol>
+                    <li>Write the symbol of the first named element, followed by the symbol of the second.</li>
+                    <li>
+                        Translate each prefix into a subscript. If the first element has no prefix, it represents one
+                        atom in this introductory pattern.
+                    </li>
+                    <li>
+                        Do not write a subscript 1. Keep the specified atom counts; do not reduce them as if finding an
+                        empirical formula.
+                    </li>
+                    <li>Read the formula back against the name.</li>
+                </ol>
+                <div class="worked">
+                    <h3>Example A · sulfur trioxide</h3>
+                    <p>One sulfur atom → S. Three oxygen atoms → O₃. The formula is <strong>SO₃</strong>.</p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · dinitrogen tetroxide</h3>
+                    <p>
+                        Di- gives N₂; tetra- gives O₄. The molecular formula is <strong>N₂O₄</strong>. It is not
+                        rewritten as NO₂, which specifies a different number of atoms per molecule.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · diphosphorus pentoxide</h3>
+                    <p>
+                        Di- gives P₂, and penta- gives O₅: <strong>P₂O₅</strong>. This is the formula specified by the
+                        name; P₂O₅ is also the empirical formula corresponding to the molecular formula P₄O₁₀.
+                    </p>
+                </div>
+                <div class="note">
+                    Prefixes communicate composition; they do not by themselves prove that a substance with any imagined
+                    formula is stable or identify its structure. Established common names such as water (H₂O) and
+                    ammonia (NH₃) remain widely used, and some substances have other accepted names.
+                </div>
+            </section>
+            <section class="card">
+                <h2>5. Avoid common errors</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Attempt</th>
+                                <th>Check and correction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CO₂ = carbon oxide</td>
+                                <td>Use the second-element prefix for two oxygen atoms: carbon dioxide.</td>
+                            </tr>
+                            <tr>
+                                <td>CO = carbon dioxide</td>
+                                <td>CO has one oxygen atom: carbon monoxide. CO₂ is carbon dioxide.</td>
+                            </tr>
+                            <tr>
+                                <td>N₂O₃ = nitrogen trioxide</td>
+                                <td>The first element has two atoms: dinitrogen trioxide.</td>
+                            </tr>
+                            <tr>
+                                <td>MgCl₂ = magnesium dichloride</td>
+                                <td>MgCl₂ is ionic. Name it magnesium chloride using the ionic naming rules.</td>
+                            </tr>
+                            <tr>
+                                <td>Dinitrogen tetroxide = NO₂</td>
+                                <td>
+                                    The prefixes give N₂O₄. Reducing the formula changes the stated molecular atom
+                                    counts.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="practice">
+                    <h3>Compare and explain</h3>
+                    <p>
+                        A student says SO₂ and SO₃ should both be called sulfur oxide because they contain sulfur and
+                        oxygen. What information is missing?
+                    </p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            The number of oxygen atoms differs. SO₂ is sulfur dioxide; SO₃ is sulfur trioxide. The
+                            prefixes distinguish their molecular compositions.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Practice and drills</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong>. These practice questions give
+                    explanations but do not record a quiz score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. Which compound is named using binary molecular prefixes?</legend>
+                        <label><input type="radio" name="q1" value="0" /> NaCl</label
+                        ><label><input type="radio" name="q1" value="1" /> CO₂</label
+                        ><label><input type="radio" name="q1" value="2" /> CaO</label
+                        ><label><input type="radio" name="q1" value="3" /> KBr</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What does the prefix tetra- indicate?</legend>
+                        <label><input type="radio" name="q2" value="0" /> One atom</label
+                        ><label><input type="radio" name="q2" value="1" /> Two atoms</label
+                        ><label><input type="radio" name="q2" value="2" /> Three atoms</label
+                        ><label><input type="radio" name="q2" value="3" /> Four atoms</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. What is the name of CO?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Carbon monoxide</label
+                        ><label><input type="radio" name="q3" value="1" /> Carbon oxide</label
+                        ><label><input type="radio" name="q3" value="2" /> Monocarbon monoxide</label
+                        ><label><input type="radio" name="q3" value="3" /> Carbon dioxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the name of N₂O₃?</legend>
+                        <label><input type="radio" name="q4" value="0" /> Nitrogen trioxide</label
+                        ><label><input type="radio" name="q4" value="1" /> Nitrogen(III) oxide</label
+                        ><label><input type="radio" name="q4" value="2" /> Dinitrogen trioxide</label
+                        ><label><input type="radio" name="q4" value="3" /> Dinitrogen oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. What is the name of PCl₅?</legend>
+                        <label><input type="radio" name="q5" value="0" /> Phosphorus chloride</label
+                        ><label><input type="radio" name="q5" value="1" /> Phosphorus pentachloride</label
+                        ><label><input type="radio" name="q5" value="2" /> Phosphorus pentachlorate</label
+                        ><label><input type="radio" name="q5" value="3" /> Monophosphorus chloride</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. What is the formula of sulfur trioxide?</legend>
+                        <label><input type="radio" name="q6" value="0" /> SO₃</label
+                        ><label><input type="radio" name="q6" value="1" /> S₃O</label
+                        ><label><input type="radio" name="q6" value="2" /> S₃O₂</label
+                        ><label><input type="radio" name="q6" value="3" /> SO₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. What is the formula of dinitrogen tetroxide?</legend>
+                        <label><input type="radio" name="q7" value="0" /> NO₄</label
+                        ><label><input type="radio" name="q7" value="1" /> N₂O₃</label
+                        ><label><input type="radio" name="q7" value="2" /> N₄O₂</label
+                        ><label><input type="radio" name="q7" value="3" /> N₂O₄</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. Which name correctly distinguishes CO from CO₂?</legend>
+                        <label
+                            ><input type="radio" name="q8" value="0" /> CO is carbon dioxide and CO₂ is carbon
+                            monoxide.</label
+                        ><label><input type="radio" name="q8" value="1" /> Both are named carbon oxide.</label
+                        ><label
+                            ><input type="radio" name="q8" value="2" /> CO is carbon monoxide and CO₂ is carbon
+                            dioxide.</label
+                        ><label
+                            ><input type="radio" name="q8" value="3" /> CO is carbon(I) oxide and CO₂ is carbon(II)
+                            oxide.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. A student names N₂O₅ “dinitrogen pentaoxide.” What is the usual spelling?</legend>
+                        <label><input type="radio" name="q9" value="0" /> Dinitrogen monoxide</label
+                        ><label><input type="radio" name="q9" value="1" /> Dinitrogen pentoxide</label
+                        ><label><input type="radio" name="q9" value="2" /> Nitrogen pentoxide</label
+                        ><label><input type="radio" name="q9" value="3" /> Dinitrogen pentaoxygen</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. Why is P₄O₁₀ not reduced to P₂O₅ when naming the molecular formula?</legend>
+                        <label
+                            ><input type="radio" name="q10" value="0" /> The molecular formula states the actual number
+                            of each kind of atom in a molecule.</label
+                        ><label
+                            ><input type="radio" name="q10" value="1" /> Subscripts are never used for nonmetals.</label
+                        ><label
+                            ><input type="radio" name="q10" value="2" /> The formula must show the simplest ratio of
+                            ions.</label
+                        ><label
+                            ><input type="radio" name="q10" value="3" /> The prefix system cannot describe numbers
+                            greater than five.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>11. Which is the correct name for N₂O₄?</legend>
+                        <label><input type="radio" name="q11" value="0" /> Nitrogen tetroxide</label
+                        ><label><input type="radio" name="q11" value="1" /> Dinitrogen tetraoxide</label
+                        ><label><input type="radio" name="q11" value="2" /> Dinitrogen dioxide</label
+                        ><label><input type="radio" name="q11" value="3" /> Dinitrogen tetroxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which comparison correctly uses the introductory naming patterns?</legend>
+                        <label
+                            ><input type="radio" name="q12" value="0" /> MgCl₂ is magnesium dichloride; PCl₃ is
+                            phosphorus chloride.</label
+                        ><label><input type="radio" name="q12" value="1" /> Both compounds need Roman numerals.</label
+                        ><label
+                            ><input type="radio" name="q12" value="2" /> MgCl₂ is magnesium chloride; PCl₃ is phosphorus
+                            trichloride.</label
+                        ><label
+                            ><input type="radio" name="q12" value="3" /> Both compounds require prefixes on the first
+                            element.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. What formula corresponds to diphosphorus pentoxide?</legend>
+                        <label><input type="radio" name="q13" value="0" /> PO₅</label
+                        ><label><input type="radio" name="q13" value="1" /> P₂O₅</label
+                        ><label><input type="radio" name="q13" value="2" /> P₅O₂</label
+                        ><label><input type="radio" name="q13" value="3" /> P₂O₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>14. What is the correct name for SF₆?</legend>
+                        <label><input type="radio" name="q14" value="0" /> Sulfur hexafluoride</label
+                        ><label><input type="radio" name="q14" value="1" /> Sulfur hexafluorine</label
+                        ><label><input type="radio" name="q14" value="2" /> Monosulfur fluoride</label
+                        ><label><input type="radio" name="q14" value="3" /> Sulfur(VI) fluoride</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>
+                            15. A bottle contains HCl dissolved in water. Which naming approach is appropriate?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q15" value="0" /> Automatically call it hydrogen monochloride
+                            without considering state.</label
+                        ><label><input type="radio" name="q15" value="1" /> Name it as a binary ionic metal salt.</label
+                        ><label><input type="radio" name="q15" value="2" /> Reduce it to H₂Cl₂.</label
+                        ><label
+                            ><input type="radio" name="q15" value="3" /> Use the acid name hydrochloric acid for
+                            HCl(aq).</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>7. Key takeaways</h2>
+                <ul>
+                    <li>
+                        Binary molecular compounds contain two different elements; the prefix pattern in this lesson
+                        applies to common compounds of two nonmetals.
+                    </li>
+                    <li>
+                        The first element takes a prefix when there is more than one atom. The second element takes a
+                        prefix and an <em>-ide</em> ending.
+                    </li>
+                    <li>
+                        Keep mono- for one second-element atom, and use established spellings such as monoxide,
+                        tetroxide, and pentoxide.
+                    </li>
+                    <li>
+                        Translate prefixes into subscripts when writing a formula; retain the specified molecular atom
+                        counts.
+                    </li>
+                    <li>
+                        Recognize common names and use the context to distinguish molecular compounds, ionic compounds,
+                        and acids.
+                    </li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Teacher’s Guide #17, “Chemical Nomenclature |
+                    IUPAC Naming.” Formula writing and additional examples extend the module’s naming material.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation:
+                        "CO₂ contains carbon and oxygen, two nonmetals. Its name, carbon dioxide, uses a prefix to show the oxygen count.",
+                },
+                q2: { answer: "3", explanation: "Tetra- indicates four atoms of the element it modifies." },
+                q3: {
+                    answer: "0",
+                    explanation:
+                        "The first element is carbon; the mono- prefix is omitted there. One oxygen is named monoxide.",
+                },
+                q4: {
+                    answer: "2",
+                    explanation: "Two nitrogen atoms are dinitrogen, and three oxygen atoms are trioxide.",
+                },
+                q5: {
+                    answer: "1",
+                    explanation:
+                        "There is one phosphorus, so no mono- is used for it; five chlorine atoms are pentachloride.",
+                },
+                q6: {
+                    answer: "0",
+                    explanation:
+                        "An unprefixed first element is one sulfur atom; tri- indicates three oxygen atoms: SO₃.",
+                },
+                q7: {
+                    answer: "3",
+                    explanation:
+                        "Di- means two nitrogen atoms and tetr(a)- indicates four oxygen atoms. The molecular formula is N₂O₄.",
+                },
+                q8: {
+                    answer: "2",
+                    explanation: "The prefix on oxide distinguishes one oxygen atom (monoxide) from two (dioxide).",
+                },
+                q9: {
+                    answer: "1",
+                    explanation:
+                        "The a in penta- is commonly dropped before oxide: pentoxide. The first prefix di- is retained.",
+                },
+                q10: {
+                    answer: "0",
+                    explanation:
+                        "A molecular formula gives actual atom counts in a molecule. P₂O₅ is its empirical formula, not the same molecular formula.",
+                },
+                q11: {
+                    answer: "3",
+                    explanation:
+                        "Di- indicates two nitrogen atoms and tetra- indicates four oxygen atoms. The usual contracted spelling is tetroxide.",
+                },
+                q12: {
+                    answer: "2",
+                    explanation:
+                        "MgCl₂ is ionic and is named magnesium chloride. PCl₃ is molecular and uses tri- to show three chlorine atoms.",
+                },
+                q13: {
+                    answer: "1",
+                    explanation: "Di- specifies two phosphorus atoms and penta- specifies five oxygen atoms: P₂O₅.",
+                },
+                q14: {
+                    answer: "0",
+                    explanation: "One sulfur is named without mono-; six fluorine atoms give hexafluoride.",
+                },
+                q15: {
+                    answer: "3",
+                    explanation:
+                        "HCl(aq) is hydrochloric acid. HCl(g) is hydrogen chloride; the acid naming rules will be developed in Lesson 4.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson3_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
 </html>
