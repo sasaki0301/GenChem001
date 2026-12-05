@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 6: Molecular and Acid Formulas</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 6 · SAS #18</div>
+                <h1>Writing Formulas: Molecular Compounds, Acids, and Familiar Substances</h1>
+                <p>
+                    How can a name such as dinitrogen tetroxide tell you the number of atoms in a molecule? What extra
+                    clue does an acid name provide?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#choose">Choose a method</a
+                    ><a href="#molecular">Molecular formulas</a><a href="#acids">Acid formulas</a
+                    ><a href="#common">Familiar substances</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>After this lesson, you should be able to:</p>
+                <ul>
+                    <li>Select a formula-writing method using the compound name and context.</li>
+                    <li>Translate numerical prefixes into subscripts for binary molecular compounds.</li>
+                    <li>Write formulas for common binary acids and oxyacids from their names and related anions.</li>
+                    <li>
+                        Recognize formulas for several familiar substances from SAS 18 and distinguish common names from
+                        systematic prefix names.
+                    </li>
+                    <li>Check formulas and explain why a molecular formula is not reduced to its empirical ratio.</li>
+                </ul>
+                <div class="note">
+                    <strong>Connect to Lesson 5:</strong> You balanced ions to write ionic formulas. In this lesson,
+                    molecular prefixes directly specify atom counts, while familiar acid formulas can be constructed
+                    from their related anions. Lesson 4 introduced the acid names used here.
+                </div>
+            </section>
+            <section class="card" id="choose">
+                <h2>1. Choose a method</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Clue</th>
+                                <th>Method</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>calcium chloride</td>
+                                <td>metal cation and chloride anion</td>
+                                <td>Balance ion charges: CaCl₂.</td>
+                            </tr>
+                            <tr>
+                                <td>carbon dioxide</td>
+                                <td>binary molecular name with di-</td>
+                                <td>Translate prefixes: CO₂.</td>
+                            </tr>
+                            <tr>
+                                <td>hydrochloric acid</td>
+                                <td>binary acid name</td>
+                                <td>Identify chloride and write HCl(aq).</td>
+                            </tr>
+                            <tr>
+                                <td>ammonia</td>
+                                <td>familiar retained name</td>
+                                <td>Recognize or look up NH₃.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    These are useful introductory patterns. Context matters: HCl(g) is hydrogen chloride gas, while
+                    HCl(aq) is hydrochloric acid. Not every substance beginning with hydrogen is automatically an acid
+                    in every context, and not every acid is written with hydrogen first; CH₃COOH is acetic acid.
+                </p>
+            </section>
+            <section class="card" id="molecular">
+                <h2>2. Write binary molecular formulas from prefixes</h2>
+                <p>
+                    Many binary molecular compounds consist of two nonmetals. Their systematic prefix names state the
+                    number of atoms of each element in a molecule. A first element without a prefix is one atom in this
+                    naming pattern; the second element’s prefix specifies its count.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>mono-</td>
+                                <td>6</td>
+                                <td>hexa-</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>di-</td>
+                                <td>7</td>
+                                <td>hepta-</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>tri-</td>
+                                <td>8</td>
+                                <td>octa-</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>tetra-</td>
+                                <td>9</td>
+                                <td>nona-</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>penta-</td>
+                                <td>10</td>
+                                <td>deca-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <ol>
+                    <li>Write the element symbols in the order named.</li>
+                    <li>
+                        Translate each prefix into an atom-count subscript. No prefix on the first element means one
+                        atom in these examples.
+                    </li>
+                    <li>Omit a subscript of 1 and read the formula back against the name.</li>
+                    <li>Keep the stated molecular atom counts; do not reduce the subscripts.</li>
+                </ol>
+                <div class="worked">
+                    <h3>Example A · carbon dioxide</h3>
+                    <p>
+                        The unprefixed first element is one carbon atom, C. Di-oxide means two oxygen atoms, O₂. The
+                        molecular formula is <strong>CO₂</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · dinitrogen tetroxide</h3>
+                    <p>
+                        Di- indicates two nitrogen atoms; tetr(a)- indicates four oxygen atoms. The formula is
+                        <strong>N₂O₄</strong>. Its empirical formula is NO₂, but the two formulas specify different
+                        numbers of atoms per molecule.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · phosphorus trichloride</h3>
+                    <p>
+                        One phosphorus atom and three chlorine atoms give <strong>PCl₃</strong>. The name gives the
+                        subscripts; do not treat it as an ionic charge-balancing problem.
+                    </p>
+                </div>
+                <div class="note">
+                    Common oxide spellings contract a prefix vowel: <em>monoxide</em>, <em>tetroxide</em>, and
+                    <em>pentoxide</em> still indicate 1, 4, and 5 oxygen atoms, respectively. A name specifies
+                    composition, but a formula alone does not prove a substance is stable or uniquely determine its
+                    structure.
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>What formula is specified by sulfur hexafluoride?</p>
+                    <details>
+                        <summary>Show one solution</summary>
+                        <p>
+                            One sulfur atom is S; hexa- gives six fluorine atoms. The formula is <strong>SF₆</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="acids">
+                <h2>3. Write common acid formulas</h2>
+                <p>
+                    For the introductory inorganic acids below, identify the anion related to the acid name. Use its
+                    charge to determine the number of hydrogens needed for the neutral acid composition. We write
+                    <strong>(aq)</strong> when describing the acid in water. This bookkeeping does not imply that every
+                    acid ionizes completely.
+                </p>
+                <h3>Binary acids</h3>
+                <p>
+                    A name beginning <strong>hydro-</strong> and ending <strong>-ic acid</strong> commonly identifies a
+                    binary acid. Find the corresponding <em>-ide</em> anion.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Acid name</th>
+                                <th>Related anion</th>
+                                <th>Formula in water</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>hydrochloric acid</td>
+                                <td>chloride, Cl⁻</td>
+                                <td>HCl(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>hydrobromic acid</td>
+                                <td>bromide, Br⁻</td>
+                                <td>HBr(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>hydrosulfuric acid</td>
+                                <td>sulfide, S²⁻</td>
+                                <td>H₂S(aq)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Example · hydrosulfuric acid</h3>
+                    <p>
+                        Sulfide is S²⁻. Two H⁺ give a neutral composition: 2(+1) + (−2) = 0. The formula for the aqueous
+                        acid is <strong>H₂S(aq)</strong>.
+                    </p>
+                </div>
+                <h3>Oxyacids</h3>
+                <p>
+                    For the common oxyacids in this lesson, reverse the naming endings:
+                    <strong>-ic acid → -ate</strong> and <strong>-ous acid → -ite</strong>. Identify the correct
+                    oxyanion and use its charge. These oxyacid names do not use hydro-.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Acid name</th>
+                                <th>Related anion</th>
+                                <th>Formula in water</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>nitric acid</td>
+                                <td>nitrate, NO₃⁻</td>
+                                <td>HNO₃(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>nitrous acid</td>
+                                <td>nitrite, NO₂⁻</td>
+                                <td>HNO₂(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>sulfuric acid</td>
+                                <td>sulfate, SO₄²⁻</td>
+                                <td>H₂SO₄(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>sulfurous acid</td>
+                                <td>sulfite, SO₃²⁻</td>
+                                <td>H₂SO₃(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>phosphoric acid</td>
+                                <td>phosphate, PO₄³⁻</td>
+                                <td>H₃PO₄(aq)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Example · sulfuric acid</h3>
+                    <p>
+                        The -ic name corresponds to sulfate, SO₄²⁻. Two H⁺ balance its 2− charge, so the formula is
+                        <strong>H₂SO₄(aq)</strong>. Sulfurous acid instead corresponds to sulfite and has formula
+                        H₂SO₃(aq).
+                    </p>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>Write the formula for phosphoric acid using phosphate, PO₄³⁻.</p>
+                    <details>
+                        <summary>Show one solution</summary>
+                        <p>
+                            Phosphoric acid corresponds to phosphate. Three H⁺ balance the 3− anion, giving
+                            <strong>H₃PO₄(aq)</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="common">
+                <h2>4. Recognize familiar substances</h2>
+                <p>
+                    Some names are familiar names or organic names rather than the binary prefix names above. Recognize
+                    these formulas through study or a reliable reference; do not invent atom counts by applying the
+                    binary-prefix pattern to them.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Common formula representation</th>
+                                <th>Context or note</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>water</td>
+                                <td>H₂O</td>
+                                <td>One oxygen and two hydrogen atoms per molecule.</td>
+                            </tr>
+                            <tr>
+                                <td>ammonia</td>
+                                <td>NH₃</td>
+                                <td>Distinct from the ammonium ion NH₄⁺.</td>
+                            </tr>
+                            <tr>
+                                <td>ethanol</td>
+                                <td>C₂H₅OH</td>
+                                <td>A condensed representation; molecular formula C₂H₆O.</td>
+                            </tr>
+                            <tr>
+                                <td>acetic acid</td>
+                                <td>CH₃COOH</td>
+                                <td>Also written C₂H₄O₂; present in vinegar.</td>
+                            </tr>
+                            <tr>
+                                <td>acetone</td>
+                                <td>C₃H₆O</td>
+                                <td>A molecular formula; sometimes found in nail polish remover.</td>
+                            </tr>
+                            <tr>
+                                <td>sucrose</td>
+                                <td>C₁₂H₂₂O₁₁</td>
+                                <td>A molecular formula for table sugar.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    Condensed representations such as C₂H₅OH and CH₃COOH show grouping as well as composition. Count
+                    every atom to compare their molecular formulas. A molecular formula does not uniquely identify a
+                    structure: different substances may have the same molecular formula.
+                </div>
+            </section>
+            <section class="card">
+                <h2>5. Compare, check, and correct</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Attempt</th>
+                                <th>Better reasoning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dinitrogen tetroxide = NO₂</td>
+                                <td>The prefixes specify N₂O₄; reducing it changes the molecular atom count.</td>
+                            </tr>
+                            <tr>
+                                <td>Carbon monoxide = CO₂</td>
+                                <td>Mono- indicates one oxygen atom: CO.</td>
+                            </tr>
+                            <tr>
+                                <td>Sulfurous acid = H₂SO₄</td>
+                                <td>Sulfurous relates to sulfite, SO₃²⁻: H₂SO₃(aq). H₂SO₄(aq) is sulfuric acid.</td>
+                            </tr>
+                            <tr>
+                                <td>Ammonia = NH₄⁺</td>
+                                <td>Ammonia is NH₃. NH₄⁺ is ammonium, an ion.</td>
+                            </tr>
+                            <tr>
+                                <td>Hydrochloric acid = HCl(g)</td>
+                                <td>Use HCl(aq) for the acid solution; HCl(g) is hydrogen chloride.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="practice">
+                    <h3>Mixed example</h3>
+                    <p>Compare sodium chloride and sulfur dioxide. What method writes each formula?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Sodium chloride is ionic: Na⁺ and Cl⁻ balance to give <strong>NaCl</strong>. Sulfur dioxide
+                            is molecular: one sulfur and two oxygen atoms give <strong>SO₂</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Practice and drills</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong>. Practice gives an explanation but does
+                    not record a quiz score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. Which method should you use to write a formula from the name carbon dioxide?</legend>
+                        <label><input type="radio" name="q1" value="0" /> Balance metal and nonmetal ion charges</label
+                        ><label
+                            ><input type="radio" name="q1" value="1" /> Translate the prefixes into atom counts</label
+                        ><label><input type="radio" name="q1" value="2" /> Use a Roman numeral for carbon</label
+                        ><label><input type="radio" name="q1" value="3" /> Treat dioxide as a polyatomic ion</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What is the formula for carbon monoxide?</legend>
+                        <label><input type="radio" name="q2" value="0" /> CO</label
+                        ><label><input type="radio" name="q2" value="1" /> CO₂</label
+                        ><label><input type="radio" name="q2" value="2" /> C₂O</label
+                        ><label><input type="radio" name="q2" value="3" /> C₂O₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. What is the formula for dinitrogen tetroxide?</legend>
+                        <label><input type="radio" name="q3" value="0" /> NO₂</label
+                        ><label><input type="radio" name="q3" value="1" /> N₄O₂</label
+                        ><label><input type="radio" name="q3" value="2" /> N₂O₄</label
+                        ><label><input type="radio" name="q3" value="3" /> N₂O₅</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the formula for phosphorus trichloride?</legend>
+                        <label><input type="radio" name="q4" value="0" /> P₃Cl</label
+                        ><label><input type="radio" name="q4" value="1" /> PCl</label
+                        ><label><input type="radio" name="q4" value="2" /> P₂Cl₃</label
+                        ><label><input type="radio" name="q4" value="3" /> PCl₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. Which formula corresponds to sulfur hexafluoride?</legend>
+                        <label><input type="radio" name="q5" value="0" /> S₆F</label
+                        ><label><input type="radio" name="q5" value="1" /> SF₆</label
+                        ><label><input type="radio" name="q5" value="2" /> SF₂</label
+                        ><label><input type="radio" name="q5" value="3" /> S₆F₆</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>
+                            6. Why is N₂O₄ not reduced to NO₂ when writing the molecular formula for dinitrogen
+                            tetroxide?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q6" value="0" /> The name specifies two nitrogen and four oxygen
+                            atoms per molecule.</label
+                        ><label
+                            ><input type="radio" name="q6" value="1" /> All formulas must contain subscripts greater
+                            than one.</label
+                        ><label
+                            ><input type="radio" name="q6" value="2" /> Nitrogen and oxygen form only ionic
+                            compounds.</label
+                        ><label><input type="radio" name="q6" value="3" /> NO₂ contains no nitrogen.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. What is the formula for hydrochloric acid in water?</legend>
+                        <label><input type="radio" name="q7" value="0" /> HCl(g)</label
+                        ><label><input type="radio" name="q7" value="1" /> HClO(aq)</label
+                        ><label><input type="radio" name="q7" value="2" /> HCl(aq)</label
+                        ><label><input type="radio" name="q7" value="3" /> HClO₃(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. What is the formula for hydrobromic acid in water?</legend>
+                        <label><input type="radio" name="q8" value="0" /> HBrO(aq)</label
+                        ><label><input type="radio" name="q8" value="1" /> HBrO₃(aq)</label
+                        ><label><input type="radio" name="q8" value="2" /> H₂Br(aq)</label
+                        ><label><input type="radio" name="q8" value="3" /> HBr(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. What is the formula for nitric acid? Nitrate is NO₃⁻.</legend>
+                        <label><input type="radio" name="q9" value="0" /> HNO₂(aq)</label
+                        ><label><input type="radio" name="q9" value="1" /> HNO₃(aq)</label
+                        ><label><input type="radio" name="q9" value="2" /> H₂NO₃(aq)</label
+                        ><label><input type="radio" name="q9" value="3" /> H₃N(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. What is the formula for sulfurous acid? Sulfite is SO₃²⁻.</legend>
+                        <label><input type="radio" name="q10" value="0" /> H₂SO₃(aq)</label
+                        ><label><input type="radio" name="q10" value="1" /> H₂SO₄(aq)</label
+                        ><label><input type="radio" name="q10" value="2" /> HSO₃(aq)</label
+                        ><label><input type="radio" name="q10" value="3" /> H₃SO₃(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>11. What is the formula for sulfuric acid? Sulfate is SO₄²⁻.</legend>
+                        <label><input type="radio" name="q11" value="0" /> H₂SO₃(aq)</label
+                        ><label><input type="radio" name="q11" value="1" /> HSO₄(aq)</label
+                        ><label><input type="radio" name="q11" value="2" /> H₂SO₄(aq)</label
+                        ><label><input type="radio" name="q11" value="3" /> H₃SO₄(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which formula is commonly used for acetic acid?</legend>
+                        <label><input type="radio" name="q12" value="0" /> C₂H₅OH</label
+                        ><label><input type="radio" name="q12" value="1" /> NH₃</label
+                        ><label><input type="radio" name="q12" value="2" /> C₃H₆O</label
+                        ><label><input type="radio" name="q12" value="3" /> CH₃COOH</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. What is the formula of ammonia?</legend>
+                        <label><input type="radio" name="q13" value="0" /> NH₄⁺</label
+                        ><label><input type="radio" name="q13" value="1" /> NH₃</label
+                        ><label><input type="radio" name="q13" value="2" /> NO₂</label
+                        ><label><input type="radio" name="q13" value="3" /> HNO₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>14. Which formula is a common way to write ethanol?</legend>
+                        <label><input type="radio" name="q14" value="0" /> C₂H₅OH</label
+                        ><label><input type="radio" name="q14" value="1" /> CH₃COOH</label
+                        ><label><input type="radio" name="q14" value="2" /> C₁₂H₂₂O₁₁</label
+                        ><label><input type="radio" name="q14" value="3" /> CO₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>
+                            15. A student writes H₂SO₄ for sulfurous acid because both names contain sulfur. What is the
+                            best correction?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q15" value="0" /> Keep H₂SO₄ because sulfurous and sulfuric are
+                            identical.</label
+                        ><label
+                            ><input type="radio" name="q15" value="1" /> Use H₂S(aq), since all sulfur acids are
+                            binary.</label
+                        ><label
+                            ><input type="radio" name="q15" value="2" /> Use H₂SO₃(aq): sulfurous relates to sulfite,
+                            not sulfate.</label
+                        ><label
+                            ><input type="radio" name="q15" value="3" /> Use SO₃²⁻ alone as the neutral acid
+                            formula.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>7. Key takeaways</h2>
+                <ul>
+                    <li>Choose a method from the type of name and its context.</li>
+                    <li>
+                        Binary molecular prefixes translate directly into atom-count subscripts; retain the stated
+                        molecular formula.
+                    </li>
+                    <li>
+                        For the common acid names practiced here, identify the corresponding anion and its charge to
+                        write the acid composition.
+                    </li>
+                    <li>Distinguish aqueous acid names from names for the corresponding gases.</li>
+                    <li>
+                        Recognize familiar names such as ammonia, ethanol, and acetic acid; condensed formulas can show
+                        atom grouping.
+                    </li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Student Activity Sheet #18, “Writing Chemical
+                    Formulas of Common Compounds.” Further examples and clarifications extend the supplied material.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation:
+                        "Carbon dioxide is named using the binary molecular prefix pattern. No first prefix means one carbon; di- means two oxygen atoms.",
+                },
+                q2: {
+                    answer: "0",
+                    explanation: "The first unprefixed element is one carbon, and monoxide indicates one oxygen: CO.",
+                },
+                q3: {
+                    answer: "2",
+                    explanation: "Di- means two nitrogen atoms and tetra- means four oxygen atoms: N₂O₄.",
+                },
+                q4: {
+                    answer: "3",
+                    explanation: "No first prefix indicates one phosphorus; tri- indicates three chlorine atoms: PCl₃.",
+                },
+                q5: { answer: "1", explanation: "One sulfur atom and six fluorine atoms give SF₆." },
+                q6: {
+                    answer: "0",
+                    explanation:
+                        "The prefixes specify actual molecular atom counts. NO₂ is a different molecular formula, although it has the same simplest ratio.",
+                },
+                q7: {
+                    answer: "2",
+                    explanation:
+                        "Hydrochloric acid is the aqueous solution of hydrogen chloride, represented here by HCl(aq).",
+                },
+                q8: {
+                    answer: "3",
+                    explanation: "Hydrobromic acid is the aqueous binary acid related to bromide, Br⁻: HBr(aq).",
+                },
+                q9: {
+                    answer: "1",
+                    explanation: "The -ic acid corresponds to nitrate, NO₃⁻. One H⁺ gives the composition HNO₃(aq).",
+                },
+                q10: {
+                    answer: "0",
+                    explanation: "Sulfurous acid corresponds to sulfite, SO₃²⁻. Two hydrogen atoms give H₂SO₃(aq).",
+                },
+                q11: {
+                    answer: "2",
+                    explanation:
+                        "Sulfuric acid corresponds to sulfate, SO₄²⁻. Two H⁺ balance the anion charge in the formula H₂SO₄(aq).",
+                },
+                q12: {
+                    answer: "3",
+                    explanation: "Acetic acid is CH₃COOH; its molecular formula can also be written C₂H₄O₂.",
+                },
+                q13: { answer: "1", explanation: "Ammonia is NH₃. NH₄⁺ is the distinct ammonium ion." },
+                q14: { answer: "0", explanation: "Ethanol may be written C₂H₅OH; its molecular formula is C₂H₆O." },
+                q15: {
+                    answer: "2",
+                    explanation:
+                        "Sulfurous acid corresponds to sulfite, SO₃²⁻, and is H₂SO₃(aq). Sulfuric acid corresponds to sulfate and is H₂SO₄(aq).",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson6_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
+</html>
