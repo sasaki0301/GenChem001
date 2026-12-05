@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Summary: Chemical Nomenclature and Formula Writing</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Chapter Summary</div>
+                <h1>Chemical Nomenclature and Formula Writing</h1>
+                <p>
+                    Review the connections between compound type, chemical name, ion charge, and chemical formula before
+                    taking the Chapter 5 assessment.
+                </p>
+                <nav aria-label="Summary sections">
+                    <a href="#goals">Review goals</a><a href="#choose">Choose a method</a
+                    ><a href="#ionic">Ionic compounds</a><a href="#molecular">Molecular compounds</a
+                    ><a href="#acids">Acids and bases</a><a href="#practice">Practice</a
+                    ><a href="#checklist">Checklist</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>What you should be able to do</h2>
+                <ul>
+                    <li>
+                        Use formula, name, and context to select an appropriate introductory naming or formula-writing
+                        method.
+                    </li>
+                    <li>
+                        Name ionic compounds with fixed-charge or variable-charge cations and common polyatomic ions.
+                    </li>
+                    <li>Write neutral ionic formulas using the simplest ion ratio and parentheses where needed.</li>
+                    <li>Name binary molecular compounds and translate prefixes into molecular formulas.</li>
+                    <li>Name common acids and hydroxides and write their formulas; recognize familiar substances.</li>
+                </ul>
+                <div class="note">
+                    <strong>Review plan:</strong> Read each worked example and attempt the mixed practice without
+                    viewing the feedback first. Practice is separate from the chapter assessment and does not record a
+                    score.
+                </div>
+            </section>
+            <section class="card" id="choose">
+                <h2>1. Choose the right method</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Clue or example</th>
+                                <th>Common category</th>
+                                <th>What to do</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>metal with nonmetal: CaCl₂</td>
+                                <td>ionic</td>
+                                <td>Use cation and anion names; balance charges for formulas.</td>
+                            </tr>
+                            <tr>
+                                <td>NH₄⁺ with SO₄²⁻</td>
+                                <td>ionic</td>
+                                <td>Recognize ammonium and sulfate as ions; no metal is required.</td>
+                            </tr>
+                            <tr>
+                                <td>CO₂ or phosphorus trichloride</td>
+                                <td>binary molecular</td>
+                                <td>Use prefixes for atom counts.</td>
+                            </tr>
+                            <tr>
+                                <td>HCl(aq), sulfuric acid</td>
+                                <td>acid in aqueous context</td>
+                                <td>Use the binary acid or oxyacid naming rules.</td>
+                            </tr>
+                            <tr>
+                                <td>Ca(OH)₂</td>
+                                <td>ionic hydroxide</td>
+                                <td>Use the cation name and hydroxide; balance charges.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    These patterns are clues rather than universal tests. HCl(g) is hydrogen chloride, while HCl(aq) is
+                    hydrochloric acid. NH₃ can act as a base in water even though it contains no OH group in its
+                    original formula. Not every compound containing an O–H bond is an ionic hydroxide.
+                </div>
+            </section>
+            <section class="card" id="ionic">
+                <h2>2. Name and write ionic compounds</h2>
+                <p>
+                    A neutral ionic compound contains positive and negative ions in the simplest whole-number ratio that
+                    makes their total charge zero. Name the <strong>cation first</strong>, followed by the anion. For
+                    monatomic anions, use the element root with an <em>-ide</em> ending: chloride, oxide, sulfide, and
+                    nitride.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Cations</th>
+                                <th>Charge</th>
+                                <th>Anions</th>
+                                <th>Charge</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Na⁺, K⁺, NH₄⁺ ammonium</td>
+                                <td>1+</td>
+                                <td>Cl⁻ chloride, NO₃⁻ nitrate, NO₂⁻ nitrite, OH⁻ hydroxide</td>
+                                <td>1−</td>
+                            </tr>
+                            <tr>
+                                <td>Mg²⁺, Ca²⁺, Cu²⁺</td>
+                                <td>2+</td>
+                                <td>O²⁻ oxide, S²⁻ sulfide, SO₄²⁻ sulfate, CO₃²⁻ carbonate</td>
+                                <td>2−</td>
+                            </tr>
+                            <tr>
+                                <td>Al³⁺, Fe³⁺</td>
+                                <td>3+</td>
+                                <td>PO₄³⁻ phosphate</td>
+                                <td>3−</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    A polyatomic ion is a bonded group with an overall charge. Preserve its established name: NO₃⁻ is
+                    nitrate and SO₄²⁻ is sulfate. Do not change these endings to -ide. The Roman numeral after a
+                    variable-charge metal gives the charge of <em>each</em> metal ion.
+                </p>
+                <div class="worked">
+                    <h3>From formula to name · Fe₂O₃</h3>
+                    <p>
+                        Three O²⁻ ions total −6. Two Fe ions must total +6, so each is Fe³⁺. The compound is
+                        <strong>iron(III) oxide</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>From name to formula · aluminum sulfate</h3>
+                    <p>
+                        Al³⁺ and SO₄²⁻ balance as 2 Al³⁺ and 3 SO₄²⁻: 2(+3) + 3(−2) = 0. The formula is
+                        <strong>Al₂(SO₄)₃</strong>. Parentheses show that three whole sulfate ions are present.
+                    </p>
+                </div>
+                <div class="note">
+                    Write the simplest neutral ion ratio: Mg²⁺ and O²⁻ give MgO, not Mg₂O₂. Use parentheses when more
+                    than one polyatomic ion is needed: Ca(NO₃)₂. Numerical prefixes are not used in the introductory
+                    ionic names practiced here.
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>Write the formula for copper(II) nitrate, given nitrate NO₃⁻.</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Copper(II) is Cu²⁺. Two nitrate ions balance the charge, giving <strong>Cu(NO₃)₂</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="molecular">
+                <h2>3. Name and write binary molecular compounds</h2>
+                <p>
+                    For the binary molecular examples in this chapter, prefixes specify the number of atoms of each
+                    element in one molecule. The first element does not use mono- when there is one atom. The second
+                    element uses a prefix and an <em>-ide</em> ending, including mono- for one.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                                <th>Number</th>
+                                <th>Prefix</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>mono-</td>
+                                <td>6</td>
+                                <td>hexa-</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>di-</td>
+                                <td>7</td>
+                                <td>hepta-</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>tri-</td>
+                                <td>8</td>
+                                <td>octa-</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>tetra-</td>
+                                <td>9</td>
+                                <td>nona-</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>penta-</td>
+                                <td>10</td>
+                                <td>deca-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Formula</th>
+                                <th>Name</th>
+                                <th>Interpretation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CO</td>
+                                <td>carbon monoxide</td>
+                                <td>1 carbon, 1 oxygen</td>
+                            </tr>
+                            <tr>
+                                <td>CO₂</td>
+                                <td>carbon dioxide</td>
+                                <td>1 carbon, 2 oxygen</td>
+                            </tr>
+                            <tr>
+                                <td>N₂O₅</td>
+                                <td>dinitrogen pentoxide</td>
+                                <td>2 nitrogen, 5 oxygen</td>
+                            </tr>
+                            <tr>
+                                <td>PCl₃</td>
+                                <td>phosphorus trichloride</td>
+                                <td>1 phosphorus, 3 chlorine</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>From name to formula · dinitrogen tetroxide</h3>
+                    <p>
+                        Di- gives 2 nitrogen atoms and tetra- gives 4 oxygen atoms: <strong>N₂O₄</strong>. The commonly
+                        contracted spelling is tetroxide. Do not reduce it to NO₂: a molecular formula gives the stated
+                        atom counts per molecule.
+                    </p>
+                </div>
+                <p>
+                    Other familiar oxide spellings include <strong>monoxide</strong> and <strong>pentoxide</strong>. A
+                    molecular formula gives composition but does not necessarily identify a unique structure.
+                </p>
+            </section>
+            <section class="card" id="acids">
+                <h2>4. Review acids and bases</h2>
+                <p>
+                    For the common binary acids studied, use <strong>hydro- + root + -ic acid</strong> in an aqueous
+                    context: HCl(aq) is hydrochloric acid and HBr(aq) is hydrobromic acid. HCl(g) is hydrogen chloride.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Related anion</th>
+                                <th>Acid name</th>
+                                <th>Acid formula</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>nitrate, NO₃⁻</td>
+                                <td>nitric acid</td>
+                                <td>HNO₃(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>nitrite, NO₂⁻</td>
+                                <td>nitrous acid</td>
+                                <td>HNO₂(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>sulfate, SO₄²⁻</td>
+                                <td>sulfuric acid</td>
+                                <td>H₂SO₄(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>sulfite, SO₃²⁻</td>
+                                <td>sulfurous acid</td>
+                                <td>H₂SO₃(aq)</td>
+                            </tr>
+                            <tr>
+                                <td>phosphate, PO₄³⁻</td>
+                                <td>phosphoric acid</td>
+                                <td>H₃PO₄(aq)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    For these common oxyacids, <strong>-ate → -ic acid</strong> and <strong>-ite → -ous acid</strong>,
+                    without hydro-. Reverse the pattern when writing formulas and use the related anion’s charge to
+                    determine the hydrogen count. This does not imply complete ionization in water.
+                </p>
+                <div class="worked">
+                    <h3>Hydroxides · names and formulas</h3>
+                    <p>
+                        OH⁻ is hydroxide. NaOH is <strong>sodium hydroxide</strong>. Calcium hydroxide contains Ca²⁺ and
+                        OH⁻, giving <strong>Ca(OH)₂</strong>. Fe(OH)₃ contains Fe³⁺ and is
+                        <strong>iron(III) hydroxide</strong>.
+                    </p>
+                </div>
+            </section>
+            <section class="card">
+                <h2>5. Familiar substances and common errors</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Familiar substance</th>
+                                <th>Formula</th>
+                                <th>Reminder</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ammonia</td>
+                                <td>NH₃</td>
+                                <td>Different from ammonium, NH₄⁺.</td>
+                            </tr>
+                            <tr>
+                                <td>ethanol</td>
+                                <td>C₂H₅OH</td>
+                                <td>Condensed representation; molecular formula C₂H₆O.</td>
+                            </tr>
+                            <tr>
+                                <td>acetic acid</td>
+                                <td>CH₃COOH</td>
+                                <td>Also written C₂H₄O₂; present in vinegar.</td>
+                            </tr>
+                            <tr>
+                                <td>acetone</td>
+                                <td>C₃H₆O</td>
+                                <td>A molecular formula.</td>
+                            </tr>
+                            <tr>
+                                <td>sucrose</td>
+                                <td>C₁₂H₂₂O₁₁</td>
+                                <td>A molecular formula for table sugar.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    <strong>Check the distinction:</strong> Ionic formulas represent the simplest neutral ion ratio.
+                    Molecular formulas record a specified molecule’s atom counts. A Roman numeral indicates an ion’s
+                    charge; a numerical prefix indicates an atom count.
+                </div>
+                <div class="practice">
+                    <h3>Compare and correct</h3>
+                    <p>
+                        A student calls FeCl₂ “iron(III) chloride” because the formula has three atoms in total. What
+                        should the name be?
+                    </p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Two Cl⁻ ions total −2. Iron is therefore Fe²⁺, so the name is
+                            <strong>iron(II) chloride</strong>. The Roman numeral is the iron charge, not the total atom
+                            count.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Mixed chapter review</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong>. These questions give feedback and do
+                    not record an assessment score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>
+                            1. Which formula represents an ionic compound containing a metal and a nonmetal?
+                        </legend>
+                        <label><input type="radio" name="q1" value="0" /> CO₂</label
+                        ><label><input type="radio" name="q1" value="1" /> NaCl</label
+                        ><label><input type="radio" name="q1" value="2" /> N₂O₅</label
+                        ><label><input type="radio" name="q1" value="3" /> PCl₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What is the name of MgCl₂?</legend>
+                        <label><input type="radio" name="q2" value="0" /> magnesium chloride</label
+                        ><label><input type="radio" name="q2" value="1" /> magnesium dichloride</label
+                        ><label><input type="radio" name="q2" value="2" /> magnesium chlorine</label
+                        ><label><input type="radio" name="q2" value="3" /> magnesium chlorate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. What does the Roman numeral in iron(III) oxide mean?</legend>
+                        <label><input type="radio" name="q3" value="0" /> There are three iron atoms.</label
+                        ><label><input type="radio" name="q3" value="1" /> There are three oxygen atoms.</label
+                        ><label><input type="radio" name="q3" value="2" /> Each iron ion has a 3+ charge.</label
+                        ><label><input type="radio" name="q3" value="3" /> Each oxide ion has a 3− charge.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the name of Cu₂O?</legend>
+                        <label><input type="radio" name="q4" value="0" /> copper(II) oxide</label
+                        ><label><input type="radio" name="q4" value="1" /> copper oxide(II)</label
+                        ><label><input type="radio" name="q4" value="2" /> dicopper monoxide</label
+                        ><label><input type="radio" name="q4" value="3" /> copper(I) oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. Which ion is nitrate?</legend>
+                        <label><input type="radio" name="q5" value="0" /> NO₂⁻</label
+                        ><label><input type="radio" name="q5" value="1" /> NO₃⁻</label
+                        ><label><input type="radio" name="q5" value="2" /> NH₄⁺</label
+                        ><label><input type="radio" name="q5" value="3" /> N³⁻</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. What is the name of (NH₄)₂SO₄?</legend>
+                        <label><input type="radio" name="q6" value="0" /> ammonium sulfate</label
+                        ><label><input type="radio" name="q6" value="1" /> ammonium sulfide</label
+                        ><label><input type="radio" name="q6" value="2" /> ammonium sulfite</label
+                        ><label><input type="radio" name="q6" value="3" /> nitrogen hydrogen sulfate</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. What is the formula of aluminum oxide?</legend>
+                        <label><input type="radio" name="q7" value="0" /> AlO</label
+                        ><label><input type="radio" name="q7" value="1" /> Al₃O₂</label
+                        ><label><input type="radio" name="q7" value="2" /> Al₂O₃</label
+                        ><label><input type="radio" name="q7" value="3" /> AlO₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. What is the formula of calcium nitrate?</legend>
+                        <label><input type="radio" name="q8" value="0" /> CaNO₃</label
+                        ><label><input type="radio" name="q8" value="1" /> Ca₂NO₃</label
+                        ><label><input type="radio" name="q8" value="2" /> CaNO₆</label
+                        ><label><input type="radio" name="q8" value="3" /> Ca(NO₃)₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. Which is the formula for iron(III) sulfate?</legend>
+                        <label><input type="radio" name="q9" value="0" /> FeSO₄</label
+                        ><label><input type="radio" name="q9" value="1" /> Fe₂(SO₄)₃</label
+                        ><label><input type="radio" name="q9" value="2" /> Fe₃(SO₄)₂</label
+                        ><label><input type="radio" name="q9" value="3" /> Fe(SO₄)₃</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. What is the formula of magnesium hydroxide?</legend>
+                        <label><input type="radio" name="q10" value="0" /> Mg(OH)₂</label
+                        ><label><input type="radio" name="q10" value="1" /> MgOH</label
+                        ><label><input type="radio" name="q10" value="2" /> Mg₂OH</label
+                        ><label><input type="radio" name="q10" value="3" /> MgO₂H</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. Which name uses prefixes to show the number of atoms in a binary molecular compound?
+                        </legend>
+                        <label><input type="radio" name="q11" value="0" /> sodium chloride</label
+                        ><label><input type="radio" name="q11" value="1" /> calcium oxide</label
+                        ><label><input type="radio" name="q11" value="2" /> dinitrogen trioxide</label
+                        ><label><input type="radio" name="q11" value="3" /> iron(III) chloride</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. What is the name of CO?</legend>
+                        <label><input type="radio" name="q12" value="0" /> carbon dioxide</label
+                        ><label><input type="radio" name="q12" value="1" /> carbon oxide</label
+                        ><label><input type="radio" name="q12" value="2" /> monocarbon dioxide</label
+                        ><label><input type="radio" name="q12" value="3" /> carbon monoxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. What is the name of N₂O₅?</legend>
+                        <label><input type="radio" name="q13" value="0" /> nitrogen pentoxide</label
+                        ><label><input type="radio" name="q13" value="1" /> dinitrogen pentoxide</label
+                        ><label><input type="radio" name="q13" value="2" /> dinitrogen monoxide</label
+                        ><label><input type="radio" name="q13" value="3" /> nitrogen dioxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>14. What is the formula for sulfur hexafluoride?</legend>
+                        <label><input type="radio" name="q14" value="0" /> SF₆</label
+                        ><label><input type="radio" name="q14" value="1" /> S₆F</label
+                        ><label><input type="radio" name="q14" value="2" /> SF₂</label
+                        ><label><input type="radio" name="q14" value="3" /> S₆F₆</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>15. Which formula does the name dinitrogen tetroxide specify?</legend>
+                        <label><input type="radio" name="q15" value="0" /> NO₂</label
+                        ><label><input type="radio" name="q15" value="1" /> N₂O₃</label
+                        ><label><input type="radio" name="q15" value="2" /> N₂O₄</label
+                        ><label><input type="radio" name="q15" value="3" /> N₄O₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q16">
+                    <fieldset>
+                        <legend>16. What is the name of HCl(aq)?</legend>
+                        <label><input type="radio" name="q16" value="0" /> hydrogen chloride gas</label
+                        ><label><input type="radio" name="q16" value="1" /> chloric acid</label
+                        ><label><input type="radio" name="q16" value="2" /> chlorous acid</label
+                        ><label><input type="radio" name="q16" value="3" /> hydrochloric acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q17">
+                    <fieldset>
+                        <legend>17. Which formula represents sulfurous acid in water?</legend>
+                        <label><input type="radio" name="q17" value="0" /> H₂SO₄(aq)</label
+                        ><label><input type="radio" name="q17" value="1" /> H₂SO₃(aq)</label
+                        ><label><input type="radio" name="q17" value="2" /> H₂S(aq)</label
+                        ><label><input type="radio" name="q17" value="3" /> HNO₃(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q18">
+                    <fieldset>
+                        <legend>18. Which formula represents phosphoric acid in water? Phosphate is PO₄³⁻.</legend>
+                        <label><input type="radio" name="q18" value="0" /> H₃PO₄(aq)</label
+                        ><label><input type="radio" name="q18" value="1" /> HPO₄(aq)</label
+                        ><label><input type="radio" name="q18" value="2" /> H₃PO₃(aq)</label
+                        ><label><input type="radio" name="q18" value="3" /> H₂PO₄(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q19">
+                    <fieldset>
+                        <legend>19. Which statement about bases is correct?</legend>
+                        <label
+                            ><input type="radio" name="q19" value="0" /> Every base must contain OH in its original
+                            formula.</label
+                        ><label
+                            ><input type="radio" name="q19" value="1" /> Every compound with an O–H bond is an ionic
+                            hydroxide.</label
+                        ><label
+                            ><input type="radio" name="q19" value="2" /> Ammonia can act as a base in water even though
+                            NH₃ has no OH group.</label
+                        ><label
+                            ><input type="radio" name="q19" value="3" /> Ammonia is the same species as ammonium.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q20">
+                    <fieldset>
+                        <legend>
+                            20. A student claims that Ca(NO₃)₂ and N₂O₄ should both be reduced to their simplest atom
+                            ratios. Which response is best?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q20" value="0" /> Reduce both formulas whenever all subscripts
+                            are even.</label
+                        ><label
+                            ><input type="radio" name="q20" value="1" /> Reduce the molecular formula but never an ionic
+                            ratio.</label
+                        ><label><input type="radio" name="q20" value="2" /> Neither formula describes a compound.</label
+                        ><label
+                            ><input type="radio" name="q20" value="3" /> An ionic formula uses the simplest neutral ion
+                            ratio; a molecular formula keeps its specified atom counts.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card" id="checklist">
+                <h2>7. Before the chapter assessment</h2>
+                <ul>
+                    <li>I can choose a naming or formula-writing method from the compound type and context.</li>
+                    <li>
+                        I can name fixed-charge and variable-charge ionic compounds, including common polyatomic ions.
+                    </li>
+                    <li>I can balance ion charges, reduce the ion ratio, and use parentheses correctly.</li>
+                    <li>
+                        I can name and write binary molecular formulas using prefixes without reducing molecular atom
+                        counts.
+                    </li>
+                    <li>I can distinguish and write formulas for common binary acids, oxyacids, and hydroxides.</li>
+                    <li>I can recognize familiar substances and explain why simple formula clues have limits.</li>
+                </ul>
+                <p class="small">
+                    Original review of Chemistry I Chapter 5 Lessons 1–6, informed by Student Activity Sheets #17–18.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take Chapter 5 Assessment →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation:
+                        "NaCl contains Na⁺ and Cl⁻ and is ionic. The other examples are binary molecular compounds.",
+                },
+                q2: {
+                    answer: "0",
+                    explanation:
+                        "Name the fixed-charge metal first, then the monatomic anion with an -ide ending: magnesium chloride.",
+                },
+                q3: {
+                    answer: "2",
+                    explanation: "The Roman numeral III specifies the charge on each iron cation: Fe³⁺.",
+                },
+                q4: {
+                    answer: "3",
+                    explanation:
+                        "O²⁻ contributes −2; two copper ions must contribute +2, so each copper is +1: copper(I) oxide.",
+                },
+                q5: { answer: "1", explanation: "NO₃⁻ is nitrate; NO₂⁻ is nitrite and NH₄⁺ is ammonium." },
+                q6: {
+                    answer: "0",
+                    explanation: "NH₄⁺ is ammonium and SO₄²⁻ is sulfate; name the cation followed by the anion.",
+                },
+                q7: {
+                    answer: "2",
+                    explanation: "Two Al³⁺ ions give +6 and three O²⁻ ions give −6, so Al₂O₃ is neutral.",
+                },
+                q8: {
+                    answer: "3",
+                    explanation:
+                        "Ca²⁺ needs two NO₃⁻ ions. Parentheses show that two entire nitrate groups are present.",
+                },
+                q9: {
+                    answer: "1",
+                    explanation: "Two Fe³⁺ ions contribute +6 and three SO₄²⁻ ions contribute −6: Fe₂(SO₄)₃.",
+                },
+                q10: {
+                    answer: "0",
+                    explanation: "Mg²⁺ requires two hydroxide ions, OH⁻. Parentheses keep each OH group intact.",
+                },
+                q11: {
+                    answer: "2",
+                    explanation:
+                        "Dinitrogen trioxide uses di- and tri- to indicate two nitrogen and three oxygen atoms.",
+                },
+                q12: {
+                    answer: "3",
+                    explanation: "The first element is carbon, without mono-. One oxygen is monoxide.",
+                },
+                q13: {
+                    answer: "1",
+                    explanation:
+                        "Di- means two nitrogen atoms and penta- means five oxygen atoms; the conventional spelling is pentoxide.",
+                },
+                q14: {
+                    answer: "0",
+                    explanation:
+                        "The unprefixed first element is one sulfur, and hexa- specifies six fluorine atoms: SF₆.",
+                },
+                q15: {
+                    answer: "2",
+                    explanation:
+                        "Di- gives two nitrogen atoms and tetra- gives four oxygen atoms. Do not reduce the molecular formula.",
+                },
+                q16: {
+                    answer: "3",
+                    explanation: "HCl in aqueous solution is hydrochloric acid; HCl(g) is hydrogen chloride gas.",
+                },
+                q17: {
+                    answer: "1",
+                    explanation:
+                        "Sulfurous acid corresponds to sulfite, SO₃²⁻, giving H₂SO₃(aq). Sulfuric acid is H₂SO₄(aq).",
+                },
+                q18: {
+                    answer: "0",
+                    explanation:
+                        "Phosphoric acid corresponds to phosphate. Three H⁺ balance one PO₄³⁻ in the formula H₃PO₄(aq).",
+                },
+                q19: {
+                    answer: "2",
+                    explanation: "NH₃ can accept a proton from water. It differs from the ammonium ion NH₄⁺.",
+                },
+                q20: {
+                    answer: "3",
+                    explanation:
+                        "Ca(NO₃)₂ has a 1 : 2 ion ratio that is already simplest. N₂O₄ gives molecular atom counts and should not be reduced to NO₂.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_assessment.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this summary inside LearnTrack to launch the assessment.";
+                }
+            });
+        </script>
+    </body>
+</html>
