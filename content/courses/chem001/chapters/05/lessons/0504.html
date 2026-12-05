@@ -1,811 +1,900 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>Chapter 5: Gases</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>Chapter Summary: Gases</h1>
-
-<div class="key-box">
-<strong>Chapter Big Idea</strong><br><br>
-
-Gases behave differently from solids and liquids because their particles are constantly moving, widely separated, and experience minimal attractive forces. The behavior of gases can be explained using the Kinetic Molecular Theory and predicted quantitatively using gas laws.
-
-This chapter explored the properties of gases, the relationships among pressure, volume, temperature, and amount of gas, and the mathematical models used to predict gas behavior in real-world applications.
-</div>
-
-<div class="section">
-<h2>1. Properties of Gases</h2>
-
-<p>
-Gases differ significantly from solids and liquids because of the motion and arrangement of their particles.
-</p>
-
-<table>
-<tr>
-<th>Property</th>
-<th>Description</th>
-</tr>
-
-<tr>
-<td>No Definite Shape</td>
-<td>Gases take the shape of their container</td>
-</tr>
-
-<tr>
-<td>No Definite Volume</td>
-<td>Gases expand to fill available space</td>
-</tr>
-
-<tr>
-<td>Compressibility</td>
-<td>Gases can be compressed significantly</td>
-</tr>
-
-<tr>
-<td>Low Density</td>
-<td>Particles are far apart</td>
-</tr>
-
-<tr>
-<td>Diffusion</td>
-<td>Spontaneous mixing of gas particles</td>
-</tr>
-
-<tr>
-<td>Effusion</td>
-<td>Escape of gas through a tiny opening</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-The unique behavior of gases results from the large distances between particles and their constant motion.
-</div>
-
-</div>
-
-<div class="section">
-<h2>2. Kinetic Molecular Theory (KMT)</h2>
-
-<p>
-The Kinetic Molecular Theory explains gas behavior based on particle motion.
-</p>
-
-<div class="key-box">
-
-Major Assumptions of KMT:
-
-<ol>
-<li>Gases consist of tiny particles.</li>
-<li>Particles move in constant random motion.</li>
-<li>Collisions are elastic.</li>
-<li>Particles occupy negligible volume.</li>
-<li>There are minimal attractive forces between particles.</li>
-<li>Average kinetic energy depends on temperature.</li>
-</ol>
-
-</div>
-
-<p>
-KMT explains why gases expand, diffuse, exert pressure, and respond to changes in temperature.
-</p>
-
-</div>
-
-<div class="section">
-<h2>3. Gas Pressure</h2>
-
-<p>
-Gas pressure results from collisions of gas particles with the walls of a container.
-</p>
-
-<div class="key-box">
-Pressure is the force exerted per unit area.
-</div>
-
-<p>
-Pressure increases when:
-</p>
-
-<ul>
-<li>Temperature increases</li>
-<li>More gas particles are added</li>
-<li>Volume decreases</li>
-</ul>
-
-</div>
-
-<div class="section">
-<h2>4. The Four Variables of Gases</h2>
-
-<table>
-<tr>
-<th>Variable</th>
-<th>Symbol</th>
-<th>Common Units</th>
-</tr>
-
-<tr>
-<td>Pressure</td>
-<td>P</td>
-<td>atm, kPa, mmHg</td>
-</tr>
-
-<tr>
-<td>Volume</td>
-<td>V</td>
-<td>L, mL</td>
-</tr>
-
-<tr>
-<td>Temperature</td>
-<td>T</td>
-<td>K</td>
-</tr>
-
-<tr>
-<td>Amount of Gas</td>
-<td>n</td>
-<td>mol</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-All gas laws describe relationships among these four variables.
-</div>
-
-</div>
-
-<div class="section">
-<h2>5. Temperature and the Kelvin Scale</h2>
-
-<p>
-Gas law calculations require temperature to be expressed in Kelvin.
-</p>
-
-<div class="formula">
-K = °C + 273.15
-</div>
-
-<div class="example-box">
-
-<h3>Examples</h3>
-
-<div class="formula">
-0°C = 273 K
-</div>
-
-<br>
-
-<div class="formula">
-25°C = 298 K
-</div>
-
-<br>
-
-<div class="formula">
-100°C = 373 K
-</div>
-
-</div>
-
-<div class="key-box">
-Never use Celsius values directly in gas law equations.
-</div>
-
-</div>
-
-<div class="section">
-<h2>6. Boyle's Law</h2>
-
-<p>
-Boyle's Law describes the relationship between pressure and volume when temperature and moles remain constant.
-</p>
-
-<div class="formula">
-P₁V₁ = P₂V₂
-</div>
-
-<div class="key-box">
-Pressure and volume are inversely proportional.
-</div>
-
-<table>
-<tr>
-<th>Change</th>
-<th>Result</th>
-</tr>
-
-<tr>
-<td>Pressure ↑</td>
-<td>Volume ↓</td>
-</tr>
-
-<tr>
-<td>Pressure ↓</td>
-<td>Volume ↑</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>7. Charles's Law</h2>
-
-<p>
-Charles's Law describes the relationship between volume and temperature when pressure and moles remain constant.
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">V₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">V₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="key-box">
-Volume and temperature are directly proportional.
-</div>
-
-</div>
-
-<div class="section">
-<h2>8. Gay-Lussac's Law</h2>
-
-<p>
-Gay-Lussac's Law describes the relationship between pressure and temperature when volume and moles remain constant.
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">P₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">P₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="key-box">
-Pressure and temperature are directly proportional.
-</div>
-
-</div>
-
-<div class="section">
-<h2>9. Avogadro's Law</h2>
-
-<p>
-Avogadro's Law describes the relationship between volume and the number of moles.
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">V₁</span>
-<span class="fraction-bottom">n₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">V₂</span>
-<span class="fraction-bottom">n₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="key-box">
-Volume and number of moles are directly proportional.
-</div>
-
-</div>
-
-<div class="section">
-<h2>10. Summary of Individual Gas Laws</h2>
-
-<table>
-<tr>
-<th>Gas Law</th>
-<th>Variables</th>
-<th>Relationship</th>
-</tr>
-
-<tr>
-<td>Boyle's Law</td>
-<td>P and V</td>
-<td>Inverse</td>
-</tr>
-
-<tr>
-<td>Charles's Law</td>
-<td>V and T</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Gay-Lussac's Law</td>
-<td>P and T</td>
-<td>Direct</td>
-</tr>
-
-<tr>
-<td>Avogadro's Law</td>
-<td>V and n</td>
-<td>Direct</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>11. The Combined Gas Law</h2>
-
-<p>
-The Combined Gas Law combines Boyle's, Charles's, and Gay-Lussac's Laws into a single equation.
-</p>
-
-<div class="formula">
-
-<div class="equation-line">
-
-<span class="fraction">
-<span class="fraction-top">P₁V₁</span>
-<span class="fraction-bottom">T₁</span>
-</span>
-
-<span>=</span>
-
-<span class="fraction">
-<span class="fraction-top">P₂V₂</span>
-<span class="fraction-bottom">T₂</span>
-</span>
-
-</div>
-
-</div>
-
-<div class="key-box">
-Use the Combined Gas Law when pressure, volume, and temperature all change while the number of moles remains constant.
-</div>
-
-</div>
-
-<div class="section">
-<h2>12. The Ideal Gas Law</h2>
-
-<p>
-The Ideal Gas Law combines all major gas variables into one equation.
-</p>
-
-<div class="formula">
-PV = nRT
-</div>
-
-<table>
-<tr>
-<th>Symbol</th>
-<th>Meaning</th>
-</tr>
-
-<tr>
-<td>P</td>
-<td>Pressure</td>
-</tr>
-
-<tr>
-<td>V</td>
-<td>Volume</td>
-</tr>
-
-<tr>
-<td>n</td>
-<td>Moles</td>
-</tr>
-
-<tr>
-<td>R</td>
-<td>Gas Constant</td>
-</tr>
-
-<tr>
-<td>T</td>
-<td>Temperature (K)</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-The Ideal Gas Law is used when pressure, volume, temperature, and moles are involved.
-</div>
-
-</div>
-
-<div class="section">
-<h2>13. Standard Temperature and Pressure (STP)</h2>
-
-<table>
-<tr>
-<th>Variable</th>
-<th>Value</th>
-</tr>
-
-<tr>
-<td>Temperature</td>
-<td>273 K (0°C)</td>
-</tr>
-
-<tr>
-<td>Pressure</td>
-<td>1 atm</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-At STP:
-<br><br>
-1 mole of an ideal gas occupies approximately 22.4 L.
-</div>
-
-<div class="formula">
-1 mol gas = 22.4 L at STP
-</div>
-
-</div>
-
-<div class="section">
-<h2>Real-World Applications of Gas Laws</h2>
-
-<table>
-<tr>
-<th>Application</th>
-<th>Gas Law Concept</th>
-</tr>
-
-<tr>
-<td>Bicycle Pumps</td>
-<td>Boyle's Law</td>
-</tr>
-
-<tr>
-<td>Hot-Air Balloons</td>
-<td>Charles's Law</td>
-</tr>
-
-<tr>
-<td>Vehicle Tire Pressure</td>
-<td>Gay-Lussac's Law</td>
-</tr>
-
-<tr>
-<td>Inflating Balloons</td>
-<td>Avogadro's Law</td>
-</tr>
-
-<tr>
-<td>Scuba Diving</td>
-<td>Combined Gas Law</td>
-</tr>
-
-<tr>
-<td>Industrial Gas Storage</td>
-<td>Ideal Gas Law</td>
-</tr>
-
-<tr>
-<td>Weather Balloons</td>
-<td>Combined and Ideal Gas Laws</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>Chapter Mastery Check</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> Why are gases highly compressible?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Because large empty spaces exist between gas particles.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> What causes gas pressure?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Collisions of gas particles with container walls.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> Which gas law describes the inverse relationship between pressure and volume?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Boyle's Law
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> Which gas law uses the equation PV = nRT?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Ideal Gas Law
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> What volume does one mole of an ideal gas occupy at STP?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-22.4 L
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> Why must Kelvin be used in gas law calculations?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Gas laws require absolute temperature measurements.
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Chapter Summary</h2>
-
-<ul>
-<li>Gases have no definite shape or volume and are highly compressible.</li>
-<li>The Kinetic Molecular Theory explains gas behavior through particle motion.</li>
-<li>Gas pressure results from collisions between particles and container walls.</li>
-<li>Boyle's Law describes the inverse relationship between pressure and volume.</li>
-<li>Charles's Law describes the direct relationship between volume and temperature.</li>
-<li>Gay-Lussac's Law describes the direct relationship between pressure and temperature.</li>
-<li>Avogadro's Law describes the direct relationship between volume and moles.</li>
-<li>The Combined Gas Law relates pressure, volume, and temperature.</li>
-<li>The Ideal Gas Law combines pressure, volume, temperature, and moles into one equation.</li>
-<li>At STP, one mole of an ideal gas occupies approximately 22.4 L.</li>
-<li>Gas laws are widely applied in science, engineering, medicine, meteorology, and industry.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Assessment →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 5 Lesson 4: Naming Acids and Bases</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 5 · Lesson 4 · SAS #17</div>
+                <h1>Naming Acids and Bases</h1>
+                <p>
+                    Why is HCl called hydrogen chloride in one context and hydrochloric acid in another? In this lesson,
+                    use solution context and ion names to name acids and common hydroxide bases.
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#goals">Objectives</a><a href="#context">Identify</a><a href="#binary">Binary acids</a
+                    ><a href="#oxyacids">Oxyacids</a><a href="#bases">Bases</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card" id="goals">
+                <h2>Learning objectives</h2>
+                <p>After this lesson, you should be able to:</p>
+                <ul>
+                    <li>Explain why aqueous solution context matters when naming common acids.</li>
+                    <li>Distinguish binary acids from common oxyacids and name each from its formula.</li>
+                    <li>
+                        Use the related anion name to connect <em>-ate</em> with <em>-ic acid</em> and
+                        <em>-ite</em> with <em>-ous acid</em>.
+                    </li>
+                    <li>Name common ionic hydroxide bases, including examples containing variable-charge metals.</li>
+                    <li>Write and check selected acid and hydroxide formulas from their names.</li>
+                    <li>
+                        Recognize that not every acid begins with H in its written formula and not every base contains
+                        OH in its original formula.
+                    </li>
+                </ul>
+                <div class="note">
+                    <strong>Connect to Lessons 1–3:</strong> Naming depends on the substance and context. We will use
+                    familiar ion names and charge balance while learning the special names commonly used for acids in
+                    aqueous solution.
+                </div>
+            </section>
+            <section class="card" id="context">
+                <h2>1. Identify the substance and its context</h2>
+                <p>
+                    In introductory aqueous chemistry, an <strong>acid</strong> increases the concentration of hydronium
+                    ions, H₃O⁺, in water. The symbol H⁺ is often used as shorthand for this behavior. A
+                    <strong>base</strong> can increase hydroxide concentration in water; more generally, a
+                    Brønsted–Lowry base accepts a proton.
+                </p>
+                <p>
+                    The symbols in a formula and the stated physical context help select a name.
+                    <strong>(aq)</strong> means dissolved in water; <strong>(g)</strong> means gas. For example, HCl(g)
+                    is <strong>hydrogen chloride</strong>, while HCl(aq) is <strong>hydrochloric acid</strong>.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Given</th>
+                                <th>Classification in this context</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HBr(aq)</td>
+                                <td>Binary acid in water</td>
+                                <td>hydrobromic acid</td>
+                            </tr>
+                            <tr>
+                                <td>HNO₃(aq)</td>
+                                <td>Oxyacid in water</td>
+                                <td>nitric acid</td>
+                            </tr>
+                            <tr>
+                                <td>NaOH</td>
+                                <td>Ionic hydroxide; a common base</td>
+                                <td>sodium hydroxide</td>
+                            </tr>
+                            <tr>
+                                <td>NH₃ in water</td>
+                                <td>Ammonia can act as a base</td>
+                                <td>ammonia</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note">
+                    <strong>Useful clue, not a universal test:</strong> Many common inorganic acid formulas are written
+                    with H first, but the formula alone does not always identify an acid or its context. Acetic acid may
+                    be written CH₃COOH. Not all bases contain OH in their original formulas; ammonia is one example. A
+                    compound containing an O–H bond is not automatically an ionic hydroxide.
+                </div>
+            </section>
+            <section class="card" id="binary">
+                <h2>2. Naming common binary acids</h2>
+                <p>
+                    A binary acid in this introductory system contains hydrogen and one other element, and the acid name
+                    is used for its aqueous solution. Start from the nonmetal’s root and follow:
+                </p>
+                <p><strong>hydro- + nonmetal root + -ic acid</strong></p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aqueous formula</th>
+                                <th>Related anion</th>
+                                <th>Acid name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HCl(aq)</td>
+                                <td>chloride, Cl⁻</td>
+                                <td>hydrochloric acid</td>
+                            </tr>
+                            <tr>
+                                <td>HBr(aq)</td>
+                                <td>bromide, Br⁻</td>
+                                <td>hydrobromic acid</td>
+                            </tr>
+                            <tr>
+                                <td>HI(aq)</td>
+                                <td>iodide, I⁻</td>
+                                <td>hydroiodic acid</td>
+                            </tr>
+                            <tr>
+                                <td>H₂S(aq)</td>
+                                <td>sulfide, S²⁻</td>
+                                <td>hydrosulfuric acid</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Worked example · HBr(aq)</h3>
+                    <p>
+                        The aqueous formula contains hydrogen and bromine, with no oxygen. The associated anion is
+                        bromide. Apply hydro- + brom + -ic acid: <strong>hydrobromic acid</strong>. HBr(g), by contrast,
+                        is hydrogen bromide.
+                    </p>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>What is the acid name of HI(aq)?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            The related anion is iodide. Apply hydro- + iod + -ic acid to get
+                            <strong>hydroiodic acid</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="oxyacids">
+                <h2>3. Naming common oxyacids</h2>
+                <p>
+                    An <strong>oxyacid</strong> contains hydrogen, oxygen, and another element. For the common oxyacids
+                    in this lesson, identify the related oxygen-containing anion and keep any <em>per-</em> or
+                    <em>hypo-</em> prefix if present. Then change its ending:
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Related anion ending</th>
+                                <th>Acid ending</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-ate</td>
+                                <td>-ic acid</td>
+                                <td>nitrate → nitric acid</td>
+                            </tr>
+                            <tr>
+                                <td>-ite</td>
+                                <td>-ous acid</td>
+                                <td>nitrite → nitrous acid</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    These oxyacid names do <strong>not</strong> use the hydro- prefix. Some roots have familiar spelling
+                    changes, such as sulfate → sulfuric and phosphate → phosphoric.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Related anion</th>
+                                <th>Acid formula</th>
+                                <th>Acid name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>nitrate, NO₃⁻</td>
+                                <td>HNO₃(aq)</td>
+                                <td>nitric acid</td>
+                            </tr>
+                            <tr>
+                                <td>nitrite, NO₂⁻</td>
+                                <td>HNO₂(aq)</td>
+                                <td>nitrous acid</td>
+                            </tr>
+                            <tr>
+                                <td>sulfate, SO₄²⁻</td>
+                                <td>H₂SO₄(aq)</td>
+                                <td>sulfuric acid</td>
+                            </tr>
+                            <tr>
+                                <td>sulfite, SO₃²⁻</td>
+                                <td>H₂SO₃(aq)</td>
+                                <td>sulfurous acid</td>
+                            </tr>
+                            <tr>
+                                <td>phosphate, PO₄³⁻</td>
+                                <td>H₃PO₄(aq)</td>
+                                <td>phosphoric acid</td>
+                            </tr>
+                            <tr>
+                                <td>carbonate, CO₃²⁻</td>
+                                <td>H₂CO₃(aq)</td>
+                                <td>carbonic acid</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Worked example · H₂SO₃(aq)</h3>
+                    <p>
+                        The related anion is sulfite, SO₃²⁻. Change <strong>-ite</strong> to <strong>-ous acid</strong>:
+                        H₂SO₃(aq) is <strong>sulfurous acid</strong>. Compare H₂SO₄(aq), related to sulfate, which is
+                        sulfuric acid.
+                    </p>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>HNO₃(aq) is related to nitrate, NO₃⁻. What is its name?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>Nitrate ends in -ate, so the acid name ends in -ic: <strong>nitric acid</strong>.</p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="bases">
+                <h2>4. Naming common hydroxide bases</h2>
+                <p>
+                    Many familiar ionic bases contain the hydroxide ion, OH⁻. Name the cation first and keep the
+                    polyatomic ion name <strong>hydroxide</strong>. If a metal has more than one common charge, include
+                    the charge as a Roman numeral, as in Lesson 2.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Formula</th>
+                                <th>Charge check</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>NaOH</td>
+                                <td>Na⁺ + OH⁻ = 0</td>
+                                <td>sodium hydroxide</td>
+                            </tr>
+                            <tr>
+                                <td>KOH</td>
+                                <td>K⁺ + OH⁻ = 0</td>
+                                <td>potassium hydroxide</td>
+                            </tr>
+                            <tr>
+                                <td>Ca(OH)₂</td>
+                                <td>Ca²⁺ + 2 OH⁻ = 0</td>
+                                <td>calcium hydroxide</td>
+                            </tr>
+                            <tr>
+                                <td>Mg(OH)₂</td>
+                                <td>Mg²⁺ + 2 OH⁻ = 0</td>
+                                <td>magnesium hydroxide</td>
+                            </tr>
+                            <tr>
+                                <td>Fe(OH)₃</td>
+                                <td>Fe³⁺ + 3 OH⁻ = 0</td>
+                                <td>iron(III) hydroxide</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Worked example · Fe(OH)₃</h3>
+                    <p>
+                        Each hydroxide is OH⁻. Three hydroxide ions contribute −3, so the iron ion must be +3 for the
+                        compound to be neutral. The name is <strong>iron(III) hydroxide</strong>; III indicates the iron
+                        ion’s charge.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Beyond hydroxides:</strong> NH₃ can accept a proton from water: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. It
+                    is named <strong>ammonia</strong> and acts as a base in water even though OH does not appear in its
+                    original formula.
+                </div>
+            </section>
+            <section class="card" id="formulas">
+                <h2>5. Write selected formulas from names</h2>
+                <p>
+                    For these introductory examples, identify the related anion, balance charges using H⁺ for an acid or
+                    the metal cation for an ionic hydroxide, and use the simplest neutral formula.
+                </p>
+                <div class="worked">
+                    <h3>Example A · sulfuric acid</h3>
+                    <p>
+                        The -ic name corresponds to sulfate, SO₄²⁻. Two H⁺ balance its 2− charge. The formula for the
+                        aqueous acid is <strong>H₂SO₄(aq)</strong>.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example B · phosphoric acid</h3>
+                    <p>
+                        Phosphate is PO₄³⁻. Three H⁺ balance one phosphate ion, giving <strong>H₃PO₄(aq)</strong>. The
+                        formula is a way to represent the acid composition; it does not imply complete ionization in
+                        solution.
+                    </p>
+                </div>
+                <div class="worked">
+                    <h3>Example C · calcium hydroxide</h3>
+                    <p>
+                        Ca²⁺ needs two OH⁻ ions for neutrality. Write <strong>Ca(OH)₂</strong>. Parentheses show that
+                        the subscript 2 applies to the entire hydroxide ion.
+                    </p>
+                </div>
+                <div class="practice">
+                    <h3>Try it first</h3>
+                    <p>What is the formula of iron(II) hydroxide?</p>
+                    <details>
+                        <summary>Show reasoning</summary>
+                        <p>
+                            Iron(II) is Fe²⁺ and hydroxide is OH⁻. Two hydroxide ions balance one iron(II) ion:
+                            <strong>Fe(OH)₂</strong>.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card">
+                <h2>6. Compare and correct</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Attempt</th>
+                                <th>Correction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HCl(g) is hydrochloric acid.</td>
+                                <td>HCl(g) is hydrogen chloride; HCl(aq) is hydrochloric acid.</td>
+                            </tr>
+                            <tr>
+                                <td>HNO₃(aq) is hydronitric acid.</td>
+                                <td>Nitrate gives nitric acid; the oxyacid name does not use hydro-.</td>
+                            </tr>
+                            <tr>
+                                <td>H₂SO₃(aq) is sulfuric acid.</td>
+                                <td>Sulfite gives sulfurous acid. Sulfate gives sulfuric acid.</td>
+                            </tr>
+                            <tr>
+                                <td>CaOH is calcium hydroxide.</td>
+                                <td>Ca²⁺ needs two OH⁻ ions: Ca(OH)₂.</td>
+                            </tr>
+                            <tr>
+                                <td>Every base has OH in its formula.</td>
+                                <td>
+                                    Ammonia, NH₃, acts as a base in water without an OH group in its original formula.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>7. Practice and drills</h2>
+                <p>
+                    Select an answer, then choose <strong>Check answer</strong>. These practice questions give
+                    explanations but do not record a quiz score. You may change an answer and check again.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. What does (aq) indicate in HCl(aq)?</legend>
+                        <label><input type="radio" name="q1" value="0" /> Aqueous solution</label
+                        ><label><input type="radio" name="q1" value="1" /> A gas</label
+                        ><label><input type="radio" name="q1" value="2" /> A pure solid</label
+                        ><label><input type="radio" name="q1" value="3" /> An ion with a 2− charge</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What is the acid name of HBr(aq)?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Bromic acid</label
+                        ><label><input type="radio" name="q2" value="1" /> Hydrobromic acid</label
+                        ><label><input type="radio" name="q2" value="2" /> Bromous acid</label
+                        ><label><input type="radio" name="q2" value="3" /> Hydrobromous acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. How is HCl(g) named?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Hydrochloric acid</label
+                        ><label><input type="radio" name="q3" value="1" /> Chloric acid</label
+                        ><label><input type="radio" name="q3" value="2" /> Hydrogen chloride</label
+                        ><label><input type="radio" name="q3" value="3" /> Hydrochlorous acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. What is the name of H₂S(aq)?</legend>
+                        <label><input type="radio" name="q4" value="0" /> Sulfuric acid</label
+                        ><label><input type="radio" name="q4" value="1" /> Sulfurous acid</label
+                        ><label><input type="radio" name="q4" value="2" /> Hydrosulfurous acid</label
+                        ><label><input type="radio" name="q4" value="3" /> Hydrosulfuric acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. The nitrate ion is NO₃⁻. What is HNO₃(aq) called?</legend>
+                        <label><input type="radio" name="q5" value="0" /> Nitric acid</label
+                        ><label><input type="radio" name="q5" value="1" /> Nitrous acid</label
+                        ><label><input type="radio" name="q5" value="2" /> Hydronitric acid</label
+                        ><label><input type="radio" name="q5" value="3" /> Hydronitrous acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. The nitrite ion is NO₂⁻. What is HNO₂(aq) called?</legend>
+                        <label><input type="radio" name="q6" value="0" /> Nitric acid</label
+                        ><label><input type="radio" name="q6" value="1" /> Nitrous acid</label
+                        ><label><input type="radio" name="q6" value="2" /> Hydronitric acid</label
+                        ><label><input type="radio" name="q6" value="3" /> Nitride acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>7. What is the name of H₂SO₄(aq)?</legend>
+                        <label><input type="radio" name="q7" value="0" /> Hydrosulfuric acid</label
+                        ><label><input type="radio" name="q7" value="1" /> Sulfurous acid</label
+                        ><label><input type="radio" name="q7" value="2" /> Sulfuric acid</label
+                        ><label><input type="radio" name="q7" value="3" /> Sulfide acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. What is the name of H₂SO₃(aq)?</legend>
+                        <label><input type="radio" name="q8" value="0" /> Sulfate acid</label
+                        ><label><input type="radio" name="q8" value="1" /> Hydrosulfuric acid</label
+                        ><label><input type="radio" name="q8" value="2" /> Sulfuric acid</label
+                        ><label><input type="radio" name="q8" value="3" /> Sulfurous acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. What is the formula of phosphoric acid? The phosphate ion is PO₄³⁻.</legend>
+                        <label><input type="radio" name="q9" value="0" /> H₃PO₄(aq)</label
+                        ><label><input type="radio" name="q9" value="1" /> HPO₄(aq)</label
+                        ><label><input type="radio" name="q9" value="2" /> H₃PO₃(aq)</label
+                        ><label><input type="radio" name="q9" value="3" /> H₂PO₄(aq)</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. What is the name of NaOH?</legend>
+                        <label><input type="radio" name="q10" value="0" /> Sodium oxide</label
+                        ><label><input type="radio" name="q10" value="1" /> Sodium hydroxide</label
+                        ><label><input type="radio" name="q10" value="2" /> Sodium hydrogen oxide</label
+                        ><label><input type="radio" name="q10" value="3" /> Sodium hydroxic acid</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>11. What is the name of Fe(OH)₃?</legend>
+                        <label><input type="radio" name="q11" value="0" /> Iron(II) hydroxide</label
+                        ><label><input type="radio" name="q11" value="1" /> Iron trihydroxide</label
+                        ><label><input type="radio" name="q11" value="2" /> Iron(III) hydroxide</label
+                        ><label><input type="radio" name="q11" value="3" /> Iron(III) oxide</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which formula is calcium hydroxide?</legend>
+                        <label><input type="radio" name="q12" value="0" /> CaOH</label
+                        ><label><input type="radio" name="q12" value="1" /> Ca₂OH</label
+                        ><label><input type="radio" name="q12" value="2" /> CaOH₂</label
+                        ><label><input type="radio" name="q12" value="3" /> Ca(OH)₂</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>
+                            13. A student says nitrate and nitrite produce the same acid name. Which correction is best?
+                        </legend>
+                        <label
+                            ><input type="radio" name="q13" value="0" /> Nitrate forms nitric acid; nitrite forms
+                            nitrous acid.</label
+                        ><label><input type="radio" name="q13" value="1" /> Both form hydronitric acid.</label
+                        ><label
+                            ><input type="radio" name="q13" value="2" /> Nitrate forms nitrous acid; nitrite forms
+                            nitric acid.</label
+                        ><label><input type="radio" name="q13" value="3" /> Both form nitrogen hydroxide.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>14. Which statement about bases is correct?</legend>
+                        <label
+                            ><input type="radio" name="q14" value="0" /> Every base must contain OH in its original
+                            formula.</label
+                        ><label
+                            ><input type="radio" name="q14" value="1" /> Ammonia can act as a base in water even though
+                            NH₃ has no OH group.</label
+                        ><label
+                            ><input type="radio" name="q14" value="2" /> Every compound with an O–H bond is an ionic
+                            hydroxide.</label
+                        ><label><input type="radio" name="q14" value="3" /> A base can never react with water.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>15. Which formula represents iron(II) hydroxide?</legend>
+                        <label><input type="radio" name="q15" value="0" /> FeOH</label
+                        ><label><input type="radio" name="q15" value="1" /> Fe(OH)₃</label
+                        ><label><input type="radio" name="q15" value="2" /> Fe(OH)₂</label
+                        ><label><input type="radio" name="q15" value="3" /> Fe₂OH</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>8. Key takeaways</h2>
+                <ul>
+                    <li>Use the stated context: HCl(g) is hydrogen chloride, while HCl(aq) is hydrochloric acid.</li>
+                    <li>Common binary acids use hydro- + root + -ic acid.</li>
+                    <li>
+                        For the common oxyacids practiced here, -ate becomes -ic acid and -ite becomes -ous acid; no
+                        hydro- prefix is used.
+                    </li>
+                    <li>
+                        Name ionic hydroxides as cation + hydroxide, including a Roman numeral when needed for a
+                        variable-charge metal.
+                    </li>
+                    <li>
+                        Balance charges and use parentheses when writing a formula containing more than one hydroxide
+                        ion.
+                    </li>
+                    <li>Formula clues have limits: ammonia is a base even without OH in its original formula.</li>
+                </ul>
+                <p class="small">
+                    Original LearnTrack lesson informed by Chemistry I Teacher’s Guide #17, “Chemical Nomenclature |
+                    IUPAC Naming.” Formula writing and clarifying examples extend the module’s naming material.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: { answer: "0", explanation: "(aq) means dissolved in water. HCl(aq) is hydrochloric acid." },
+                q2: {
+                    answer: "1",
+                    explanation: "For this binary acid, use hydro- + brom + -ic acid: hydrobromic acid.",
+                },
+                q3: {
+                    answer: "2",
+                    explanation:
+                        "HCl(g) is hydrogen chloride gas. The aqueous solution HCl(aq) is called hydrochloric acid.",
+                },
+                q4: { answer: "3", explanation: "Aqueous H₂S is a binary acid, named hydrosulfuric acid." },
+                q5: {
+                    answer: "0",
+                    explanation:
+                        "An oxyacid from an -ate ion typically takes the -ic acid ending: nitrate → nitric acid.",
+                },
+                q6: {
+                    answer: "1",
+                    explanation:
+                        "An oxyacid from an -ite ion typically takes the -ous acid ending: nitrite → nitrous acid.",
+                },
+                q7: { answer: "2", explanation: "The related anion is sulfate, SO₄²⁻. Sulfate becomes sulfuric acid." },
+                q8: {
+                    answer: "3",
+                    explanation: "The related anion is sulfite, SO₃²⁻. Sulfite becomes sulfurous acid.",
+                },
+                q9: {
+                    answer: "0",
+                    explanation: "Phosphate has a 3− charge, so three H⁺ balance it in the acid formula H₃PO₄(aq).",
+                },
+                q10: {
+                    answer: "1",
+                    explanation: "NaOH is an ionic hydroxide composed of Na⁺ and OH⁻: sodium hydroxide.",
+                },
+                q11: {
+                    answer: "2",
+                    explanation: "Three OH⁻ ions contribute −3, so iron is Fe³⁺. The name is iron(III) hydroxide.",
+                },
+                q12: {
+                    answer: "3",
+                    explanation:
+                        "Ca²⁺ is balanced by two OH⁻ ions; parentheses show that the 2 applies to the complete hydroxide ion.",
+                },
+                q13: {
+                    answer: "0",
+                    explanation:
+                        "For these oxyacids, nitrate (-ate) gives nitric (-ic) acid, and nitrite (-ite) gives nitrous (-ous) acid.",
+                },
+                q14: {
+                    answer: "1",
+                    explanation:
+                        "NH₃ accepts a proton from water, producing NH₄⁺ and OH⁻. Not all bases contain hydroxide in their original formulas.",
+                },
+                q15: {
+                    answer: "2",
+                    explanation:
+                        "Iron(II) is Fe²⁺ and hydroxide is OH⁻. Two hydroxide ions balance one Fe²⁺, giving Fe(OH)₂.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter5_lesson4_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+        </script>
+    </body>
 </html>
