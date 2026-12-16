@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 5 – Lesson 6 Quiz: Molecular and Acid Formulas</title>
+
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
+
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+</style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+  <h2>Lesson 6 Quiz – Molecular and Acid Formulas</h2>
+
+  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 10</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
+
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
+</div>
+
+<script>
+/* ============================
+     QUIZ DATA
+============================= */
+
+const quizData = [
+  {
+    "q": "Which method is used to write the formula of a binary molecular compound from its systematic prefix name?",
+    "c": [
+      "Balance metal ion charges.",
+      "Translate the prefixes into atom-count subscripts.",
+      "Use a Roman numeral as the second subscript.",
+      "Treat the second element as a polyatomic ion."
+    ],
+    a: 1,
+    "e": "In the binary molecular naming pattern, prefixes indicate how many atoms of each element are present in one molecule."
+  },
+  {
+    "q": "What is the formula for carbon dioxide?",
+    "c": [
+      "CO₂",
+      "CO",
+      "C₂O",
+      "C₂O₂"
+    ],
+    a: 0,
+    "e": "No prefix on the first element indicates one carbon; di- indicates two oxygen atoms. The formula is CO₂."
+  },
+  {
+    "q": "What is the molecular formula for dinitrogen tetroxide?",
+    "c": [
+      "NO₂",
+      "N₄O₂",
+      "N₂O₄",
+      "N₂O₃"
+    ],
+    a: 2,
+    "e": "Di- means two nitrogen atoms and tetra- means four oxygen atoms. Keep the stated molecular atom counts: N₂O₄."
+  },
+  {
+    "q": "What is the formula for phosphorus trichloride?",
+    "c": [
+      "P₃Cl",
+      "P₂Cl₃",
+      "PCl",
+      "PCl₃"
+    ],
+    a: 3,
+    "e": "The unprefixed first element is one phosphorus; tri- indicates three chlorine atoms, giving PCl₃."
+  },
+  {
+    "q": "Which formula represents hydrochloric acid in water?",
+    "c": [
+      "HCl(g)",
+      "HCl(aq)",
+      "HClO(aq)",
+      "H₂Cl(aq)"
+    ],
+    a: 1,
+    "e": "Hydrochloric acid is represented as HCl(aq), an aqueous solution. HCl(g) is hydrogen chloride gas."
+  },
+  {
+    "q": "What is the formula for nitric acid? The nitrate ion is NO₃⁻.",
+    "c": [
+      "HNO₃(aq)",
+      "HNO₂(aq)",
+      "H₂NO₃(aq)",
+      "H₃N(aq)"
+    ],
+    a: 0,
+    "e": "The -ic acid name corresponds to nitrate, NO₃⁻. One hydrogen gives the neutral acid composition HNO₃(aq)."
+  },
+  {
+    "q": "What is the formula for sulfurous acid? The sulfite ion is SO₃²⁻.",
+    "c": [
+      "H₂SO₄(aq)",
+      "HSO₃(aq)",
+      "H₂SO₃(aq)",
+      "H₂S(aq)"
+    ],
+    a: 2,
+    "e": "Sulfurous acid corresponds to sulfite, SO₃²⁻. Two hydrogens give H₂SO₃(aq); H₂SO₄(aq) is sulfuric acid."
+  },
+  {
+    "q": "Which formula is commonly used to represent acetic acid?",
+    "c": [
+      "C₂H₅OH",
+      "NH₃",
+      "C₃H₆O",
+      "CH₃COOH"
+    ],
+    a: 3,
+    "e": "Acetic acid is commonly written CH₃COOH. Its molecular formula can also be written C₂H₄O₂."
+  },
+  {
+    "q": "A learner writes NH₄⁺ for ammonia. Which correction is appropriate?",
+    "c": [
+      "Keep NH₄⁺ because ammonia is an ion.",
+      "Use NH₃; NH₄⁺ is the ammonium ion.",
+      "Use NO₂; NH₃ is nitrate.",
+      "Use HNO₃; NH₄⁺ is nitric acid."
+    ],
+    a: 1,
+    "e": "Ammonia is NH₃. NH₄⁺ is the distinct ammonium ion."
+  },
+  {
+    "q": "A student writes NO₂ for dinitrogen tetroxide after reducing N₂O₄. What is the best response?",
+    "c": [
+      "Keep N₂O₄ because the molecular name specifies two nitrogen and four oxygen atoms per molecule.",
+      "Keep NO₂ because every chemical formula must be reduced.",
+      "Use N₄O₂ because tetra- refers to nitrogen.",
+      "Use NO₄ because di- refers only to oxygen."
+    ],
+    a: 0,
+    "e": "A molecular formula records the specified atom counts per molecule. N₂O₄ and NO₂ share a simplest ratio but give different molecular compositions."
+  }
+];
+
+let current = 0, score = 0, selected = null, showingExplanation = false;
+const quizBox = document.getElementById("quizBox");
+const nextBtn = document.getElementById("nextBtn");
+const progressText = document.getElementById("progressText");
+const progressBar = document.getElementById("progressBar");
+
+function showQuestion() {
+  const q = quizData[current];
+  updateProgress();
+  quizBox.innerHTML = `
+    <div class='question'>${q.q}</div>
+    <div class='choices'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
+  `;
+  const choicesContainer = quizBox.querySelector(".choices");
+  q.c.forEach((choice, i) => {
+    const btn = document.createElement("button");
+    btn.className = "choice";
+    btn.innerHTML = choice;
+    btn.addEventListener("click", () => selectChoice(i));
+    choicesContainer.appendChild(btn);
+  });
+  nextBtn.style.display = "none";
+  selected = null;
+  showingExplanation = false;
+}
+
+function selectChoice(i) {
+  if (showingExplanation) return;
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
+  const q = quizData[current];
+  const expBox = document.getElementById("explanationBox");
+  const correct = i === q.a;
+
+  if (correct) score++;
+
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
+  expBox.style.display = "block";
+  nextBtn.style.display = "inline-block";
+  showingExplanation = true;
+}
+
+nextBtn.addEventListener("click", () => {
+  current++;
+  if (current < quizData.length) showQuestion();
+  else showResult();
+});
+
+function updateProgress() {
+  const percent = (current / quizData.length) * 100;
+  progressBar.style.width = percent + "%";
+  progressText.textContent = `Question ${current + 1} of ${quizData.length}`;
+}
+
+function getStarRating(percent) {
+  if (percent === 100) return "⭐️⭐️⭐️";
+  else if (percent >= 90) return "⭐️⭐️☆";
+  else if (percent >= 80) return "⭐️☆☆";
+  else return "☆☆☆";
+}
+
+let resultSent = false;
+
+function showResult() {
+  progressBar.style.width = "100%";
+  progressText.textContent = "Quiz Completed";
+
+  const percent = Math.round((score / quizData.length) * 100);
+  const passed = percent >= 80;
+
+  quizBox.innerHTML = `
+    <div class='stars'>${getStarRating(percent)}</div>
+    <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
+    <div class='quiz-nav'>
+      <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
+      <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
+      <button class='quiz-btn primary' id='nextLessonBtn' disabled>➡ Next Lesson</button>
+    </div>
+  `;
+
+  nextBtn.style.display = "none";
+
+  if (!resultSent) {
+    resultSent = true;
+    window.parent.postMessage({ type: "quizResult", score: percent, passed }, "*");
+  }
+
+  setTimeout(() => {
+    const status = document.getElementById("saveStatus");
+    const backBtn = document.getElementById("backBtn");
+    const retryBtn = document.getElementById("retryBtn");
+    const nextLessonBtn = document.getElementById("nextLessonBtn");
+
+    if (status) status.textContent = passed
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
+
+    if (backBtn) backBtn.disabled = false;
+    if (retryBtn) retryBtn.disabled = false;
+    if (nextLessonBtn) nextLessonBtn.disabled = !passed;
+
+    if (retryBtn) retryBtn.addEventListener("click", retryQuiz);
+    if (backBtn) backBtn.addEventListener("click", () =>
+      window.parent.postMessage({ type: "quizBack" }, "*")
+    );
+    if (nextLessonBtn) nextLessonBtn.addEventListener("click", () => {
+      if (passed) window.parent.postMessage({ type: "quizNextLesson" }, "*");
+    });
+  }, 1200);
+}
+
+function retryQuiz() {
+  resultSent = false;
+  current = 0;
+  score = 0;
+  showQuestion();
+}
+
+showQuestion();
+
+</script>
+</body>
+</html>
