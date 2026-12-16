@@ -1,833 +1,1140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>Writing Electron Configuration of Atoms</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>Writing Electron Configuration of Atoms</h1>
-
-<div class="key-box">
-<strong>Real-World Scenario</strong><br><br>
-
-Why is sodium highly reactive while neon is chemically stable? Why do metals conduct electricity while noble gases rarely react?
-
-The answers lie in how electrons are arranged around the nucleus. Electron configuration describes the distribution of electrons among energy levels, sublevels, and orbitals. Understanding electron configuration allows chemists to predict an element's chemical behavior, bonding patterns, and position in the periodic table.
-</div>
-
-<div class="section">
-<h2>Learning Objectives</h2>
-
-<ul>
-<li>Explain the Aufbau Principle.</li>
-<li>Apply the Pauli Exclusion Principle.</li>
-<li>Apply Hund's Rule.</li>
-<li>Write electron configurations of atoms.</li>
-<li>Use noble gas shorthand notation.</li>
-<li>Identify valence electrons from electron configurations.</li>
-<li>Relate electron configuration to periodic table position.</li>
-</ul>
-
-</div>
-
-<div class="section">
-<h2>What is Electron Configuration?</h2>
-
-<p>
-Electron configuration describes how electrons are distributed among the energy levels, sublevels, and orbitals of an atom.
-</p>
-
-<div class="example-box">
-
-<h3>Example</h3>
-
-<p>
-Hydrogen contains one electron.
-</p>
-
-<div class="formula">
-1s¹
-</div>
-
-<p>
-This means the single electron occupies the 1s orbital.
-</p>
-
-</div>
-
-<div class="key-box">
-Electron configuration acts like an address showing where electrons are located within an atom.
-</div>
-
-</div>
-
-<div class="section">
-<h2>The Aufbau Principle</h2>
-
-<p>
-The Aufbau Principle states that electrons occupy the lowest available energy orbitals before filling higher-energy orbitals.
-</p>
-
-<div class="key-box">
-Electrons fill orbitals from lowest energy to highest energy.
-</div>
-
-<p>
-The filling order is determined experimentally and follows a predictable pattern.
-</p>
-
-</div>
-
-<div class="section">
-<h2>Orbital Filling Order</h2>
-<p>
-Students often memorize this sequence using the diagonal rule.
-</p>
-<div class="visual-box">
-<img src="https://imgur.com/Vh0Hf0h.png" class="lesson-img">
-<p class="caption">Figure 1. Particle arrangement in solids, liquids, and gases.</p>
-</div>
-
-</div>
-
-<div class="section">
-<h2>Maximum Electrons per Sublevel</h2>
-
-<table>
-<tr>
-<th>Sublevel</th>
-<th>Maximum Electrons</th>
-</tr>
-
-<tr>
-<td>s</td>
-<td>2</td>
-</tr>
-
-<tr>
-<td>p</td>
-<td>6</td>
-</tr>
-
-<tr>
-<td>d</td>
-<td>10</td>
-</tr>
-
-<tr>
-<td>f</td>
-<td>14</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>The Pauli Exclusion Principle</h2>
-
-<p>
-Wolfgang Pauli proposed that no two electrons within an atom can possess the same set of four quantum numbers.
-</p>
-
-<div class="key-box">
-An orbital can contain at most two electrons, and those electrons must have opposite spins.
-</div>
-
-<div class="example-box">
-
-<h3>Allowed</h3>
-
-<div class="formula">
-↑↓
-</div>
-
-<h3>Not Allowed</h3>
-
-<div class="formula">
-↑↑
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Hund's Rule</h2>
-
-<p>
-Hund's Rule states that electrons occupy orbitals singly before pairing.
-</p>
-
-<div class="key-box">
-Electrons spread out among equal-energy orbitals whenever possible.
-</div>
-
-<div class="example-box">
-
-<h3>Correct Filling of 2p³</h3>
-
-<div class="formula">
-↑ &nbsp; ↑ &nbsp; ↑
-</div>
-
-<h3>Incorrect Filling</h3>
-
-<div class="formula">
-↑↓ &nbsp; ↑ &nbsp; _
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Writing Electron Configurations Step-by-Step</h2>
-
-<p>
-To write an electron configuration:
-</p>
-
-<ol>
-<li>Determine the atomic number.</li>
-<li>Determine the total number of electrons.</li>
-<li>Fill orbitals according to the Aufbau Principle.</li>
-<li>Apply the Pauli Exclusion Principle.</li>
-<li>Apply Hund's Rule.</li>
-</ol>
-
-</div>
-
-<div class="section">
-<h2>Example 1: Carbon</h2>
-
-<div class="example-box">
-
-<p>
-Carbon has atomic number 6.
-</p>
-
-<p>
-Therefore, it contains 6 electrons.
-</p>
-
-<p>
-Fill orbitals in order:
-</p>
-
-<div class="formula">
-1s² 2s² 2p²
-</div>
-
-<p>
-Orbital diagram:
-</p>
-
-<div class="formula">
-1s &nbsp; ↑↓
-
-<br><br>
-
-2s &nbsp; ↑↓
-
-<br><br>
-
-2p &nbsp; ↑ &nbsp; ↑ &nbsp; _
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Example 2: Oxygen</h2>
-
-<div class="example-box">
-
-<p>
-Oxygen has atomic number 8.
-</p>
-
-<div class="formula">
-1s² 2s² 2p⁴
-</div>
-
-<p>
-Orbital diagram:
-</p>
-
-<div class="formula">
-2p &nbsp; ↑↓ &nbsp; ↑ &nbsp; ↑
-</div>
-
-<p>
-Notice that Hund's Rule is followed before pairing occurs.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Example 3: Sodium</h2>
-
-<div class="example-box">
-
-<p>
-Sodium has atomic number 11.
-</p>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s¹
-</div>
-
-<p>
-The outermost electron occupies the 3s orbital.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Example 4: Chlorine</h2>
-
-<div class="example-box">
-
-<p>
-Chlorine has atomic number 17.
-</p>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s² 3p⁵
-</div>
-
-<p>
-The valence shell contains seven electrons.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Noble Gas Shorthand Notation</h2>
-
-<p>
-For larger atoms, electron configurations can become lengthy.
-</p>
-
-<p>
-Chemists simplify configurations using noble gas notation.
-</p>
-
-<div class="example-box">
-
-<h3>Sodium</h3>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s¹
-</div>
-
-can be written as
-
-<div class="formula">
-[Ne] 3s¹
-</div>
-
-</div>
-
-<div class="example-box">
-
-<h3>Calcium</h3>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s² 3p⁶ 4s²
-</div>
-
-becomes
-
-<div class="formula">
-[Ar] 4s²
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Valence Electrons</h2>
-
-<p>
-Valence electrons are the electrons in the highest occupied principal energy level.
-</p>
-
-<div class="key-box">
-Valence electrons largely determine chemical properties and bonding behavior.
-</div>
-
-</div>
-
-<div class="section">
-<h2>Example: Determining Valence Electrons</h2>
-
-<div class="example-box">
-
-<p>
-Magnesium:
-</p>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s²
-</div>
-
-<p>
-Highest energy level = n = 3
-</p>
-
-<p>
-Valence electrons = 2
-</p>
-
-</div>
-
-<div class="example-box">
-
-<p>
-Phosphorus:
-</p>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s² 3p³
-</div>
-
-<p>
-Valence electrons = 5
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Electron Configuration and the Periodic Table</h2>
-
-<table>
-<tr>
-<th>Block</th>
-<th>Ending Sublevel</th>
-</tr>
-
-<tr>
-<td>s-block</td>
-<td>s</td>
-</tr>
-
-<tr>
-<td>p-block</td>
-<td>p</td>
-</tr>
-
-<tr>
-<td>d-block</td>
-<td>d</td>
-</tr>
-
-<tr>
-<td>f-block</td>
-<td>f</td>
-</tr>
-
-</table>
-
-<p>
-An element's electron configuration directly determines its position in the periodic table.
-</p>
-
-</div>
-
-<div class="section">
-<h2>Predicting Chemical Behavior</h2>
-
-<div class="example-box">
-
-<p>
-Sodium:
-</p>
-
-<div class="formula">
-[Ne] 3s¹
-</div>
-
-<p>
-One valence electron → tends to lose one electron → forms Na⁺
-</p>
-
-</div>
-
-<div class="example-box">
-
-<p>
-Chlorine:
-</p>
-
-<div class="formula">
-[Ne] 3s² 3p⁵
-</div>
-
-<p>
-Seven valence electrons → tends to gain one electron → forms Cl⁻
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Media and Interactive Resources</h2>
-
-<div class="visual-box">
-
-<iframe
-height="450"
-src="https://www.youtube.com/embed/NIwcDnFjj98&t=27s"
-title="Electron Configuration Tutorial"
-allowfullscreen>
-</iframe>
-
-<p class="caption">
-Video: Writing Electron Configurations Step-by-Step
-</p>
-
-</div>
-
-<div class="visual-box">
-
-<iframe
-height="600"
-src="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_en.html">
-</iframe>
-
-<p class="caption">
-Interactive Simulation: Build atoms and observe electron arrangements.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Common Misconceptions</h2>
-
-<div class="key-box">
-
-<ul>
-<li>Electrons do not fill orbitals randomly.</li>
-<li>Orbitals fill according to energy, not shell number alone.</li>
-<li>Valence electrons are not always equal to total electrons.</li>
-<li>Hund's Rule requires single occupation before pairing.</li>
-<li>An orbital can hold only two electrons with opposite spins.</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Check Your Understanding</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> Write the electron configuration of lithium (Z = 3).</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-1s² 2s¹
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> How many electrons can occupy a p sublevel?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-6 electrons
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> What principle states that electrons occupy the lowest available energy orbitals first?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Aufbau Principle
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> What is the noble gas shorthand configuration of sodium?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-[Ne] 3s¹
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> How many valence electrons does sulfur have?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-6 valence electrons
-<br>
-Electron configuration:
-1s² 2s² 2p⁶ 3s² 3p⁴
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> Write the electron configuration of magnesium (Z = 12).</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-1s² 2s² 2p⁶ 3s²
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>7.</strong> How many valence electrons does chlorine have?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-7 valence electrons
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>8.</strong> Write the noble gas shorthand notation for calcium.</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-[Ar] 4s²
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Lesson Summary</h2>
-
-<ul>
-<li>Electron configuration describes how electrons are distributed in an atom.</li>
-<li>The Aufbau Principle governs orbital filling order.</li>
-<li>The Pauli Exclusion Principle limits each orbital to two electrons with opposite spins.</li>
-<li>Hund's Rule requires orbitals to fill singly before pairing.</li>
-<li>Noble gas notation simplifies long electron configurations.</li>
-<li>Valence electrons determine many chemical properties.</li>
-<li>Electron configurations explain periodic trends and chemical behavior.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Quiz →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 6 Lesson 2 | Valence Electrons and the Octet Rule</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            fieldset,
+            legend {
+                min-width: 0;
+                max-width: 100%;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+                margin: auto;
+            }
+            figure {
+                margin: 0;
+            }
+            figcaption {
+                font-size: 0.9em;
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+            }
+            .symbols {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(86px, 1fr));
+                gap: 7px;
+                text-align: center;
+            }
+            .symbols > div {
+                background: #f1f8fa;
+                border-radius: 10px;
+                padding: 8px 1px;
+                font-size: 0.82em;
+            }
+            .symbols svg {
+                max-width: 98px;
+            }
+            .board {
+                display: grid;
+                grid-template-columns: repeat(3, 64px);
+                grid-template-rows: repeat(3, 64px);
+                gap: 4px;
+                justify-content: center;
+                align-items: stretch;
+                margin: 16px auto;
+            }
+            .board strong {
+                align-self: center;
+                font-size: 1.55em;
+            }
+            .lab {
+                text-align: center;
+            }
+            .lab button,
+            .lab select {
+                border: 1px solid #52887f;
+                color: #135f56;
+                border-radius: 9px;
+                background: white;
+                padding: 6px 10px;
+                font: inherit;
+                margin: 3px;
+            }
+            .lab .board button {
+                font-size: 26px;
+                padding: 0;
+                line-height: 0.68;
+                margin: 0;
+                font-weight: bold;
+            }
+            .lab button.primary {
+                background: var(--green);
+                color: white;
+            }
+            .lab select {
+                max-width: 100%;
+            }
+            .lab output {
+                display: block;
+                margin-top: 12px;
+                font-weight: 600;
+            }
+            label {
+                cursor: pointer;
+            }
+            summary {
+                line-height: 1.45;
+            }
+            h1,
+            h2,
+            legend {
+                overflow-wrap: anywhere;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 6 · Lesson 2 · Preparation for SAS #22</div>
+                <h1>Valence Electrons and the Octet Rule</h1>
+                <p>
+                    Oxygen has eight electrons. Neon has ten. Why does oxygen usually form two bonds while neon rarely
+                    forms any? The clue is where those electrons are.
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#count">Count electrons</a><a href="#symbols">Lewis symbols</a
+                    ><a href="#lab">Build a symbol</a><a href="#octet">Octet rule</a><a href="#totals">Formula totals</a
+                    ><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card">
+                <h2>Learning objectives</h2>
+                <p>By the end of the lesson, you should be able to</p>
+                <ul>
+                    <li>
+                        Find the valence electron count of a neutral main-group atom from its shell arrangement or
+                        periodic table group.
+                    </li>
+                    <li>Draw and interpret a Lewis symbol for a single atom.</li>
+                    <li>Use the octet and duet rules to explain common ion charges and bonding patterns.</li>
+                    <li>Count the valence electrons available in a neutral molecule before drawing its structure.</li>
+                </ul>
+            </section>
+            <section class="card" id="count">
+                <h2>1. Which electrons count?</h2>
+                <p>
+                    In Lesson 1, you saw electrons transfer in the model of salt formation and electrons shared in
+                    water. For the main-group atoms here, the electrons involved are in the outermost occupied shell. We
+                    call them <strong>valence electrons</strong>. The electrons in lower shells are
+                    <strong>core electrons</strong>.
+                </p>
+                <div class="grid">
+                    <div>
+                        <h3>Oxygen · 8 electrons</h3>
+                        <p>First shell · 2<br />Second shell · <strong>6</strong></p>
+                        Oxygen has six valence electrons. Two more would complete its second shell.
+                    </div>
+                    <div>
+                        <h3>Neon · 10 electrons</h3>
+                        <p>First shell · 2<br />Second shell · <strong>8</strong></p>
+                        Neon already has a full second shell. It rarely forms bonds under ordinary conditions.
+                    </div>
+                </div>
+                <div class="worked">
+                    <h3>Read a shell arrangement</h3>
+                    <p>
+                        Chlorine has 17 electrons arranged <strong>2, 8, 7</strong>. Read the numbers from the innermost
+                        shell outward. The last number gives seven valence electrons. The first two numbers add up to
+                        ten core electrons.
+                    </p>
+                    <details>
+                        <summary>Try magnesium with 2, 8, 2</summary>
+                        <p>
+                            Magnesium has 12 electrons in total, ten core electrons and two valence electrons. The final
+                            2 tells you how many dots to draw.
+                        </p>
+                    </details>
+                </div>
+                <h3>Use the periodic table</h3>
+                <p>
+                    For neutral atoms in Groups 1 and 2, use the group number. For Groups 13 through 18, subtract 10.
+                    <strong>Helium is the exception</strong> with two valence electrons. This shortcut does not cover
+                    transition metals in Groups 3 through 12.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Group</th>
+                                <th>Examples</th>
+                                <th>Valence electrons per atom</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>H, Li, Na</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Be, Mg, Ca</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>B, Al</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td>C, Si</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>15</td>
+                                <td>N, P</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>16</td>
+                                <td>O, S</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>17</td>
+                                <td>F, Cl</td>
+                                <td>7</td>
+                            </tr>
+                            <tr>
+                                <td>18</td>
+                                <td>Ne, Ar</td>
+                                <td>8</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Compare oxygen (2, 6) with sulfur (2, 8, 6). Sulfur has one more occupied shell, yet both end in
+                    six. That shared outer count helps explain why both are in Group 16 and show similar bonding
+                    patterns.
+                </p>
+            </section>
+            <section class="card" id="symbols">
+                <h2>2. Draw a Lewis symbol</h2>
+                <p>
+                    A <strong>Lewis symbol</strong> shows the element symbol surrounded by one dot per valence electron.
+                    Cover the labels below and see whether you can count the electrons by sight.
+                </p>
+                <div class="symbols">
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="Li with 1 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                Li
+                            </text>
+                            <circle cx="50" cy="16" r="4.5" fill="#136f63" /></svg
+                        >Group 1
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="Be with 2 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                Be
+                            </text>
+                            <circle cx="50" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="50" r="4.5" fill="#136f63" /></svg
+                        >Group 2
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="B with 3 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                B
+                            </text>
+                            <circle cx="50" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="50" r="4.5" fill="#136f63" />
+                            <circle cx="50" cy="84" r="4.5" fill="#136f63" /></svg
+                        >Group 13
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="C with 4 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                C
+                            </text>
+                            <circle cx="50" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="50" r="4.5" fill="#136f63" />
+                            <circle cx="50" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="50" r="4.5" fill="#136f63" /></svg
+                        >Group 14
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="N with 5 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                N
+                            </text>
+                            <circle cx="43" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="50" r="4.5" fill="#136f63" />
+                            <circle cx="50" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="50" r="4.5" fill="#136f63" /></svg
+                        >Group 15
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="O with 6 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                O
+                            </text>
+                            <circle cx="43" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="43" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="57" r="4.5" fill="#136f63" />
+                            <circle cx="50" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="50" r="4.5" fill="#136f63" /></svg
+                        >Group 16
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="F with 7 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                F
+                            </text>
+                            <circle cx="43" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="43" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="57" r="4.5" fill="#136f63" />
+                            <circle cx="43" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="50" r="4.5" fill="#136f63" /></svg
+                        >Group 17
+                    </div>
+                    <div>
+                        <svg viewBox="0 0 100 100" role="img" aria-label="Ne with 8 valence electrons">
+                            <text x="50" y="60" text-anchor="middle" font-weight="bold" font-size="28" fill="#174ea6">
+                                Ne
+                            </text>
+                            <circle cx="43" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="16" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="43" r="4.5" fill="#136f63" />
+                            <circle cx="84" cy="57" r="4.5" fill="#136f63" />
+                            <circle cx="43" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="57" cy="84" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="43" r="4.5" fill="#136f63" />
+                            <circle cx="16" cy="57" r="4.5" fill="#136f63" /></svg
+                        >Group 18
+                    </div>
+                </div>
+                <ol>
+                    <li>Write the element symbol, including any lowercase second letter.</li>
+                    <li>Place one dot on each of the four sides before making pairs. You can start on any side.</li>
+                    <li>
+                        For the fifth through eighth electrons, add a second dot to occupied sides. Stop at two dots per
+                        side.
+                    </li>
+                </ol>
+                <div class="worked">
+                    <h3>Example · Oxygen</h3>
+                    <p>
+                        Group 16 gives 16 − 10 = 6. Draw four single dots. Use the fifth and sixth dots to make two
+                        pairs on different sides. Count again. Two pairs and two singles give 2 + 2 + 1 + 1 = 6.
+                    </p>
+                </div>
+                <p class="small">
+                    The sides help organize the count. They do not show the actual paths of electrons or the shape of a
+                    molecule. Helium’s two electrons are conventionally drawn as one pair.
+                </p>
+                <div class="practice" id="lab">
+                    <h3>Build a Lewis symbol</h3>
+                    <p>
+                        Choose an atom. Tap a side to cycle through empty, one dot and two dots. Try oxygen first, then
+                        compare it with nitrogen and fluorine. Any rotation of a correct symbol works.
+                    </p>
+                    <div class="lab">
+                        <label for="atom">Neutral atom</label
+                        ><select id="atom">
+                            <option value="H" data-count="1">H · Group 1</option>
+                            <option value="Li" data-count="1">Li · Group 1</option>
+                            <option value="Be" data-count="2">Be · Group 2</option>
+                            <option value="B" data-count="3">B · Group 13</option>
+                            <option value="C" data-count="4">C · Group 14</option>
+                            <option value="N" data-count="5">N · Group 15</option>
+                            <option value="O" data-count="6" selected>O · Group 16</option>
+                            <option value="F" data-count="7">F · Group 17</option>
+                            <option value="Ne" data-count="8">Ne · Group 18</option>
+                            <option value="Na" data-count="1">Na · Group 1</option>
+                            <option value="Mg" data-count="2">Mg · Group 2</option>
+                            <option value="Al" data-count="3">Al · Group 13</option>
+                            <option value="Si" data-count="4">Si · Group 14</option>
+                            <option value="P" data-count="5">P · Group 15</option>
+                            <option value="S" data-count="6">S · Group 16</option>
+                            <option value="Cl" data-count="7">Cl · Group 17</option>
+                            <option value="Ar" data-count="8">Ar · Group 18</option>
+                        </select>
+                        <div class="board">
+                            <span></span><button data-side="Top"></button><span></span><button data-side="Left"></button
+                            ><strong id="symbol">O</strong><button data-side="Right"></button><span></span
+                            ><button data-side="Bottom"></button>
+                        </div>
+                        <span id="tally" aria-live="polite"></span><br /><button class="primary" id="verify">
+                            Check symbol</button
+                        ><button id="clear">Clear dots</button><output id="hint" role="status"></output>
+                    </div>
+                </div>
+            </section>
+            <section class="card" id="octet">
+                <h2>3. Apply the octet and duet rules</h2>
+                <p>
+                    The <strong>octet rule</strong> describes a common pattern. Many main-group atoms form ions or share
+                    electrons so that eight electrons count around them. The first shell holds only two, so hydrogen
+                    follows the <strong>duet rule</strong> in molecules such as H₂.
+                </p>
+                <h3>When electrons transfer</h3>
+                <p>
+                    A metal can lose its outer electrons and expose a filled inner shell. A nonmetal can gain electrons
+                    to fill its current outer shell. The proton count stays fixed.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Atom</th>
+                                <th>Before</th>
+                                <th>Change</th>
+                                <th>Ion</th>
+                                <th>After</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Na</td>
+                                <td>2, 8, 1</td>
+                                <td>Loses 1</td>
+                                <td>Na⁺</td>
+                                <td>2, 8</td>
+                            </tr>
+                            <tr>
+                                <td>Mg</td>
+                                <td>2, 8, 2</td>
+                                <td>Loses 2</td>
+                                <td>Mg²⁺</td>
+                                <td>2, 8</td>
+                            </tr>
+                            <tr>
+                                <td>O</td>
+                                <td>2, 6</td>
+                                <td>Gains 2</td>
+                                <td>O²⁻</td>
+                                <td>2, 8</td>
+                            </tr>
+                            <tr>
+                                <td>Cl</td>
+                                <td>2, 8, 7</td>
+                                <td>Gains 1</td>
+                                <td>Cl⁻</td>
+                                <td>2, 8, 8</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <details>
+                    <summary>Why do Mg²⁺ and O²⁻ have different charges if both have ten electrons?</summary>
+                    <p>
+                        Magnesium has 12 protons, so 12 − 10 = +2. Oxygen has eight protons, so 8 − 10 = −2. In MgO, the
+                        two electrons lost by magnesium are gained by oxygen.
+                    </p>
+                </details>
+                <h3>When electrons are shared</h3>
+                <p>
+                    Each shared pair counts as two electrons around each bonded atom. In typical neutral molecules, the
+                    single dots on C, N, O and F help predict how many shared pairs each atom forms.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Atom</th>
+                                <th>Shared pairs</th>
+                                <th>Lone pairs on this atom</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>C</td>
+                                <td>4</td>
+                                <td>0</td>
+                                <td>CH₄</td>
+                            </tr>
+                            <tr>
+                                <td>N</td>
+                                <td>3</td>
+                                <td>1</td>
+                                <td>NH₃</td>
+                            </tr>
+                            <tr>
+                                <td>O</td>
+                                <td>2</td>
+                                <td>2</td>
+                                <td>H₂O</td>
+                            </tr>
+                            <tr>
+                                <td>F</td>
+                                <td>1</td>
+                                <td>3</td>
+                                <td>HF</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    Each row gives four pairs around the listed atom. For nitrogen in ammonia, three shared pairs
+                    contribute six electrons and the lone pair contributes two. Each hydrogen counts only its own shared
+                    pair, giving it a duet.
+                </p>
+                <div class="note">
+                    <strong>Limits of the rule</strong> · An octet is a useful check, not a guarantee of stability. In
+                    BF₃, boron has six electrons around it in the usual Lewis structure. Some molecules have an odd
+                    number of electrons, and some heavier atoms can be drawn with more than eight.
+                </div>
+            </section>
+            <section class="card" id="totals">
+                <h2>4. Count the electrons in a formula</h2>
+                <p>
+                    Before drawing a neutral molecule, multiply each element’s valence count by its number of atoms. Add
+                    the contributions. A missing subscript means one atom.
+                </p>
+                <div class="worked">
+                    <h3>Water · H₂O</h3>
+                    <p>
+                        Two hydrogen atoms contribute 2 × 1 = 2 electrons. One oxygen atom contributes 1 × 6 = 6
+                        electrons. The molecule has <strong>eight valence electrons</strong> to arrange.
+                    </p>
+                    <p>
+                        Two shared pairs use four electrons. Two lone pairs on oxygen use the other four. Oxygen counts
+                        all eight, and each hydrogen counts two of those same electrons.
+                    </p>
+                </div>
+                <div class="practice">
+                    <h3>Try it before Lesson 3</h3>
+                    <p>
+                        Calculate the totals for ammonia and carbon dioxide. Which formula requires you to multiply
+                        oxygen’s contribution by two?
+                    </p>
+                    <details>
+                        <summary>Check NH₃</summary>
+                        <p>
+                            One N contributes five and three H atoms contribute three. The total is 5 + 3 × 1 =
+                            <strong>8 electrons</strong>, or four pairs.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Check CO₂</summary>
+                        <p>
+                            One C contributes four and two O atoms contribute twelve. The total is 4 + 2 × 6 =
+                            <strong>16 electrons</strong>, or eight pairs. The ₂ applies only to oxygen.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="practice">
+                <h2>5. Practice and drills</h2>
+                <p>
+                    Choose an answer and check your reasoning. You can change your choice and try again. Practice does
+                    not affect your quiz score.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>
+                            1. A neutral atom has electrons arranged 2, 8, 3. How many dots belong in its Lewis symbol?
+                        </legend>
+                        <label><input type="radio" name="q1" value="0" /> 2</label
+                        ><label><input type="radio" name="q1" value="1" /> 3</label
+                        ><label><input type="radio" name="q1" value="2" /> 8</label
+                        ><label><input type="radio" name="q1" value="3" /> 13</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. Which pair has the same number of valence electrons?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Na and Mg</label
+                        ><label><input type="radio" name="q2" value="1" /> C and N</label
+                        ><label><input type="radio" name="q2" value="2" /> F and Ne</label
+                        ><label><input type="radio" name="q2" value="3" /> O and S</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>
+                            3. Phosphorus is in Group 15. How many valence electrons does one neutral atom have?
+                        </legend>
+                        <label><input type="radio" name="q3" value="0" /> 5</label
+                        ><label><input type="radio" name="q3" value="1" /> 3</label
+                        ><label><input type="radio" name="q3" value="2" /> 8</label
+                        ><label><input type="radio" name="q3" value="3" /> 15</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>4. Why does helium have only two dots even though it belongs to Group 18?</legend>
+                        <label><input type="radio" name="q4" value="0" /> It has lost six electrons.</label
+                        ><label><input type="radio" name="q4" value="1" /> It has two occupied shells.</label
+                        ><label
+                            ><input type="radio" name="q4" value="2" /> Its first shell is full with two
+                            electrons.</label
+                        ><label><input type="radio" name="q4" value="3" /> It shares six electrons with neon.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. Which arrangement follows the Lewis symbol convention for carbon?</legend>
+                        <label><input type="radio" name="q5" value="0" /> Two pairs</label
+                        ><label><input type="radio" name="q5" value="1" /> Four single dots on different sides</label
+                        ><label><input type="radio" name="q5" value="2" /> One pair and two single dots</label
+                        ><label><input type="radio" name="q5" value="3" /> Three single dots</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>
+                            6. A Lewis symbol has two pairs and two single dots. Which neutral atom could it represent?
+                        </legend>
+                        <label><input type="radio" name="q6" value="0" /> O</label
+                        ><label><input type="radio" name="q6" value="1" /> N</label
+                        ><label><input type="radio" name="q6" value="2" /> F</label
+                        ><label><input type="radio" name="q6" value="3" /> C</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>
+                            7. A student draws seven dots for chlorine, with three dots above Cl. What should change?
+                        </legend>
+                        <label><input type="radio" name="q7" value="0" /> Remove one dot.</label
+                        ><label><input type="radio" name="q7" value="1" /> Add one dot.</label
+                        ><label><input type="radio" name="q7" value="2" /> Place all seven on one side.</label
+                        ><label
+                            ><input type="radio" name="q7" value="3" /> Redistribute them into three pairs and one
+                            single dot.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. Sodium has the shell arrangement 2, 8, 1. What happens when Na⁺ forms?</legend>
+                        <label
+                            ><input type="radio" name="q8" value="0" /> It gains one electron and becomes 2, 8,
+                            2.</label
+                        ><label
+                            ><input type="radio" name="q8" value="1" /> It loses eight electrons and becomes 2,
+                            1.</label
+                        ><label
+                            ><input type="radio" name="q8" value="2" /> It loses one electron and becomes 2, 8.</label
+                        ><label><input type="radio" name="q8" value="3" /> It loses one proton and becomes 2, 8.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. Which ion forms when a neutral sulfur atom with 16 electrons gains two?</legend>
+                        <label><input type="radio" name="q9" value="0" /> S²⁺ with 14 electrons</label
+                        ><label><input type="radio" name="q9" value="1" /> S²⁻ with 18 electrons</label
+                        ><label><input type="radio" name="q9" value="2" /> S⁻ with 17 electrons</label
+                        ><label><input type="radio" name="q9" value="3" /> S²⁻ with 16 electrons</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>
+                            10. In the ionic model of MgO, what happens to the two outer electrons of magnesium?
+                        </legend>
+                        <label><input type="radio" name="q10" value="0" /> Oxygen gains both.</label
+                        ><label
+                            ><input type="radio" name="q10" value="1" /> Oxygen gains one and magnesium keeps
+                            one.</label
+                        ><label><input type="radio" name="q10" value="2" /> Magnesium gains two more from oxygen.</label
+                        ><label><input type="radio" name="q10" value="3" /> Both atoms lose two.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. How many shared pairs typically complete the octet of neutral nitrogen in NH₃?
+                        </legend>
+                        <label><input type="radio" name="q11" value="0" /> One</label
+                        ><label><input type="radio" name="q11" value="1" /> Two</label
+                        ><label><input type="radio" name="q11" value="2" /> Four</label
+                        ><label><input type="radio" name="q11" value="3" /> Three</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>
+                            12. How many distinct valence electrons are in H₂, and how many does each hydrogen count
+                            around itself?
+                        </legend>
+                        <label><input type="radio" name="q12" value="0" /> One total, one around each</label
+                        ><label><input type="radio" name="q12" value="1" /> Four total, two around each</label
+                        ><label><input type="radio" name="q12" value="2" /> Two total, two around each</label
+                        ><label><input type="radio" name="q12" value="3" /> Two total, one around each</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. How many valence electrons are available for CH₄?</legend>
+                        <label><input type="radio" name="q13" value="0" /> 8</label
+                        ><label><input type="radio" name="q13" value="1" /> 5</label
+                        ><label><input type="radio" name="q13" value="2" /> 10</label
+                        ><label><input type="radio" name="q13" value="3" /> 12</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>
+                            14. A student calculates 4 + 6 = 10 valence electrons for CO₂. What is the correct total?
+                        </legend>
+                        <label><input type="radio" name="q14" value="0" /> 12</label
+                        ><label><input type="radio" name="q14" value="1" /> 14</label
+                        ><label><input type="radio" name="q14" value="2" /> 16</label
+                        ><label><input type="radio" name="q14" value="3" /> 24</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>
+                            15. In H₂O, oxygen has two lone pairs and shares one pair with each hydrogen. A student adds
+                            8 + 2 + 2 and reports 12 distinct valence electrons. What went wrong?
+                        </legend>
+                        <label><input type="radio" name="q15" value="0" /> The student forgot both lone pairs.</label
+                        ><label
+                            ><input type="radio" name="q15" value="1" /> The student counted both shared pairs
+                            twice.</label
+                        ><label
+                            ><input type="radio" name="q15" value="2" /> The student omitted the hydrogen
+                            electrons.</label
+                        ><label
+                            ><input type="radio" name="q15" value="3" /> The student counted only oxygen’s original six
+                            electrons.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>6. Key takeaways</h2>
+                <ul>
+                    <li>Read the outermost shell or use the main-group shortcut to find the dot count.</li>
+                    <li>Use the octet rule for common bonding patterns and the duet rule for hydrogen.</li>
+                    <li>
+                        Count a shared pair once in the molecule’s total and around both atoms when checking their
+                        shells.
+                    </li>
+                </ul>
+                <p>
+                    <strong>Coming up in Lesson 3</strong> · You’ll use these counts to draw Lewis structures for ionic
+                    and covalent compounds.
+                </p>
+                <p class="small">
+                    LearnTrack Chemistry I · Preparation for ELE 121 Teacher’s Guide #22, “Lewis Structures and Octet
+                    Rule,” PHINMA Education.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation:
+                        "Only the outer shell contributes dots. The three shells contain 13 electrons in total.",
+                },
+                q2: {
+                    answer: "3",
+                    explanation: "Oxygen and sulfur are both in Group 16. Each neutral atom has six outer electrons.",
+                },
+                q3: { answer: "0", explanation: "Subtract 10 from 15 to obtain five valence electrons." },
+                q4: {
+                    answer: "2",
+                    explanation: "Helium’s only shell is the first shell, which holds a maximum of two electrons.",
+                },
+                q5: {
+                    answer: "1",
+                    explanation: "Carbon has four valence electrons. Put one dot on each side before pairing.",
+                },
+                q6: {
+                    answer: "0",
+                    explanation:
+                        "Two pairs contribute four electrons. The two singles bring the count to six, matching oxygen.",
+                },
+                q7: {
+                    answer: "3",
+                    explanation: "A side holds at most two dots. Keep the total of seven and change the arrangement.",
+                },
+                q8: {
+                    answer: "2",
+                    explanation:
+                        "Removing the outer electron leaves ten electrons and eleven protons. The occupied outer shell now has eight electrons.",
+                },
+                q9: {
+                    answer: "1",
+                    explanation: "Two additional electrons give 18 electrons against 16 protons, a net charge of −2.",
+                },
+                q10: {
+                    answer: "0",
+                    explanation: "Mg becomes Mg²⁺ and O becomes O²⁻. Each ion has the shell arrangement 2, 8.",
+                },
+                q11: {
+                    answer: "3",
+                    explanation:
+                        "Nitrogen starts with five valence electrons. Three shared pairs and one lone pair put eight electrons around it.",
+                },
+                q12: {
+                    answer: "2",
+                    explanation:
+                        "Both hydrogen atoms count the same shared pair toward their duets. The molecule has just two electrons.",
+                },
+                q13: {
+                    answer: "0",
+                    explanation:
+                        "Carbon contributes four and the four hydrogen atoms contribute one each. The total is 4 + 4 = 8.",
+                },
+                q14: {
+                    answer: "2",
+                    explanation:
+                        "The subscript applies to oxygen. Count one carbon and two oxygens, giving 4 + 2 × 6 = 16.",
+                },
+                q15: {
+                    answer: "1",
+                    explanation:
+                        "The two shared pairs count around both partners. Count each pair once for the molecular total, giving two lone pairs plus two shared pairs, or eight electrons.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter6_lesson2_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+
+            const byId = (id) => document.getElementById(id),
+                atom = byId("atom"),
+                sides = [...document.querySelectorAll("[data-side]")];
+            let counts = [0, 0, 0, 0];
+            function total() {
+                return counts.reduce((a, b) => a + b, 0);
+            }
+            function render() {
+                byId("symbol").textContent = atom.value;
+                sides.forEach((b, i) => {
+                    b.textContent = counts[i] === 0 ? "+" : counts[i] === 1 ? "•" : i === 1 || i === 2 ? "•\n•" : "••";
+                    b.style.whiteSpace = "pre";
+                    b.setAttribute(
+                        "aria-label",
+                        b.dataset.side + " side, " + counts[i] + " electrons. Press to change."
+                    );
+                });
+                byId("tally").textContent = "Dots placed · " + total();
+                byId("hint").textContent = "";
+            }
+            function reset() {
+                counts.fill(0);
+                render();
+            }
+            sides.forEach(
+                (b, i) =>
+                    (b.onclick = () => {
+                        counts[i] = (counts[i] + 1) % 3;
+                        render();
+                    })
+            );
+            atom.onchange = byId("clear").onclick = reset;
+            byId("verify").onclick = () => {
+                const n = Number(atom.selectedOptions[0].dataset.count),
+                    delta = n - total(),
+                    pairs = counts.filter((x) => x === 2).length;
+                byId("hint").textContent =
+                    delta !== 0
+                        ? (delta > 0 ? "Add " : "Remove ") +
+                          Math.abs(delta) +
+                          (Math.abs(delta) === 1 ? " dot. " : " dots. ") +
+                          atom.value +
+                          " has " +
+                          n +
+                          " valence electrons."
+                        : pairs !== Math.max(0, n - 4)
+                          ? "Your total is correct. Move a dot from a pair to an empty side before pairing."
+                          : "Correct. " +
+                            atom.value +
+                            " has " +
+                            n +
+                            " valence electrons. Pairs · " +
+                            pairs +
+                            " | Single dots · " +
+                            (n - 2 * pairs);
+            };
+            render();
+        </script>
+    </body>
 </html>
