@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 5 Assessment: Chemical Nomenclature and Formula Writing</title>
+
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f9f1, #f7faff);
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .quiz-container {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 50px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 850px;
+    text-align: center;
+  }
+
+  * { box-sizing: border-box; }
+  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
+  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  .choice:disabled { opacity: 1; cursor: default; }
+  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
+  h2 {
+    color: #136f63;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* Progress */
+  .progress-text {
+    text-align: right;
+    font-size: 0.95em;
+    color: #174ea6;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .progress-wrapper {
+    background: #e9f5ef;
+    border-radius: 8px;
+    height: 14px;
+    width: 100%;
+    margin-bottom: 25px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #136f63, #2b7de9);
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+
+  /* Question */
+  .question {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #174ea6;
+    margin-bottom: 20px;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  .choice {
+    background: #e8ecf8;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 1.05em;
+    transition: 0.2s;
+  }
+  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
+
+  .explanation {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    display: none;
+    text-align: left;
+    font-size: 1.05em;
+  }
+
+  /* Buttons */
+  .next-btn {
+    background: #136f63;
+    color: #fff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 1.05em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 15px;
+  }
+  .next-btn:hover { background: #0f5b52; }
+
+  /* Result */
+  .result {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #174ea6;
+    margin-top: 12px;
+  }
+  .stars {
+    font-size: 2.5em;
+    margin-top: 10px;
+  }
+
+  .quiz-nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .quiz-btn {
+    background: #e8ecf8;
+    color: #174ea6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: 0.2s;
+  }
+  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
+  .quiz-btn.primary { background: #136f63; color: #fff; }
+  .quiz-btn.primary:hover { background: #0f5b52; }
+
+  @media(max-width:600px){
+    .quiz-container { padding: 25px; }
+    .question { font-size: 1.15em; }
+    .stars { font-size: 2em; }
+  }
+.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
+.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+</style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+  <h2>Chapter 5 Assessment – Chemical Nomenclature and Formula Writing</h2>
+
+  <p>20 questions · Pass: 16/20 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
+  <div id="progressText" class="progress-text">Question 1 of 20</div>
+  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
+
+  <div id="quizBox"></div>
+  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
+</div>
+
+<script>
+/* ============================
+     QUIZ DATA
+============================= */
+
+const quizData = [
+  {
+    "q": "Why is standardized chemical nomenclature useful?",
+    "c": [
+      "It tells the color of every compound.",
+      "It helps people identify substances consistently.",
+      "It makes all chemical formulas identical.",
+      "It replaces the need to understand composition."
+    ],
+    a: 1,
+    "e": "Standardized chemical names help people communicate clearly about substances."
+  },
+  {
+    "q": "Which compound is ionic even though its formula contains no metal?",
+    "c": [
+      "(NH₄)₂SO₄",
+      "CO₂",
+      "PCl₃",
+      "N₂O₅"
+    ],
+    a: 0,
+    "e": "(NH₄)₂SO₄ is composed of ammonium cations and sulfate anions. An ionic compound need not contain a metal."
+  },
+  {
+    "q": "Which statement explains why MgCl₂ is called magnesium chloride?",
+    "c": [
+      "The name must include di- for two chloride ions.",
+      "Chlorine stays unchanged in the name of a monatomic anion.",
+      "The cation is named first and the monatomic anion ends in -ide.",
+      "The Roman numeral II gives the number of chloride ions."
+    ],
+    a: 2,
+    "e": "For this fixed-charge ionic compound, name Mg²⁺ as magnesium followed by Cl⁻ as chloride; numerical prefixes are not used."
+  },
+  {
+    "q": "What is the correct name of K₂S?",
+    "c": [
+      "Potassium sulfate",
+      "Dipotassium sulfur",
+      "Potassium sulfur",
+      "Potassium sulfide"
+    ],
+    a: 3,
+    "e": "K⁺ is potassium and the monatomic ion S²⁻ is sulfide. Sulfate is a different polyatomic ion."
+  },
+  {
+    "q": "What does the Roman numeral in iron(III) chloride indicate?",
+    "c": [
+      "Three iron ions are present.",
+      "Each iron ion has a 3+ charge.",
+      "Each chloride ion has a 3− charge.",
+      "The compound contains three elements."
+    ],
+    a: 1,
+    "e": "The Roman numeral III specifies the charge of each iron ion, Fe³⁺."
+  },
+  {
+    "q": "What is the correct name of CuO? Oxide is O²⁻.",
+    "c": [
+      "Copper(II) oxide",
+      "Copper(I) oxide",
+      "Copper(III) oxide",
+      "Copper monoxide"
+    ],
+    a: 0,
+    "e": "One O²⁻ requires one Cu²⁺ for charge balance. The name is copper(II) oxide."
+  },
+  {
+    "q": "Which pair correctly identifies a polyatomic ion and its name?",
+    "c": [
+      "NO₂⁻, nitrate",
+      "SO₃²⁻, sulfate",
+      "CO₃²⁻, carbonate",
+      "NH₄⁺, ammonia"
+    ],
+    a: 2,
+    "e": "CO₃²⁻ is carbonate. NO₂⁻ is nitrite, SO₃²⁻ is sulfite, and NH₄⁺ is ammonium."
+  },
+  {
+    "q": "What is the name of Fe₂(SO₄)₃? Each sulfate ion is SO₄²⁻.",
+    "c": [
+      "Iron(II) sulfate",
+      "Iron(III) sulfide",
+      "Iron(II) sulfite",
+      "Iron(III) sulfate"
+    ],
+    a: 3,
+    "e": "Three sulfate ions contribute −6, so two iron ions contribute +6. Each is Fe³⁺: iron(III) sulfate."
+  },
+  {
+    "q": "What is the simplest formula for magnesium sulfide? Magnesium is Mg²⁺ and sulfide is S²⁻.",
+    "c": [
+      "Mg₂S",
+      "MgS",
+      "MgS₂",
+      "Mg₂S₂"
+    ],
+    a: 1,
+    "e": "Mg²⁺ and S²⁻ balance 1 : 1. The simplest neutral formula is MgS."
+  },
+  {
+    "q": "What is the formula for calcium nitrate? Nitrate is NO₃⁻.",
+    "c": [
+      "Ca(NO₃)₂",
+      "CaNO₃",
+      "Ca₂NO₃",
+      "CaNO₆"
+    ],
+    a: 0,
+    "e": "Ca²⁺ needs two NO₃⁻ ions. Parentheses show that both nitrate groups are present."
+  },
+  {
+    "q": "What is the formula for ammonium phosphate? Ammonium is NH₄⁺ and phosphate is PO₄³⁻.",
+    "c": [
+      "NH₄PO₄",
+      "NH₄(PO₄)₃",
+      "(NH₄)₃PO₄",
+      "(NH₄)₂PO₄"
+    ],
+    a: 2,
+    "e": "Three NH₄⁺ ions balance one PO₄³⁻ ion, giving (NH₄)₃PO₄."
+  },
+  {
+    "q": "A learner writes Al₃(SO₄)₂ for aluminum sulfate. Which correction gives a neutral formula? Al³⁺ and SO₄²⁻ are the ions.",
+    "c": [
+      "AlSO₄",
+      "Al₃SO₄",
+      "Al₂SO₄",
+      "Al₂(SO₄)₃"
+    ],
+    a: 3,
+    "e": "Two Al³⁺ ions contribute +6 and three SO₄²⁻ ions contribute −6, so Al₂(SO₄)₃ is neutral."
+  },
+  {
+    "q": "Which prefix indicates four atoms in a binary molecular name?",
+    "c": [
+      "di-",
+      "tetra-",
+      "penta-",
+      "hexa-"
+    ],
+    a: 1,
+    "e": "Tetra- indicates four atoms of the element it modifies."
+  },
+  {
+    "q": "What is the name of SO₃?",
+    "c": [
+      "Sulfur trioxide",
+      "Sulfur dioxide",
+      "Monosulfur oxide",
+      "Sulfur(III) oxide"
+    ],
+    a: 0,
+    "e": "One sulfur atom is named without mono-; three oxygen atoms give trioxide: sulfur trioxide."
+  },
+  {
+    "q": "Which formula represents dinitrogen tetroxide?",
+    "c": [
+      "NO₂",
+      "N₄O₂",
+      "N₂O₄",
+      "N₂O₃"
+    ],
+    a: 2,
+    "e": "Di- indicates two nitrogen atoms and tetra- indicates four oxygen atoms: N₂O₄. The stated molecular atom counts are retained."
+  },
+  {
+    "q": "A student names both CaCl₂ and PCl₃ with numerical prefixes. Which pair is correct?",
+    "c": [
+      "Calcium dichloride and phosphorus chloride",
+      "Calcium(II) chloride and phosphorus(III) chloride",
+      "Calcium chlorate and phosphorus trichlorate",
+      "Calcium chloride and phosphorus trichloride"
+    ],
+    a: 3,
+    "e": "CaCl₂ follows introductory ionic naming; PCl₃ is a binary molecular compound and uses tri- for three chlorine atoms."
+  },
+  {
+    "q": "Which name corresponds to HBr(aq)?",
+    "c": [
+      "Bromic acid",
+      "Hydrobromic acid",
+      "Hydrogen bromide gas",
+      "Bromous acid"
+    ],
+    a: 1,
+    "e": "HBr(aq) is the aqueous binary acid hydrobromic acid. HBr(g) is hydrogen bromide gas."
+  },
+  {
+    "q": "Which formula represents nitric acid in water? The nitrate ion is NO₃⁻.",
+    "c": [
+      "HNO₃(aq)",
+      "HNO₂(aq)",
+      "H₂NO₃(aq)",
+      "HNO₃(g)"
+    ],
+    a: 0,
+    "e": "Nitric acid corresponds to nitrate, NO₃⁻. One hydrogen gives HNO₃(aq); -ic corresponds to the -ate ion in this example."
+  },
+  {
+    "q": "What is the correct name of Fe(OH)₃?",
+    "c": [
+      "Iron(II) oxide",
+      "Iron(II) hydroxide",
+      "Iron(III) hydroxide",
+      "Iron trioxide"
+    ],
+    a: 2,
+    "e": "Three OH⁻ ions total −3, so iron is Fe³⁺. The compound is iron(III) hydroxide."
+  },
+  {
+    "q": "Which statement correctly compares ammonia and ammonium?",
+    "c": [
+      "Both have the formula NH₃.",
+      "Ammonia is NH₄⁺ and ammonium is NH₃.",
+      "Both are negatively charged ions.",
+      "Ammonia is NH₃; ammonium is NH₄⁺."
+    ],
+    a: 3,
+    "e": "Ammonia is NH₃ and can act as a base in water. Ammonium is the distinct polyatomic cation NH₄⁺."
+  }
+];
+
+let current = 0, score = 0, selected = null, showingExplanation = false;
+const quizBox = document.getElementById("quizBox");
+const nextBtn = document.getElementById("nextBtn");
+const progressText = document.getElementById("progressText");
+const progressBar = document.getElementById("progressBar");
+
+function showQuestion() {
+  const q = quizData[current];
+  updateProgress();
+  quizBox.innerHTML = `
+    <div class='question'>${q.q}</div>
+    <div class='choices'></div>
+    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
+  `;
+  const choicesContainer = quizBox.querySelector(".choices");
+  q.c.forEach((choice, i) => {
+    const btn = document.createElement("button");
+    btn.className = "choice";
+    btn.innerHTML = choice;
+    btn.addEventListener("click", () => selectChoice(i));
+    choicesContainer.appendChild(btn);
+  });
+  nextBtn.style.display = "none";
+  selected = null;
+  showingExplanation = false;
+}
+
+function selectChoice(i) {
+  if (showingExplanation) return;
+  selected = i;
+  document.querySelectorAll(".choice").forEach((btn, idx) => {
+    btn.classList.toggle("selected", idx === i);
+    if (idx === quizData[current].a) btn.classList.add("correct");
+    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
+    btn.disabled = true;
+  });
+  const q = quizData[current];
+  const expBox = document.getElementById("explanationBox");
+  const correct = i === q.a;
+
+  if (correct) score++;
+
+  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
+  expBox.style.display = "block";
+  nextBtn.style.display = "inline-block";
+  showingExplanation = true;
+}
+
+nextBtn.addEventListener("click", () => {
+  current++;
+  if (current < quizData.length) showQuestion();
+  else showResult();
+});
+
+function updateProgress() {
+  const percent = (current / quizData.length) * 100;
+  progressBar.style.width = percent + "%";
+  progressText.textContent = `Question ${current + 1} of ${quizData.length}`;
+}
+
+function getStarRating(percent) {
+  if (percent === 100) return "⭐️⭐️⭐️";
+  else if (percent >= 90) return "⭐️⭐️☆";
+  else if (percent >= 80) return "⭐️☆☆";
+  else return "☆☆☆";
+}
+
+let resultSent = false;
+
+function showResult() {
+  progressBar.style.width = "100%";
+  progressText.textContent = "Quiz Completed";
+
+  const percent = Math.round((score / quizData.length) * 100);
+  const passed = percent >= 80;
+
+  quizBox.innerHTML = `
+    <div class='stars'>${getStarRating(percent)}</div>
+    <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
+    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
+    <div class='quiz-nav'>
+      <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
+      <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
+      <button class='quiz-btn primary' id='nextLessonBtn' disabled>➡ Next Lesson</button>
+    </div>
+  `;
+
+  nextBtn.style.display = "none";
+
+  if (!resultSent) {
+    resultSent = true;
+    window.parent.postMessage({ type: "quizResult", score: percent, passed }, "*");
+  }
+
+  setTimeout(() => {
+    const status = document.getElementById("saveStatus");
+    const backBtn = document.getElementById("backBtn");
+    const retryBtn = document.getElementById("retryBtn");
+    const nextLessonBtn = document.getElementById("nextLessonBtn");
+
+    if (status) status.textContent = passed
+      ? "Result sent to LearnTrack. Saving has not been confirmed."
+      : "Result sent to LearnTrack. Retake the quiz to meet the 80% target.";
+
+    if (backBtn) backBtn.disabled = false;
+    if (retryBtn) retryBtn.disabled = false;
+    if (nextLessonBtn) nextLessonBtn.disabled = !passed;
+
+    if (retryBtn) retryBtn.addEventListener("click", retryQuiz);
+    if (backBtn) backBtn.addEventListener("click", () =>
+      window.parent.postMessage({ type: "quizBack" }, "*")
+    );
+    if (nextLessonBtn) nextLessonBtn.addEventListener("click", () => {
+      if (passed) window.parent.postMessage({ type: "quizNextLesson" }, "*");
+    });
+  }, 1200);
+}
+
+function retryQuiz() {
+  resultSent = false;
+  current = 0;
+  score = 0;
+  showQuestion();
+}
+
+showQuestion();
+
+</script>
+</body>
+</html>
