@@ -1,857 +1,1449 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-
-<title>Chapter 6: Atomic Models and Electron Structure</title>
-
-<style>
-body{
-  font-family:"Segoe UI",Arial,sans-serif;
-  background:#fafafa;
-  color:#222;
-  padding:24px;
-  line-height:1.8;
-  font-size:20px;
-}
-
-h1{color:#136f63;}
-h2{color:#136f63;margin-top:1.4em;}
-h3{color:#174ea6;}
-
-.section{margin-bottom:30px;}
-
-.key-box{
-  background:#e8f7f5;
-  border-left:6px solid #136f63;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.example-box{
-  background:#fff;
-  border-left:5px solid #2b7de9;
-  padding:14px;
-  border-radius:8px;
-  margin:16px 0;
-}
-
-.visual-box{
-  background:#fff;
-  border-radius:12px;
-  padding:14px;
-  margin:16px 0;
-  border:1px solid #ddd;
-}
-
-.lesson-img{
-  width:100%;
-  max-width:720px;
-  display:block;
-  margin:0 auto;
-  border-radius:12px;
-}
-
-.caption{
-  text-align:center;
-  font-size:0.9em;
-  color:#555;
-}
-
-.activity{
-  background:#fff;
-  padding:14px;
-  border-radius:10px;
-  margin:14px 0;
-}
-
-.toggle-btn{
-  background:#136f63;
-  color:white;
-  border:none;
-  padding:6px 12px;
-  border-radius:6px;
-  cursor:pointer;
-}
-
-.answer{
-  display:none;
-  margin-top:10px;
-  background:#eef3ff;
-  padding:10px;
-  border-radius:6px;
-}
-
-.formula{
-  font-size:22px;
-  font-weight:bold;
-  text-align:center;
-}
-
-.formula .equation-line{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:8px 0;
-}
-
-.formula .fraction{
-  display:inline-grid;
-  grid-template-rows:auto auto;
-  min-width:max-content;
-  text-align:center;
-  line-height:1.2;
-  vertical-align:middle;
-}
-
-.formula .fraction-top{
-  border-bottom:2px solid currentColor;
-  padding:0 10px 5px;
-}
-
-.formula .fraction-bottom{
-  padding:5px 10px 0;
-}
-
-.answer .formula{
-  font-size:20px;
-  margin:8px 0;
-}
-
-.answer ol{
-  margin-top:8px;
-}
-
-.quiz-button{
-  background:#136f63;
-  color:white;
-  padding:12px 22px;
-  border-radius:10px;
-  border:none;
-  cursor:pointer;
-  font-weight:bold;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  margin:16px 0;
-  background:#fff;
-}
-
-th,td{
-  border:1px solid #ddd;
-  padding:10px;
-}
-
-th{background:#e8f7f5;}
-
-iframe{
-  width:100%;
-  max-width:100%;
-}
-</style>
-</head>
-<body>
-
-
-<h1>Chapter Summary: Atomic Models and Electron Structure</h1>
-
-<div class="key-box">
-<strong>Chapter Big Idea</strong><br><br>
-
-The behavior of matter is largely determined by the arrangement of electrons within atoms. Modern atomic theory explains that electrons do not move in fixed paths but instead occupy orbitals, which are regions of probability. Understanding atomic models, quantum numbers, and electron configurations allows scientists to predict chemical behavior, bonding patterns, periodic trends, and material properties.
-</div>
-
-<div class="section">
-<h2>1. Evolution of Atomic Models</h2>
-
-<p>
-The modern understanding of the atom developed through the contributions of many scientists.
-</p>
-
-<table>
-<tr>
-<th>Scientist</th>
-<th>Model</th>
-<th>Major Contribution</th>
-</tr>
-
-<tr>
-<td>John Dalton</td>
-<td>Solid Sphere Model</td>
-<td>Atoms are indivisible particles.</td>
-</tr>
-
-<tr>
-<td>J.J. Thomson</td>
-<td>Plum Pudding Model</td>
-<td>Discovered electrons.</td>
-</tr>
-
-<tr>
-<td>Ernest Rutherford</td>
-<td>Nuclear Model</td>
-<td>Discovered the atomic nucleus.</td>
-</tr>
-
-<tr>
-<td>Niels Bohr</td>
-<td>Planetary Model</td>
-<td>Introduced quantized energy levels.</td>
-</tr>
-
-<tr>
-<td>Schrödinger & Heisenberg</td>
-<td>Quantum Mechanical Model</td>
-<td>Described electrons using probability distributions.</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-The Quantum Mechanical Model is the currently accepted model of the atom.
-</div>
-
-</div>
-
-<div class="section">
-<h2>2. Wave-Particle Duality</h2>
-
-<p>
-Electrons exhibit both particle-like and wave-like properties.
-</p>
-
-<div class="key-box">
-
-Particle Behavior:
-<ul>
-<li>Electrons possess mass.</li>
-<li>Electrons possess charge.</li>
-</ul>
-
-Wave Behavior:
-<ul>
-<li>Electrons produce diffraction patterns.</li>
-<li>Electrons exhibit interference.</li>
-</ul>
-
-</div>
-
-<p>
-This dual nature is known as wave-particle duality.
-</p>
-
-</div>
-
-<div class="section">
-<h2>3. Heisenberg's Uncertainty Principle</h2>
-
-<p>
-The exact position and momentum of an electron cannot both be known simultaneously.
-</p>
-
-<div class="key-box">
-Because of this limitation, electron locations are described using probabilities rather than exact paths.
-</div>
-
-</div>
-
-<div class="section">
-<h2>4. The Quantum Mechanical Model</h2>
-
-<p>
-The Quantum Mechanical Model describes electrons as existing within orbitals.
-</p>
-
-<div class="key-box">
-An orbital is a region of space where an electron is most likely to be found.
-</div>
-
-<p>
-Electrons do not travel in fixed circular orbits around the nucleus.
-</p>
-
-</div>
-
-<div class="section">
-<h2>5. Energy Levels, Sublevels, and Orbitals</h2>
-
-<table>
-<tr>
-<th>Structure</th>
-<th>Description</th>
-</tr>
-
-<tr>
-<td>Energy Level</td>
-<td>Main electron shell</td>
-</tr>
-
-<tr>
-<td>Sublevel</td>
-<td>s, p, d, or f regions within a shell</td>
-</tr>
-
-<tr>
-<td>Orbital</td>
-<td>Specific electron probability region</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>6. Sublevels and Maximum Electron Capacity</h2>
-
-<table>
-<tr>
-<th>Sublevel</th>
-<th>Number of Orbitals</th>
-<th>Maximum Electrons</th>
-</tr>
-
-<tr>
-<td>s</td>
-<td>1</td>
-<td>2</td>
-</tr>
-
-<tr>
-<td>p</td>
-<td>3</td>
-<td>6</td>
-</tr>
-
-<tr>
-<td>d</td>
-<td>5</td>
-<td>10</td>
-</tr>
-
-<tr>
-<td>f</td>
-<td>7</td>
-<td>14</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>7. The Four Quantum Numbers</h2>
-
-<p>
-Each electron can be described using four quantum numbers.
-</p>
-
-<table>
-<tr>
-<th>Quantum Number</th>
-<th>Symbol</th>
-<th>Describes</th>
-</tr>
-
-<tr>
-<td>Principal Quantum Number</td>
-<td>n</td>
-<td>Energy level</td>
-</tr>
-
-<tr>
-<td>Angular Momentum Quantum Number</td>
-<td>l</td>
-<td>Sublevel</td>
-</tr>
-
-<tr>
-<td>Magnetic Quantum Number</td>
-<td>m<sub>l</sub></td>
-<td>Specific orbital</td>
-</tr>
-
-<tr>
-<td>Spin Quantum Number</td>
-<td>m<sub>s</sub></td>
-<td>Electron spin</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>8. Relationships Between Quantum Numbers and Sublevels</h2>
-
-<table>
-<tr>
-<th>Sublevel</th>
-<th>l Value</th>
-</tr>
-
-<tr>
-<td>s</td>
-<td>0</td>
-</tr>
-
-<tr>
-<td>p</td>
-<td>1</td>
-</tr>
-
-<tr>
-<td>d</td>
-<td>2</td>
-</tr>
-
-<tr>
-<td>f</td>
-<td>3</td>
-</tr>
-
-</table>
-
-<div class="key-box">
-The four quantum numbers uniquely identify an electron within an atom.
-</div>
-
-</div>
-
-<div class="section">
-<h2>9. Aufbau Principle</h2>
-
-<p>
-Electrons occupy the lowest available energy orbitals before filling higher-energy orbitals.
-</p>
-
-<div class="key-box">
-Lowest Energy → Highest Energy
-</div>
-
-<div class="formula">
-1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s ...
-</div>
-
-</div>
-
-<div class="section">
-<h2>10. Pauli Exclusion Principle</h2>
-
-<p>
-No two electrons in an atom can possess the same set of four quantum numbers.
-</p>
-
-<div class="key-box">
-Each orbital can contain a maximum of two electrons with opposite spins.
-</div>
-
-<div class="formula">
-↑↓
-</div>
-
-</div>
-
-<div class="section">
-<h2>11. Hund's Rule</h2>
-
-<p>
-Electrons occupy equal-energy orbitals singly before pairing.
-</p>
-
-<div class="example-box">
-
-<p>
-Correct filling of 2p³:
-</p>
-
-<div class="formula">
-↑ &nbsp; ↑ &nbsp; ↑
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>12. Writing Electron Configurations</h2>
-
-<p>
-Electron configurations describe the arrangement of electrons within an atom.
-</p>
-
-<div class="example-box">
-
-<h3>Carbon (Z = 6)</h3>
-
-<div class="formula">
-1s² 2s² 2p²
-</div>
-
-</div>
-
-<div class="example-box">
-
-<h3>Oxygen (Z = 8)</h3>
-
-<div class="formula">
-1s² 2s² 2p⁴
-</div>
-
-</div>
-
-<div class="example-box">
-
-<h3>Sodium (Z = 11)</h3>
-
-<div class="formula">
-1s² 2s² 2p⁶ 3s¹
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>13. Noble Gas Shorthand Notation</h2>
-
-<p>
-Noble gas notation provides a shorter way of writing electron configurations.
-</p>
-
-<div class="example-box">
-
-<div class="formula">
-Na = [Ne] 3s¹
-</div>
-
-<br>
-
-<div class="formula">
-Ca = [Ar] 4s²
-</div>
-
-<br>
-
-<div class="formula">
-Cl = [Ne] 3s² 3p⁵
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>14. Valence Electrons</h2>
-
-<p>
-Valence electrons occupy the highest principal energy level and largely determine chemical behavior.
-</p>
-
-<table>
-<tr>
-<th>Element</th>
-<th>Electron Configuration</th>
-<th>Valence Electrons</th>
-</tr>
-
-<tr>
-<td>Na</td>
-<td>[Ne] 3s¹</td>
-<td>1</td>
-</tr>
-
-<tr>
-<td>Mg</td>
-<td>[Ne] 3s²</td>
-<td>2</td>
-</tr>
-
-<tr>
-<td>P</td>
-<td>[Ne] 3s² 3p³</td>
-<td>5</td>
-</tr>
-
-<tr>
-<td>Cl</td>
-<td>[Ne] 3s² 3p⁵</td>
-<td>7</td>
-</tr>
-
-</table>
-
-</div>
-
-<div class="section">
-<h2>15. Electron Configuration and the Periodic Table</h2>
-
-<table>
-<tr>
-<th>Periodic Table Block</th>
-<th>Ending Sublevel</th>
-</tr>
-
-<tr>
-<td>s-block</td>
-<td>s</td>
-</tr>
-
-<tr>
-<td>p-block</td>
-<td>p</td>
-</tr>
-
-<tr>
-<td>d-block</td>
-<td>d</td>
-</tr>
-
-<tr>
-<td>f-block</td>
-<td>f</td>
-</tr>
-
-</table>
-
-<p>
-Electron configurations explain the organization of the periodic table and periodic trends.
-</p>
-
-</div>
-
-<div class="section">
-<h2>16. Predicting Chemical Behavior</h2>
-
-<div class="example-box">
-
-<h3>Sodium</h3>
-
-<div class="formula">
-[Ne] 3s¹
-</div>
-
-<p>
-Tends to lose 1 electron and form Na⁺.
-</p>
-
-</div>
-
-<div class="example-box">
-
-<h3>Chlorine</h3>
-
-<div class="formula">
-[Ne] 3s² 3p⁵
-</div>
-
-<p>
-Tends to gain 1 electron and form Cl⁻.
-</p>
-
-</div>
-
-<div class="example-box">
-
-<h3>Neon</h3>
-
-<div class="formula">
-[He] 2s² 2p⁶
-</div>
-
-<p>
-Has a complete valence shell and is chemically stable.
-</p>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Connecting the Entire Chapter</h2>
-
-<div class="key-box">
-
-Atomic Models
-<br>
-↓
-<br>
-Quantum Mechanical Model
-<br>
-↓
-<br>
-Orbitals
-<br>
-↓
-<br>
-Quantum Numbers
-<br>
-↓
-<br>
-Electron Filling Rules
-<br>
-↓
-<br>
-Electron Configurations
-<br>
-↓
-<br>
-Valence Electrons
-<br>
-↓
-<br>
-Chemical Behavior
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Chapter Mastery Check</h2>
-
-<div class="activity">
-
-<p><strong>1.</strong> What modern atomic model is accepted today?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-The Quantum Mechanical Model.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>2.</strong> How many electrons can occupy a p sublevel?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-6 electrons.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>3.</strong> What quantum number identifies the sublevel?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Angular Momentum Quantum Number (l).
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>4.</strong> What is the electron configuration of oxygen?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-1s² 2s² 2p⁴
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>5.</strong> How many valence electrons does phosphorus have?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-5 valence electrons.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>6.</strong> What principle states that electrons fill the lowest-energy orbitals first?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Aufbau Principle.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>7.</strong> Why is neon chemically stable?</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-Because it has a complete valence shell.
-</div>
-
-</div>
-
-<div class="activity">
-
-<p><strong>8.</strong> Write the noble gas shorthand notation for magnesium.</p>
-
-<button class="toggle-btn" onclick="toggleAnswer(this)">Show Answer</button>
-
-<div class="answer">
-[Ne] 3s²
-</div>
-
-</div>
-
-</div>
-
-<div class="section">
-<h2>Chapter Summary</h2>
-
-<ul>
-<li>Atomic models evolved from Dalton's solid sphere model to the modern Quantum Mechanical Model.</li>
-<li>Electrons exhibit both wave-like and particle-like behavior.</li>
-<li>Orbitals represent regions of high probability where electrons are likely to be found.</li>
-<li>Quantum numbers describe an electron's energy level, sublevel, orbital, and spin.</li>
-<li>The Aufbau Principle, Pauli Exclusion Principle, and Hund's Rule govern electron arrangement.</li>
-<li>Electron configurations show how electrons are distributed within atoms.</li>
-<li>Noble gas shorthand notation simplifies electron configurations.</li>
-<li>Valence electrons determine many chemical and bonding properties.</li>
-<li>Electron configuration explains periodic table organization and chemical behavior.</li>
-<li>Modern chemistry relies on understanding electron structure to explain reactions, bonding, and material properties.</li>
-</ul>
-
-</div>
-
-<div style="text-align:center;margin-top:30px;">
-	<button class="quiz-button" id="takeQuizBtn">
-
-Take the Assessment →
-
-</button>
-
-</div>
-
-<script>
-function toggleAnswer(btn){
-  const ans = btn.nextElementSibling;
-  ans.style.display = ans.style.display === "block" ? "none" : "block";
-}
-
-document.getElementById("takeQuizBtn").addEventListener("click",(e)=>{
-  const quizId = e.target.dataset.quiz;
-  window.parent.postMessage({
-    type:"openQuiz",
-    quiz:quizId
-  },"*");
-});
-</script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 6 Lesson 3 | Lewis Structures of Ionic and Covalent Compounds</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            fieldset,
+            legend {
+                min-width: 0;
+                max-width: 100%;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+                margin: auto;
+            }
+            figure {
+                margin: 0;
+            }
+            figcaption {
+                font-size: 0.9em;
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+            }
+            .controls {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+            }
+            .controls button {
+                padding: 8px 13px;
+                border-radius: 8px;
+                border: 1px solid var(--green);
+                background: white;
+                color: var(--green);
+                font-size: 0.9em;
+            }
+            .controls button[aria-pressed="true"] {
+                background: var(--green);
+                color: white;
+            }
+            figure {
+                background: #f5faf9;
+                border-radius: 12px;
+                padding: 10px;
+                margin: 12px 0;
+            }
+            figcaption {
+                text-align: center;
+            }
+            .grid > div {
+                min-width: 0;
+            }
+            summary {
+                line-height: 1.45;
+            }
+            label {
+                cursor: pointer;
+            }
+            .center {
+                text-align: center;
+            }
+            .chem {
+                font-size: 1.4em;
+                font-weight: bold;
+                color: var(--blue);
+            }
+            .practice {
+                overflow-wrap: anywhere;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 6 · Lesson 3 · SAS #22</div>
+                <h1>Lewis Structures of Ionic and Covalent Compounds</h1>
+                <p>
+                    Magnesium oxide and water both contain oxygen. In one diagram, oxygen has eight dots and a charge.
+                    In the other, it has four dots and two lines. How can both drawings give oxygen an octet?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#read">Read the symbols</a><a href="#ions">Ionic compounds</a
+                    ><a href="#molecules">Covalent molecules</a><a href="#build">Build CO₂</a
+                    ><a href="#draw">Drawing challenges</a><a href="#practice">Practice</a>
+                </nav>
+            </header>
+            <section class="card">
+                <h2>Learning objectives</h2>
+                <ul>
+                    <li>Draw separate ions with brackets, charges and the correct number of dots.</li>
+                    <li>Draw covalent molecules using single, double or triple bonds and lone pairs.</li>
+                    <li>
+                        Check a drawing by counting electrons, checking charges and applying the duet and octet rules.
+                    </li>
+                </ul>
+            </section>
+            <section class="card" id="read">
+                <h2>1. Read the marks in a Lewis structure</h2>
+                <p>
+                    In Lesson 2, you placed dots around a single atom. Now you’ll show where the valence electrons are
+                    after atoms form ions or share electrons.
+                </p>
+                <div class="grid">
+                    <div>
+                        <h3>Magnesium oxide · MgO</h3>
+                        <svg
+                            viewBox="0 0 238 112"
+                            style="max-width: 266.56px"
+                            role="img"
+                            aria-label="Magnesium two plus and oxide two minus with eight dots"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="53" y="67">Mg</text>
+                            <path
+                                d="M24 18h-11v78h11 M82 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="109" y="23" font-size="20" fill="#174ea6">2+</text>
+                            <text x="172" y="67">O</text>
+                            <circle cx="166" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="166" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M143 18h-11v78h11 M201 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="228" y="23" font-size="20" fill="#174ea6">2−</text>
+                        </svg>
+                        <p>
+                            The brackets separate the ions. The charge sits outside each bracket. Four pairs of dots
+                            surround O²⁻.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Water · H₂O</h3>
+                        <svg
+                            viewBox="0 0 280 116"
+                            style="max-width: 313.6px"
+                            role="img"
+                            aria-label="Two O–H single bonds and two lone pairs on oxygen"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="50" y="68">H</text>
+                            <text x="140" y="68">O</text>
+                            <circle cx="134" cy="33" r="3.8" fill="#136f63" />
+                            <circle cx="146" cy="33" r="3.8" fill="#136f63" />
+                            <circle cx="134" cy="83" r="3.8" fill="#136f63" />
+                            <circle cx="146" cy="83" r="3.8" fill="#136f63" />
+                            <text x="230" y="68">H</text>
+                            <line x1="70" y1="58" x2="120" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                            <line x1="160" y1="58" x2="210" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                        </svg>
+                        <p>
+                            Each blue line represents a shared pair. The two green pairs on oxygen are
+                            <strong>lone pairs</strong>, which belong to oxygen alone.
+                        </p>
+                    </div>
+                </div>
+                <div class="note">
+                    <strong>Count around oxygen.</strong> In MgO, count eight dots. In water, count four dots plus two
+                    electrons for each line. Both give eight. A shared pair may be drawn as two dots between atoms or as
+                    one line. Use only one of those marks for each pair.
+                </div>
+                <p>
+                    The drawings show which atoms are connected and where the electrons go. The angles on the page do
+                    not necessarily match the molecule’s shape in space.
+                </p>
+            </section>
+            <section class="card" id="ions">
+                <h2>2. Draw an ionic compound</h2>
+                <p>
+                    For a simple salt, begin with the neutral atoms. Track the electrons that move, then draw the
+                    resulting ions. The formula gives the ratio of ions in the crystal.
+                </p>
+                <div class="worked">
+                    <h3>Worked example · Sodium chloride</h3>
+                    <ol>
+                        <li><strong>Count.</strong> Sodium has one valence electron and chlorine has seven.</li>
+                        <li><strong>Transfer.</strong> Na loses one electron to form Na⁺. Cl gains it to form Cl⁻.</li>
+                        <li>
+                            <strong>Draw.</strong> Put each ion in brackets. Give chloride four pairs of dots. Write
+                            each charge at the upper right.
+                        </li>
+                    </ol>
+                    <figure>
+                        <svg
+                            viewBox="0 0 238 112"
+                            style="max-width: 266.56px"
+                            role="img"
+                            aria-label="Sodium plus and chloride minus with eight dots"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="53" y="67">Na</text>
+                            <path
+                                d="M24 18h-11v78h11 M82 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="109" y="23" font-size="20" fill="#174ea6">+</text>
+                            <text x="172" y="67">Cl</text>
+                            <circle cx="166" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="166" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M143 18h-11v78h11 M201 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="228" y="23" font-size="20" fill="#174ea6">−</text>
+                        </svg>
+                        <figcaption>NaCl · The charges add to (+1) + (−1) = 0.</figcaption>
+                    </figure>
+                    <p>
+                        Na⁺ has ten electrons left. Its original outer electron is gone, and we omit the filled inner
+                        shells in this drawing. A line between the ions would imply a shared pair, so leave a space
+                        between them.
+                    </p>
+                </div>
+                <h3>How many atoms supply the electrons?</h3>
+                <p>
+                    One oxygen atom needs two additional electrons to form O²⁻. A magnesium atom can supply both. A
+                    sodium atom supplies only one.
+                </p>
+                <div class="grid">
+                    <div>
+                        <h3>MgO</h3>
+                        <svg
+                            viewBox="0 0 238 112"
+                            style="max-width: 266.56px"
+                            role="img"
+                            aria-label="Magnesium two plus and oxide two minus with eight dots"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="53" y="67">Mg</text>
+                            <path
+                                d="M24 18h-11v78h11 M82 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="109" y="23" font-size="20" fill="#174ea6">2+</text>
+                            <text x="172" y="67">O</text>
+                            <circle cx="166" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="166" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M143 18h-11v78h11 M201 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="228" y="23" font-size="20" fill="#174ea6">2−</text>
+                        </svg>
+                        <p>One Mg atom loses two electrons. One O atom gains both. The charges sum to +2 − 2 = 0.</p>
+                    </div>
+                    <div>
+                        <h3>Na₂O</h3>
+                        <svg
+                            viewBox="0 0 357 112"
+                            style="max-width: 399.84000000000003px"
+                            role="img"
+                            aria-label="Two sodium ions and one oxide ion with four pairs"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="53" y="67">Na</text>
+                            <path
+                                d="M24 18h-11v78h11 M82 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="109" y="23" font-size="20" fill="#174ea6">+</text>
+                            <text x="172" y="67">Na</text>
+                            <path
+                                d="M143 18h-11v78h11 M201 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="228" y="23" font-size="20" fill="#174ea6">+</text>
+                            <text x="291" y="67">O</text>
+                            <circle cx="285" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="297" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="285" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="297" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="262" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="262" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="320" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="320" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M262 18h-11v78h11 M320 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="347" y="23" font-size="20" fill="#174ea6">2−</text>
+                        </svg>
+                        <p>
+                            Two Na atoms each lose one electron. One O atom gains both. The charges sum to +1 + 1 − 2 =
+                            0.
+                        </p>
+                    </div>
+                </div>
+                <div class="practice">
+                    <h3>Draw magnesium chloride</h3>
+                    <p>
+                        Mg has two valence electrons. Cl has seven. Draw the ions on paper before checking the answer.
+                        Which symbol appears twice?
+                    </p>
+                    <details>
+                        <summary>Compare your drawing with MgCl₂</summary>
+                        <svg
+                            viewBox="0 0 357 112"
+                            style="max-width: 399.84000000000003px"
+                            role="img"
+                            aria-label="One magnesium two plus and two chloride ions with octets"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="53" y="67">Mg</text>
+                            <path
+                                d="M24 18h-11v78h11 M82 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="109" y="23" font-size="20" fill="#174ea6">2+</text>
+                            <text x="172" y="67">Cl</text>
+                            <circle cx="166" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="166" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="178" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="143" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="201" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M143 18h-11v78h11 M201 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="228" y="23" font-size="20" fill="#174ea6">−</text>
+                            <text x="291" y="67">Cl</text>
+                            <circle cx="285" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="297" cy="32" r="3.8" fill="#136f63" />
+                            <circle cx="285" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="297" cy="82" r="3.8" fill="#136f63" />
+                            <circle cx="262" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="262" cy="63" r="3.8" fill="#136f63" />
+                            <circle cx="320" cy="51" r="3.8" fill="#136f63" />
+                            <circle cx="320" cy="63" r="3.8" fill="#136f63" />
+                            <path
+                                d="M262 18h-11v78h11 M320 18h11v78h-11"
+                                fill="none"
+                                stroke="#163c57"
+                                stroke-width="2.6"
+                            />
+                            <text x="347" y="23" font-size="20" fill="#174ea6">−</text>
+                        </svg>
+                        <p>
+                            Each chlorine gains one electron. Draw two separate chloride ions, each with eight dots and
+                            a single negative charge. One Mg²⁺ balances both.
+                        </p>
+                    </details>
+                </div>
+                <details>
+                    <summary>Does every metal and nonmetal combination fit this model?</summary>
+                    <p>
+                        The pattern is a starting point. For example, anhydrous aluminum chloride can form Al₂Cl₆
+                        molecules in the vapor. A simple drawing of separate Al³⁺ and Cl⁻ ions misses the shared bonds
+                        in those molecules.
+                    </p>
+                    <a
+                        class="small"
+                        href="https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Coordinate_%28Dative_Covalent%29_Bonding"
+                        target="_blank"
+                        rel="noopener"
+                        >Further reading on aluminum chloride · Chemistry LibreTexts</a
+                    >
+                </details>
+            </section>
+            <section class="card" id="molecules">
+                <h2>3. Draw a covalent molecule</h2>
+                <p>
+                    Start with hydrogen gas. Each atom contributes one electron. The two electrons form a single shared
+                    pair.
+                </p>
+                <p class="center chem">H· &nbsp; + &nbsp; ·H &nbsp; → &nbsp; H:H</p>
+                <p class="center">The same pair written as a line is <strong>H–H</strong>.</p>
+                <p>
+                    Each H counts two electrons, a complete duet. H₂ is a molecule of an element. The same sharing
+                    principle applies to compounds such as water.
+                </p>
+                <div class="worked">
+                    <h3>Follow five steps for H₂O</h3>
+                    <ol>
+                        <li>
+                            <strong>Count the available electrons.</strong> Two H atoms contribute one each. Oxygen
+                            contributes six. That gives 2 × 1 + 6 = 8.
+                        </li>
+                        <li>
+                            <strong>Choose the center.</strong> Hydrogen forms only one bond in these molecules, so it
+                            belongs on the outside. Place O between the two H atoms. When several choices are possible,
+                            the less electronegative nonhydrogen atom is usually central.
+                        </li>
+                        <li>
+                            <strong>Connect the atoms.</strong> Draw H–O–H. Two lines use four electrons. Four remain.
+                        </li>
+                        <li>
+                            <strong>Place lone pairs.</strong> Complete the outer atoms first. Both H atoms already have
+                            duets, so place the remaining four electrons as two pairs on O.
+                        </li>
+                        <li>
+                            <strong>Check.</strong> Oxygen counts two bonds and two lone pairs. Each hydrogen counts one
+                            bond.
+                        </li>
+                    </ol>
+                    <figure>
+                        <svg
+                            viewBox="0 0 280 116"
+                            style="max-width: 313.6px"
+                            role="img"
+                            aria-label="Two O–H single bonds and two lone pairs on oxygen"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="50" y="68">H</text>
+                            <text x="140" y="68">O</text>
+                            <circle cx="134" cy="33" r="3.8" fill="#136f63" />
+                            <circle cx="146" cy="33" r="3.8" fill="#136f63" />
+                            <circle cx="134" cy="83" r="3.8" fill="#136f63" />
+                            <circle cx="146" cy="83" r="3.8" fill="#136f63" />
+                            <text x="230" y="68">H</text>
+                            <line x1="70" y1="58" x2="120" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                            <line x1="160" y1="58" x2="210" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                        </svg>
+                        <figcaption>Two lines and four dots account for all eight valence electrons.</figcaption>
+                    </figure>
+                </div>
+                <h3>Same total, different drawings</h3>
+                <p>
+                    NH₃ and CH₄ each have eight valence electrons. Predict how many pairs remain on the central atom
+                    after you connect all the hydrogens.
+                </p>
+                <div class="grid">
+                    <div>
+                        <h3>Ammonia · NH₃</h3>
+                        <svg
+                            viewBox="0 0 280 270"
+                            style="max-width: 313.6px"
+                            role="img"
+                            aria-label="Three single bonds and one lone pair on nitrogen"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="140" y="145">N</text>
+                            <circle cx="134" cy="110" r="3.8" fill="#136f63" />
+                            <circle cx="146" cy="110" r="3.8" fill="#136f63" />
+                            <text x="50" y="145">H</text>
+                            <line x1="120" y1="135" x2="74" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                            <text x="230" y="145">H</text>
+                            <line x1="160" y1="135" x2="206" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                            <text x="140" y="235">H</text>
+                            <line x1="140" y1="155" x2="140" y2="201" stroke="#174ea6" stroke-width="3.6" />
+                        </svg>
+                        <p>
+                            5 + 3(1) = 8. Three bonds use six electrons. The remaining two form one lone pair on
+                            nitrogen.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Methane · CH₄</h3>
+                        <svg
+                            viewBox="0 0 280 270"
+                            style="max-width: 313.6px"
+                            role="img"
+                            aria-label="Four C–H single bonds"
+                            fill="#163c57"
+                            text-anchor="middle"
+                            font-size="30"
+                            font-weight="600"
+                        >
+                            <text x="140" y="145">C</text>
+                            <text x="50" y="145">H</text>
+                            <line x1="120" y1="135" x2="74" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                            <text x="230" y="145">H</text>
+                            <line x1="160" y1="135" x2="206" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                            <text x="140" y="235">H</text>
+                            <line x1="140" y1="155" x2="140" y2="201" stroke="#174ea6" stroke-width="3.6" />
+                            <text x="140" y="55">H</text>
+                            <line x1="140" y1="115" x2="140" y2="69" stroke="#174ea6" stroke-width="3.6" />
+                        </svg>
+                        <p>4 + 4(1) = 8. Four bonds use all eight electrons. Carbon has no lone pairs.</p>
+                    </div>
+                </div>
+                <div class="note">
+                    <strong>Two different checks</strong> · Count each line once when adding up the molecule’s
+                    electrons. Count the line for both of its atoms when checking individual shells.
+                </div>
+            </section>
+            <section class="card" id="build">
+                <h2>4. When one line is not enough</h2>
+                <p>
+                    Carbon dioxide has 4 + 2(6) = <strong>16 valence electrons</strong>. Start with O–C–O. The two bonds
+                    use four electrons. Put the remaining twelve on the oxygens, six per atom. Both oxygens now have
+                    octets. What about carbon?
+                </p>
+                <div class="practice">
+                    <h3>Repair the CO₂ drawing</h3>
+                    <p>
+                        Select either bond to move a lone pair from that oxygen into the bond. Select it again to
+                        reverse the move. Give all three atoms octets while keeping the total at 16.
+                    </p>
+                    <div id="model">
+                        <div id="m11">
+                            <svg
+                                viewBox="0 0 320 112"
+                                style="max-width: 358.40000000000003px"
+                                role="img"
+                                aria-label="Left oxygen has 3 lone pairs and shares 1 pairs with carbon. Right oxygen has 3 lone pairs and shares 1 pairs with carbon."
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="55" y="66">O</text>
+                                <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="26" cy="50" r="3.8" fill="#136f63" />
+                                <circle cx="26" cy="62" r="3.8" fill="#136f63" />
+                                <text x="160" y="66">C</text>
+                                <text x="265" y="66">O</text>
+                                <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="294" cy="50" r="3.8" fill="#136f63" />
+                                <circle cx="294" cy="62" r="3.8" fill="#136f63" />
+                                <line x1="75" y1="56" x2="140" y2="56" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="56" x2="245" y2="56" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                        </div>
+                        <div id="m12" hidden>
+                            <svg
+                                viewBox="0 0 320 112"
+                                style="max-width: 358.40000000000003px"
+                                role="img"
+                                aria-label="Left oxygen has 3 lone pairs and shares 1 pairs with carbon. Right oxygen has 2 lone pairs and shares 2 pairs with carbon."
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="55" y="66">O</text>
+                                <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="26" cy="50" r="3.8" fill="#136f63" />
+                                <circle cx="26" cy="62" r="3.8" fill="#136f63" />
+                                <text x="160" y="66">C</text>
+                                <text x="265" y="66">O</text>
+                                <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                                <line x1="75" y1="56" x2="140" y2="56" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="51" x2="245" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="61" x2="245" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                        </div>
+                        <div id="m21" hidden>
+                            <svg
+                                viewBox="0 0 320 112"
+                                style="max-width: 358.40000000000003px"
+                                role="img"
+                                aria-label="Left oxygen has 2 lone pairs and shares 2 pairs with carbon. Right oxygen has 3 lone pairs and shares 1 pairs with carbon."
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="55" y="66">O</text>
+                                <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                                <text x="160" y="66">C</text>
+                                <text x="265" y="66">O</text>
+                                <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="294" cy="50" r="3.8" fill="#136f63" />
+                                <circle cx="294" cy="62" r="3.8" fill="#136f63" />
+                                <line x1="75" y1="51" x2="140" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="75" y1="61" x2="140" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="56" x2="245" y2="56" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                        </div>
+                        <div id="m22" hidden>
+                            <svg
+                                viewBox="0 0 320 112"
+                                style="max-width: 358.40000000000003px"
+                                role="img"
+                                aria-label="Left oxygen has 2 lone pairs and shares 2 pairs with carbon. Right oxygen has 2 lone pairs and shares 2 pairs with carbon."
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="55" y="66">O</text>
+                                <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                                <text x="160" y="66">C</text>
+                                <text x="265" y="66">O</text>
+                                <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                                <line x1="75" y1="51" x2="140" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="75" y1="61" x2="140" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="51" x2="245" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="61" x2="245" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="controls">
+                        <button id="left" aria-pressed="false">Left bond</button
+                        ><button id="right" aria-pressed="false">Right bond</button><button id="reset">Reset</button>
+                    </div>
+                    <div role="status" aria-live="polite">
+                        <p class="center" id="counts"></p>
+                        <p id="guide"></p>
+                    </div>
+                </div>
+                <details>
+                    <summary>Explain the finished drawing</summary>
+                    <svg
+                        viewBox="0 0 320 112"
+                        style="max-width: 358.40000000000003px"
+                        role="img"
+                        aria-label="Left oxygen has 2 lone pairs and shares 2 pairs with carbon. Right oxygen has 2 lone pairs and shares 2 pairs with carbon."
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="55" y="66">O</text>
+                        <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                        <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                        <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                        <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                        <text x="160" y="66">C</text>
+                        <text x="265" y="66">O</text>
+                        <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                        <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                        <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                        <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                        <line x1="75" y1="51" x2="140" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="75" y1="61" x2="140" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="180" y1="51" x2="245" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="180" y1="61" x2="245" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                    </svg>
+                    <p>
+                        Each oxygen contributes one of its lone pairs to a second bond with carbon. The four lines use
+                        eight electrons. The four remaining lone pairs use eight more. Each atom counts eight electrons
+                        around itself.
+                    </p>
+                </details>
+                <h3>Triple bonds · N₂</h3>
+                <p>
+                    Two nitrogen atoms supply ten electrons. A single bond and three lone pairs on each nitrogen would
+                    require fourteen. Instead, share three pairs between the atoms and leave one lone pair on each
+                    nitrogen.
+                </p>
+                <figure>
+                    <svg
+                        viewBox="0 0 230 96"
+                        style="max-width: 257.6px"
+                        role="img"
+                        aria-label="Two nitrogen atoms sharing three pairs with one lone pair each"
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="60" y="58">N</text>
+                        <circle cx="31" cy="42" r="3.8" fill="#136f63" />
+                        <circle cx="31" cy="54" r="3.8" fill="#136f63" />
+                        <text x="170" y="58">N</text>
+                        <circle cx="199" cy="42" r="3.8" fill="#136f63" />
+                        <circle cx="199" cy="54" r="3.8" fill="#136f63" />
+                        <line x1="80" y1="40" x2="150" y2="40" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="80" y1="48" x2="150" y2="48" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="80" y1="56" x2="150" y2="56" stroke="#174ea6" stroke-width="3.6" />
+                    </svg>
+                    <figcaption>Six electrons in the triple bond plus four in lone pairs give ten in all.</figcaption>
+                </figure>
+                <p>
+                    Each nitrogen counts six shared electrons and its own two lone-pair electrons. As in H₂, the atoms
+                    are identical, so N₂ is an elemental molecule.
+                </p>
+            </section>
+            <section class="card" id="draw">
+                <h2>5. Drawing challenges</h2>
+                <p>
+                    Use paper or a notebook. For each formula, identify the bonding type, draw all dots and charges or
+                    bond lines, and explain how you checked the result.
+                </p>
+                <details>
+                    <summary>A · LiF — Which atom gains an electron?</summary>
+                    <svg
+                        viewBox="0 0 238 112"
+                        style="max-width: 266.56px"
+                        role="img"
+                        aria-label="Lithium plus and fluoride minus with four pairs"
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="53" y="67">Li</text>
+                        <path d="M24 18h-11v78h11 M82 18h11v78h-11" fill="none" stroke="#163c57" stroke-width="2.6" />
+                        <text x="109" y="23" font-size="20" fill="#174ea6">+</text>
+                        <text x="172" y="67">F</text>
+                        <circle cx="166" cy="32" r="3.8" fill="#136f63" />
+                        <circle cx="178" cy="32" r="3.8" fill="#136f63" />
+                        <circle cx="166" cy="82" r="3.8" fill="#136f63" />
+                        <circle cx="178" cy="82" r="3.8" fill="#136f63" />
+                        <circle cx="143" cy="51" r="3.8" fill="#136f63" />
+                        <circle cx="143" cy="63" r="3.8" fill="#136f63" />
+                        <circle cx="201" cy="51" r="3.8" fill="#136f63" />
+                        <circle cx="201" cy="63" r="3.8" fill="#136f63" />
+                        <path d="M143 18h-11v78h11 M201 18h11v78h-11" fill="none" stroke="#163c57" stroke-width="2.6" />
+                        <text x="228" y="23" font-size="20" fill="#174ea6">−</text>
+                    </svg>
+                    <p>
+                        Lithium transfers its one valence electron to fluorine. Li⁺ and F⁻ have equal and opposite
+                        charges. Fluoride has an octet.
+                    </p>
+                </details>
+                <details>
+                    <summary>B · CCl₄ — Where do the 32 electrons go?</summary>
+                    <svg
+                        viewBox="0 0 280 270"
+                        style="max-width: 313.6px"
+                        role="img"
+                        aria-label="Four C–Cl single bonds. Three lone pairs per chlorine."
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="140" y="145">C</text>
+                        <text x="50" y="145">Cl</text>
+                        <circle cx="21" cy="129" r="3.8" fill="#136f63" />
+                        <circle cx="21" cy="141" r="3.8" fill="#136f63" />
+                        <circle cx="44" cy="110" r="3.8" fill="#136f63" />
+                        <circle cx="56" cy="110" r="3.8" fill="#136f63" />
+                        <circle cx="44" cy="160" r="3.8" fill="#136f63" />
+                        <circle cx="56" cy="160" r="3.8" fill="#136f63" />
+                        <line x1="120" y1="135" x2="74" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                        <text x="230" y="145">Cl</text>
+                        <circle cx="259" cy="129" r="3.8" fill="#136f63" />
+                        <circle cx="259" cy="141" r="3.8" fill="#136f63" />
+                        <circle cx="224" cy="110" r="3.8" fill="#136f63" />
+                        <circle cx="236" cy="110" r="3.8" fill="#136f63" />
+                        <circle cx="224" cy="160" r="3.8" fill="#136f63" />
+                        <circle cx="236" cy="160" r="3.8" fill="#136f63" />
+                        <line x1="160" y1="135" x2="206" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                        <text x="140" y="235">Cl</text>
+                        <circle cx="111" cy="219" r="3.8" fill="#136f63" />
+                        <circle cx="111" cy="231" r="3.8" fill="#136f63" />
+                        <circle cx="169" cy="219" r="3.8" fill="#136f63" />
+                        <circle cx="169" cy="231" r="3.8" fill="#136f63" />
+                        <circle cx="134" cy="250" r="3.8" fill="#136f63" />
+                        <circle cx="146" cy="250" r="3.8" fill="#136f63" />
+                        <line x1="140" y1="155" x2="140" y2="201" stroke="#174ea6" stroke-width="3.6" />
+                        <text x="140" y="55">Cl</text>
+                        <circle cx="111" cy="39" r="3.8" fill="#136f63" />
+                        <circle cx="111" cy="51" r="3.8" fill="#136f63" />
+                        <circle cx="169" cy="39" r="3.8" fill="#136f63" />
+                        <circle cx="169" cy="51" r="3.8" fill="#136f63" />
+                        <circle cx="134" cy="20" r="3.8" fill="#136f63" />
+                        <circle cx="146" cy="20" r="3.8" fill="#136f63" />
+                        <line x1="140" y1="115" x2="140" y2="69" stroke="#174ea6" stroke-width="3.6" />
+                    </svg>
+                    <p>
+                        Carbon contributes four electrons and each chlorine contributes seven. Four single bonds use
+                        eight electrons. Place the remaining 24 as three lone pairs per chlorine. Carbon counts four
+                        shared pairs.
+                    </p>
+                </details>
+                <details>
+                    <summary>
+                        C · H₂O — A classmate draws two O–H bonds and only one lone pair. What is missing?
+                    </summary>
+                    <svg
+                        viewBox="0 0 280 116"
+                        style="max-width: 313.6px"
+                        role="img"
+                        aria-label="Two O–H single bonds and two lone pairs on oxygen"
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="50" y="68">H</text>
+                        <text x="140" y="68">O</text>
+                        <circle cx="134" cy="33" r="3.8" fill="#136f63" />
+                        <circle cx="146" cy="33" r="3.8" fill="#136f63" />
+                        <circle cx="134" cy="83" r="3.8" fill="#136f63" />
+                        <circle cx="146" cy="83" r="3.8" fill="#136f63" />
+                        <text x="230" y="68">H</text>
+                        <line x1="70" y1="58" x2="120" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                        <line x1="160" y1="58" x2="210" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                    </svg>
+                    <p>
+                        The draft uses six of the eight available electrons. Add one more lone pair to oxygen. Both
+                        hydrogen atoms already have complete duets.
+                    </p>
+                </details>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Practice and drills</h2>
+                <p>
+                    Sketch each structure as needed. Choose an answer and select <strong>Check answer</strong> for
+                    feedback. You can retry without affecting your quiz score.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. Which drawing shows a single covalent bond?</legend>
+                        <label><input type="radio" name="q1" value="0" /> Two dots beside just one atom</label
+                        ><label><input type="radio" name="q1" value="1" /> A line joining two atom symbols</label
+                        ><label
+                            ><input type="radio" name="q1" value="2" /> Separate brackets with opposite charges</label
+                        ><label><input type="radio" name="q1" value="3" /> A superscript 2+ beside a symbol</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. What should the final Lewis diagram for LiF show?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Li–F with three lone pairs on F</label
+                        ><label><input type="radio" name="q2" value="1" /> Li⁻ and F⁺ in separate brackets</label
+                        ><label><input type="radio" name="q2" value="2" /> Li⁺ and F⁻ with six dots on F⁻</label
+                        ><label><input type="radio" name="q2" value="3" /> Li⁺ and F⁻ with eight dots on F⁻</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. How many dots belong around the oxide ion in MgO?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Eight</label
+                        ><label><input type="radio" name="q3" value="1" /> Six</label
+                        ><label><input type="radio" name="q3" value="2" /> Two</label
+                        ><label><input type="radio" name="q3" value="3" /> Ten</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>
+                            4. A student draws one Na⁺ and one O²⁻ for sodium oxide. What correction balances the
+                            charges?
+                        </legend>
+                        <label><input type="radio" name="q4" value="0" /> Change O²⁻ to O⁻.</label
+                        ><label><input type="radio" name="q4" value="1" /> Add a second O²⁻.</label
+                        ><label><input type="radio" name="q4" value="2" /> Add a second Na⁺.</label
+                        ><label><input type="radio" name="q4" value="3" /> Join the ions with a line.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>5. Which set of ions represents one formula unit of magnesium chloride?</legend>
+                        <label><input type="radio" name="q5" value="0" /> Mg⁺ and Cl⁻</label
+                        ><label><input type="radio" name="q5" value="1" /> Mg²⁺ and two Cl⁻</label
+                        ><label><input type="radio" name="q5" value="2" /> Two Mg⁺ and Cl²⁻</label
+                        ><label><input type="radio" name="q5" value="3" /> Mg²⁺ and Cl²⁻</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. Why is H–H a complete structure for H₂?</legend>
+                        <label
+                            ><input type="radio" name="q6" value="0" /> Each H counts both electrons in the shared
+                            pair.</label
+                        ><label><input type="radio" name="q6" value="1" /> Each H gains two lone pairs.</label
+                        ><label
+                            ><input type="radio" name="q6" value="2" /> The line gives one electron to only one
+                            H.</label
+                        ><label><input type="radio" name="q6" value="3" /> Each H has an octet.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>
+                            7. After drawing the two single bonds in H₂O, how many electrons remain to place?
+                        </legend>
+                        <label><input type="radio" name="q7" value="0" /> Two</label
+                        ><label><input type="radio" name="q7" value="1" /> Six</label
+                        ><label><input type="radio" name="q7" value="2" /> Eight</label
+                        ><label><input type="radio" name="q7" value="3" /> Four</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>8. Which arrangement completes neutral NH₃?</legend>
+                        <label><input type="radio" name="q8" value="0" /> Two N–H bonds and two lone pairs on N</label
+                        ><label><input type="radio" name="q8" value="1" /> Three N–H bonds and no lone pair on N</label
+                        ><label><input type="radio" name="q8" value="2" /> Three N–H bonds and one lone pair on N</label
+                        ><label
+                            ><input type="radio" name="q8" value="3" /> Three N–H bonds and one lone pair on each
+                            H</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. Why does methane have a central carbon atom?</legend>
+                        <label><input type="radio" name="q9" value="0" /> Hydrogen can form four single bonds.</label
+                        ><label
+                            ><input type="radio" name="q9" value="1" /> Carbon can form four bonds while each H forms
+                            one.</label
+                        ><label
+                            ><input type="radio" name="q9" value="2" /> Carbon has more lone pairs than hydrogen.</label
+                        ><label><input type="radio" name="q9" value="3" /> Hydrogen requires eight electrons.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. How many valence electrons must a CCl₄ drawing contain?</legend>
+                        <label><input type="radio" name="q10" value="0" /> 32</label
+                        ><label><input type="radio" name="q10" value="1" /> 28</label
+                        ><label><input type="radio" name="q10" value="2" /> 20</label
+                        ><label><input type="radio" name="q10" value="3" /> 8</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>
+                            11. A CCl₄ drawing shows four C–Cl bonds and two lone pairs on each chlorine. How can you
+                            complete it?
+                        </legend>
+                        <label><input type="radio" name="q11" value="0" /> Add two lone pairs to carbon.</label
+                        ><label><input type="radio" name="q11" value="1" /> Change every bond to a double bond.</label
+                        ><label><input type="radio" name="q11" value="2" /> Leave the structure as drawn.</label
+                        ><label><input type="radio" name="q11" value="3" /> Add one lone pair to each chlorine.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>
+                            12. A CO₂ draft has two single bonds and three lone pairs on each oxygen. What is missing?
+                        </legend>
+                        <label><input type="radio" name="q12" value="0" /> Eight electrons from the total</label
+                        ><label><input type="radio" name="q12" value="1" /> A duet on each oxygen</label
+                        ><label><input type="radio" name="q12" value="2" /> Four electrons around carbon</label
+                        ><label><input type="radio" name="q12" value="3" /> A third oxygen atom</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. In O=C=O, how many electrons are shared in the two double bonds altogether?</legend>
+                        <label><input type="radio" name="q13" value="0" /> Eight</label
+                        ><label><input type="radio" name="q13" value="1" /> Four</label
+                        ><label><input type="radio" name="q13" value="2" /> Twelve</label
+                        ><label><input type="radio" name="q13" value="3" /> Sixteen</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>
+                            14. How many lone pairs remain on each nitrogen in N₂ after drawing a triple bond?
+                        </legend>
+                        <label><input type="radio" name="q14" value="0" /> Zero</label
+                        ><label><input type="radio" name="q14" value="1" /> Two</label
+                        ><label><input type="radio" name="q14" value="2" /> One</label
+                        ><label><input type="radio" name="q14" value="3" /> Three</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>15. H₂O and MgO both involve oxygen. How do their Lewis diagrams differ?</legend>
+                        <label><input type="radio" name="q15" value="0" /> Both use an O²⁻ ion with eight dots.</label
+                        ><label
+                            ><input type="radio" name="q15" value="1" /> Water shows two shared pairs at O while MgO
+                            shows a separate oxide ion.</label
+                        ><label
+                            ><input type="radio" name="q15" value="2" /> Water shows bracketed ions while MgO shows a
+                            double bond.</label
+                        ><label
+                            ><input type="radio" name="q15" value="3" /> Both show two lone pairs on oxygen and two bond
+                            lines.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>7. Check your work</h2>
+                <ul>
+                    <li>
+                        <strong>Ionic compounds</strong> · Are the ions separate, the charges outside the brackets and
+                        the total charge zero?
+                    </li>
+                    <li>
+                        <strong>Neutral molecules</strong> · Does the number of dots plus twice the number of lines
+                        equal the available valence electrons?
+                    </li>
+                    <li>
+                        <strong>Individual atoms</strong> · Does each hydrogen have a duet? Do C, N, O and the halogens
+                        in these examples have octets?
+                    </li>
+                </ul>
+                <p class="small">
+                    LearnTrack Chemistry I · Based on ELE 121 Teacher’s Guide #22, “Lewis Structures and Octet Rule,”
+                    PHINMA Education. Multiple bonds extend the introductory drawing exercises.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation: "One line between atoms represents one shared pair, or two electrons.",
+                },
+                q2: {
+                    answer: "3",
+                    explanation:
+                        "Lithium transfers one electron to fluorine. Show the ions separately with their charges and a complete fluoride octet.",
+                },
+                q3: {
+                    answer: "0",
+                    explanation:
+                        "The neutral oxygen atom starts with six valence electrons and gains two. The diagram omits core electrons.",
+                },
+                q4: {
+                    answer: "2",
+                    explanation:
+                        "Two sodium ions supply a total charge of +2, balancing one oxide ion. The formula is Na₂O.",
+                },
+                q5: {
+                    answer: "1",
+                    explanation: "Each chlorine accepts one electron. Two chloride ions balance one magnesium ion.",
+                },
+                q6: {
+                    answer: "0",
+                    explanation:
+                        "Each hydrogen counts the same pair toward its duet. The molecule contains two electrons.",
+                },
+                q7: {
+                    answer: "3",
+                    explanation:
+                        "Eight valence electrons are available. Two lines use four, leaving four as two lone pairs on O.",
+                },
+                q8: {
+                    answer: "2",
+                    explanation: "The three bonds use six electrons. The remaining pair completes nitrogen’s octet.",
+                },
+                q9: { answer: "1", explanation: "The four C–H bonds give carbon an octet and each hydrogen a duet." },
+                q10: {
+                    answer: "0",
+                    explanation:
+                        "Carbon contributes four and four chlorines contribute 28. Four single bonds and twelve lone pairs account for all 32.",
+                },
+                q11: {
+                    answer: "3",
+                    explanation:
+                        "Each chlorine currently counts six electrons. Four more pairs use the eight remaining electrons and complete all four octets.",
+                },
+                q12: {
+                    answer: "2",
+                    explanation:
+                        "The drawing uses 16 electrons, but carbon counts only four. Convert one lone pair on each oxygen into another shared pair.",
+                },
+                q13: {
+                    answer: "0",
+                    explanation:
+                        "Each double bond contains two shared pairs. Four shared pairs contain eight electrons.",
+                },
+                q14: {
+                    answer: "2",
+                    explanation:
+                        "Ten electrons are available. The triple bond uses six, leaving four electrons, one pair on each N.",
+                },
+                q15: {
+                    answer: "1",
+                    explanation:
+                        "Water has two O–H bonds and two lone pairs on O. In MgO, the oxide ion has four pairs of dots and a 2− charge.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter6_lesson3_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+
+            const el = (id) => document.getElementById(id);
+            let leftOrder = 1,
+                rightOrder = 1;
+            function draw() {
+                for (let i = 1; i <= 2; i++)
+                    for (let j = 1; j <= 2; j++) el("m" + i + j).hidden = i !== leftOrder || j !== rightOrder;
+                const c = 2 * (leftOrder + rightOrder);
+                el("left").setAttribute("aria-pressed", String(leftOrder === 2));
+                el("right").setAttribute("aria-pressed", String(rightOrder === 2));
+                el("counts").textContent = "Left O · 8   |   C · " + c + "   |   Right O · 8";
+                el("guide").textContent =
+                    c +
+                    " bonding electrons + " +
+                    (16 - c) +
+                    " lone-pair electrons = 16. " +
+                    (c === 4
+                        ? "Carbon counts only four electrons. Try turning one lone pair into a shared pair."
+                        : c === 6
+                          ? "Carbon needs two more electrons. Try the remaining single bond."
+                          : "Complete. Both double bonds give carbon eight electrons. Each oxygen retains two lone pairs.");
+            }
+            el("left").onclick = () => {
+                leftOrder = 3 - leftOrder;
+                draw();
+            };
+            el("right").onclick = () => {
+                rightOrder = 3 - rightOrder;
+                draw();
+            };
+            el("reset").onclick = () => {
+                leftOrder = rightOrder = 1;
+                draw();
+            };
+            draw();
+        </script>
+    </body>
 </html>
