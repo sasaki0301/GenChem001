@@ -1,0 +1,1206 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Chemistry I | Chapter 6 Lesson 4 | Molecular Geometry Using VSEPR Theory</title>
+        <style>
+            :root {
+                --green: #136f63;
+                --blue: #174ea6;
+                --ink: #24323d;
+                --muted: #526572;
+                --line: #d8e5e8;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                padding: 32px 24px;
+                background: linear-gradient(135deg, #f0fbf7, #f3f7ff);
+                color: var(--ink);
+                font:
+                    20px/1.7 "Segoe UI",
+                    Arial,
+                    sans-serif;
+            }
+            main {
+                max-width: 1020px;
+                margin: auto;
+            }
+            h1,
+            h2,
+            h3 {
+                line-height: 1.3;
+            }
+            h1 {
+                font-size: clamp(1.8rem, 4vw, 2.7rem);
+                color: var(--green);
+                margin: 12px 0 18px;
+            }
+            h2 {
+                color: var(--green);
+                font-size: 1.5em;
+                margin: 0 0 14px;
+            }
+            h3 {
+                font-size: 1.1em;
+                color: var(--blue);
+                margin: 24px 0 10px;
+            }
+            p {
+                margin: 12px 0;
+            }
+            li + li {
+                margin-top: 7px;
+            }
+            a {
+                color: var(--blue);
+            }
+            header {
+                padding: 10px 0 24px;
+            }
+            .eyebrow {
+                color: var(--green);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+                font-weight: 700;
+                font-size: 0.75em;
+            }
+            .small {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            nav {
+                display: flex;
+                gap: 10px 20px;
+                flex-wrap: wrap;
+                font-size: 0.86em;
+            }
+            section.card {
+                background: #fff;
+                padding: 28px 30px;
+                border-radius: 14px;
+                box-shadow: 0 4px 18px #0000000d;
+                margin-bottom: 24px;
+                scroll-margin-top: 16px;
+            }
+            .worked,
+            .note,
+            .practice {
+                padding: 18px 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .worked {
+                background: #eff9f5;
+                border: 1px solid #c7e7d9;
+            }
+            .note {
+                background: #fff8e7;
+                border-left: 5px solid #ac7a13;
+            }
+            .practice {
+                background: #f5f8ff;
+                border-left: 5px solid var(--blue);
+            }
+            .worked h3,
+            .practice h3 {
+                margin-top: 0;
+            }
+            .table-wrap {
+                overflow-x: auto;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.92em;
+                margin: 15px 0;
+            }
+            th,
+            td {
+                padding: 11px 13px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f1f6ff;
+                color: var(--blue);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+            .grid > div {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 16px;
+            }
+            .grid h3 {
+                margin-top: 0;
+            }
+            details {
+                margin-top: 12px;
+            }
+            summary {
+                cursor: pointer;
+                color: var(--green);
+                font-weight: 650;
+            }
+            fieldset {
+                border: 0;
+                margin: 0;
+                padding: 0;
+            }
+            legend {
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            label {
+                display: block;
+                margin: 8px 0;
+            }
+            input {
+                margin-right: 10px;
+            }
+            button {
+                font: inherit;
+                cursor: pointer;
+            }
+            button[data-check],
+            .quiz-button {
+                background: var(--green);
+                color: #fff;
+                border: 0;
+                border-radius: 9px;
+                padding: 10px 18px;
+                font-weight: 600;
+            }
+            button:hover {
+                filter: brightness(0.92);
+            }
+            button:focus-visible,
+            summary:focus-visible,
+            input:focus-visible,
+            a:focus-visible {
+                outline: 3px solid #ad7115;
+                outline-offset: 3px;
+            }
+            .feedback {
+                margin-top: 12px;
+                padding: 12px;
+                background: #fff;
+                border-radius: 7px;
+            }
+            .quiz-area {
+                text-align: center;
+                padding: 10px 0 35px;
+            }
+            .notice {
+                font-size: 0.85em;
+                color: var(--muted);
+            }
+            @media (max-width: 650px) {
+                body {
+                    padding: 20px 14px;
+                    font-size: 18px;
+                }
+                section.card {
+                    padding: 21px 18px;
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            fieldset,
+            legend {
+                min-width: 0;
+                max-width: 100%;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+                margin: auto;
+            }
+            figure {
+                margin: 0;
+            }
+            figcaption {
+                font-size: 0.9em;
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+            }
+            .grid > div {
+                min-width: 0;
+            }
+            label {
+                cursor: pointer;
+            }
+            summary {
+                line-height: 1.5;
+            }
+            .lab {
+                text-align: center;
+                background: #f2f8fb;
+                padding: 14px;
+                border-radius: 14px;
+            }
+            .lab select,
+            .lab button {
+                font: inherit;
+                color: #155c55;
+                background: white;
+                border: 1px solid #679790;
+                border-radius: 9px;
+                padding: 8px;
+                max-width: 100%;
+            }
+            .lab input[type="range"] {
+                width: min(95%, 350px);
+                margin: 0;
+                accent-color: var(--green);
+            }
+            .lab input[type="checkbox"] {
+                width: 18px;
+                height: 18px;
+                accent-color: var(--green);
+            }
+            .lab svg {
+                max-width: 375px;
+            }
+            .lab h3 {
+                margin: 10px 0;
+            }
+            .lab p {
+                margin: 6px 0;
+            }
+            select:focus-visible {
+                outline: 3px solid #ad7115;
+            }
+            td,
+            th {
+                padding: 10px 8px;
+            }
+            h2,
+            legend,
+            .practice {
+                overflow-wrap: anywhere;
+            }
+            @media (max-width: 520px) {
+                .practice,
+                .worked {
+                    padding: 14px 12px;
+                }
+                table {
+                    font-size: 0.84em;
+                }
+                td,
+                th {
+                    padding: 8px 4px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <header>
+                <div class="eyebrow">Chemistry I · Chapter 6 · Lesson 4 · SAS #23</div>
+                <h1>Molecular Geometry Using VSEPR Theory</h1>
+                <p>
+                    In Lesson 3, you drew H–O–H and O=C=O. Both drawings put three atoms in a row. Carbon dioxide really
+                    is straight. Why does water bend?
+                </p>
+                <nav aria-label="Lesson sections">
+                    <a href="#count">Count regions</a><a href="#predict">Predict a shape</a
+                    ><a href="#lab">Explore in 3D</a><a href="#angles">Bond angles</a><a href="#draw">Guided practice</a
+                    ><a href="#practice">Drills</a>
+                </nav>
+            </header>
+            <section class="card">
+                <h2>Learning objectives</h2>
+                <p>By the end of this lesson, you should be able to</p>
+                <ul>
+                    <li>
+                        Identify shared pairs and lone pairs in a Lewis structure and count electron regions around a
+                        central atom.
+                    </li>
+                    <li>
+                        Predict the electron geometry and molecular geometry of simple molecules with two to four
+                        regions.
+                    </li>
+                    <li>Explain how lone pairs influence molecular shape and bond angles.</li>
+                </ul>
+                <div class="practice">
+                    <h3>Make a prediction</h3>
+                    <p>
+                        Sketch CH₄ with carbon in the middle and one hydrogen above, below, left and right. If you could
+                        move the hydrogens off the page, could you put more space between the bonds? Keep your sketch
+                        for the 3D activity.
+                    </p>
+                </div>
+            </section>
+            <section class="card" id="count">
+                <h2>1. Count directions around the central atom</h2>
+                <p>
+                    <strong>VSEPR</strong> stands for <strong>Valence Shell Electron Pair Repulsion</strong>. Regions of
+                    electron density around a central atom repel one another. The model predicts how they arrange
+                    themselves in three dimensions to reduce repulsion.
+                </p>
+                <p>
+                    Imagine holding two balloons by their tied ends. Their rounded ends spread apart. Add a third and
+                    the balloons fan out. With four, they can spread farther apart by moving out of a flat arrangement.
+                    The balloons represent regions of electron density.
+                </p>
+                <ul>
+                    <li>
+                        A <strong>bonding pair</strong> is a pair of electrons shared by two atoms. A single, double or
+                        triple bond contains one, two or three shared pairs, respectively.
+                    </li>
+                    <li>
+                        A <strong>bonding region</strong> points toward one bonded neighbor. A multiple bond still
+                        counts as one region.
+                    </li>
+                    <li>
+                        A <strong>lone pair</strong> belongs to one atom. Count each lone pair on the central atom as
+                        one more region.
+                    </li>
+                </ul>
+                <div class="worked">
+                    <h3>Compare the Lewis structures</h3>
+                    <div class="grid">
+                        <div>
+                            <strong>Carbon dioxide</strong
+                            ><svg
+                                viewBox="0 0 320 112"
+                                style="max-width: 358.40000000000003px"
+                                role="img"
+                                aria-label="Left oxygen has 2 lone pairs and shares 2 pairs with carbon. Right oxygen has 2 lone pairs and shares 2 pairs with carbon."
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="55" y="66">O</text>
+                                <circle cx="49" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="49" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="61" cy="81" r="3.8" fill="#136f63" />
+                                <text x="160" y="66">C</text>
+                                <text x="265" y="66">O</text>
+                                <circle cx="259" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="31" r="3.8" fill="#136f63" />
+                                <circle cx="259" cy="81" r="3.8" fill="#136f63" />
+                                <circle cx="271" cy="81" r="3.8" fill="#136f63" />
+                                <line x1="75" y1="51" x2="140" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="75" y1="61" x2="140" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="51" x2="245" y2="51" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="180" y1="61" x2="245" y2="61" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                            <p>
+                                At C, the two double bonds contain four shared pairs. They point toward just two oxygen
+                                atoms. Carbon has no lone pairs.
+                            </p>
+                            <strong>2 + 0 = 2 regions</strong>
+                        </div>
+                        <div>
+                            <strong>Water</strong
+                            ><svg
+                                viewBox="0 0 280 116"
+                                style="max-width: 313.6px"
+                                role="img"
+                                aria-label="Two O–H single bonds and two lone pairs on oxygen"
+                                fill="#163c57"
+                                text-anchor="middle"
+                                font-size="30"
+                                font-weight="600"
+                            >
+                                <text x="50" y="68">H</text>
+                                <text x="140" y="68">O</text>
+                                <circle cx="134" cy="33" r="3.8" fill="#136f63" />
+                                <circle cx="146" cy="33" r="3.8" fill="#136f63" />
+                                <circle cx="134" cy="83" r="3.8" fill="#136f63" />
+                                <circle cx="146" cy="83" r="3.8" fill="#136f63" />
+                                <text x="230" y="68">H</text>
+                                <line x1="70" y1="58" x2="120" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                                <line x1="160" y1="58" x2="210" y2="58" stroke="#174ea6" stroke-width="3.6" />
+                            </svg>
+                            <p>
+                                At O, the two single bonds point toward two hydrogens. The two pairs of dots on oxygen
+                                each occupy another region.
+                            </p>
+                            <strong>2 + 2 = 4 regions</strong>
+                        </div>
+                    </div>
+                    <p class="small">
+                        The green dots show lone pairs. For the count at carbon, leave out the pairs on the outer oxygen
+                        atoms. These flat drawings show connectivity.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Counting shortcut</strong> · Add the number of atoms directly bonded to the center to the
+                    number of lone pairs on the center.
+                </div>
+            </section>
+            <section class="card" id="predict">
+                <h2>2. Predict the shape in four steps</h2>
+                <ol>
+                    <li>Draw the Lewis structure and identify the central atom.</li>
+                    <li>Count its bonded neighbors and lone pairs.</li>
+                    <li>
+                        Use all regions to find the <strong>electron geometry</strong>. Two regions point in opposite
+                        directions, three spread out in a plane and four point toward the corners of a tetrahedron.
+                    </li>
+                    <li>
+                        Look at the positions of the atoms to name the <strong>molecular geometry</strong>. Lone pairs
+                        influence these positions, but do not appear as atoms in the shape name.
+                    </li>
+                </ol>
+                <h3>Read the AXE notation</h3>
+                <p>
+                    <strong>A</strong> is the central atom, <strong>X</strong> stands for each bonded neighbor, and
+                    <strong>E</strong> stands for each lone pair on A. A missing subscript means one. Omit E when there
+                    are no lone pairs.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pattern</th>
+                                <th>Regions</th>
+                                <th>Electron geometry</th>
+                                <th>Molecular geometry</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>AX₂</td>
+                                <td>2</td>
+                                <td>Linear</td>
+                                <td>Linear</td>
+                                <td>CO₂</td>
+                            </tr>
+                            <tr>
+                                <td>AX₃</td>
+                                <td>3</td>
+                                <td>Trigonal planar</td>
+                                <td>Trigonal planar</td>
+                                <td>BF₃</td>
+                            </tr>
+                            <tr>
+                                <td>AX₂E</td>
+                                <td>3</td>
+                                <td>Trigonal planar</td>
+                                <td>Bent</td>
+                                <td>SO₂</td>
+                            </tr>
+                            <tr>
+                                <td>AX₄</td>
+                                <td>4</td>
+                                <td>Tetrahedral</td>
+                                <td>Tetrahedral</td>
+                                <td>CH₄</td>
+                            </tr>
+                            <tr>
+                                <td>AX₃E</td>
+                                <td>4</td>
+                                <td>Tetrahedral</td>
+                                <td>Trigonal pyramidal</td>
+                                <td>NH₃</td>
+                            </tr>
+                            <tr>
+                                <td>AX₂E₂</td>
+                                <td>4</td>
+                                <td>Tetrahedral</td>
+                                <td>Bent</td>
+                                <td>H₂O</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="worked">
+                    <h3>Worked example · Ammonia</h3>
+                    <svg
+                        viewBox="0 0 280 270"
+                        style="max-width: 313.6px"
+                        role="img"
+                        aria-label="Three single bonds and one lone pair on nitrogen"
+                        fill="#163c57"
+                        text-anchor="middle"
+                        font-size="30"
+                        font-weight="600"
+                    >
+                        <text x="140" y="145">N</text>
+                        <circle cx="134" cy="110" r="3.8" fill="#136f63" />
+                        <circle cx="146" cy="110" r="3.8" fill="#136f63" />
+                        <text x="50" y="145">H</text>
+                        <line x1="120" y1="135" x2="74" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                        <text x="230" y="145">H</text>
+                        <line x1="160" y1="135" x2="206" y2="135" stroke="#174ea6" stroke-width="3.6" />
+                        <text x="140" y="235">H</text>
+                        <line x1="140" y1="155" x2="140" y2="201" stroke="#174ea6" stroke-width="3.6" />
+                    </svg>
+                    <p>
+                        Nitrogen has three N–H bonds and one lone pair. That gives AX₃E. The four regions have a
+                        tetrahedral arrangement. The three hydrogens form a triangular base with nitrogen above it, so
+                        the molecule is <strong>trigonal pyramidal</strong>.
+                    </p>
+                    <details>
+                        <summary>Why is BF₃ different if it also has three outer atoms?</summary>
+                        <p>
+                            Boron forms three B–F bonds and has no lone pair in the usual Lewis structure. Boron counts
+                            only six electrons, an exception to the octet rule. The three regions lie in one plane,
+                            giving a trigonal planar molecule.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="card" id="lab">
+                <h2>3. Explore molecular shapes in 3D</h2>
+                <p>
+                    Start with methane. Rotate the model and compare it with your sketch. Then choose ammonia and water.
+                    Switch the lone pairs off to see which positions determine the molecular shape.
+                </p>
+                <div class="lab">
+                    <label for="mol"><strong>Choose a molecule</strong></label>
+                    <select id="mol">
+                        <option value="0">CH₄ · Methane</option>
+                        <option value="1">NH₃ · Ammonia</option>
+                        <option value="2">H₂O · Water</option>
+                        <option value="3">CO₂ · Carbon dioxide</option>
+                        <option value="4">BF₃ · Boron trifluoride</option>
+                        <option value="5">SO₂ · Sulfur dioxide</option>
+                    </select>
+                    <div id="view"></div>
+                    <label for="turn">Rotate the model</label
+                    ><input type="range" min="-180" max="180" step="1" value="0" id="turn" />
+                    <label><input type="checkbox" id="pairs" checked />Show central lone pairs</label
+                    ><button type="button" id="restore">Reset view</button>
+                    <div role="status" aria-live="polite">
+                        <h3 id="shape"></h3>
+                        <p id="counts"></p>
+                        <p id="explain"></p>
+                    </div>
+                </div>
+                <p class="small">
+                    The gold regions represent lone pairs. Two parallel rods show a double bond in the Lewis drawing.
+                    Count them together as one VSEPR region. The models illustrate shape. Sizes, distances and lone-pair
+                    positions are schematic. Rotation changes the apparent angle on the screen.
+                </p>
+                <details>
+                    <summary>What changes when you hide a lone pair?</summary>
+                    <p>
+                        Only the display changes. Nitrogen in NH₃ still has a lone pair. The three N–H bonds keep their
+                        directions, so the molecule stays trigonal pyramidal.
+                    </p>
+                </details>
+            </section>
+            <section class="card" id="angles">
+                <h2>4. How lone pairs affect bond angles</h2>
+                <p>
+                    A <strong>bond angle</strong> is the angle between two bonds meeting at an atom. In H–O–H the middle
+                    letter identifies the vertex, oxygen.
+                </p>
+                <p>
+                    A bonding pair is attracted by two nuclei. A lone pair is concentrated near one atom and generally
+                    takes up more space close to that atom. In the VSEPR model, lone pair–lone pair repulsion is usually
+                    stronger than lone pair–bonding pair repulsion, which in turn is stronger than bonding pair–bonding
+                    pair repulsion.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Molecule</th>
+                                <th>Central lone pairs</th>
+                                <th>Shape</th>
+                                <th>Bond angle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CH₄</td>
+                                <td>0</td>
+                                <td>Tetrahedral</td>
+                                <td>109.5°</td>
+                            </tr>
+                            <tr>
+                                <td>NH₃</td>
+                                <td>1</td>
+                                <td>Trigonal pyramidal</td>
+                                <td>≈ 107°</td>
+                            </tr>
+                            <tr>
+                                <td>H₂O</td>
+                                <td>2</td>
+                                <td>Bent</td>
+                                <td>≈ 104.5°</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    All three have four regions. In this series, the angle between the bonds gets smaller as the number
+                    of lone pairs increases. VSEPR predicts a trend. The exact angle depends on the molecule.
+                </p>
+                <div class="note">
+                    <strong>Back to the opening question</strong> · Carbon’s two regions in CO₂ point in opposite
+                    directions, 180° apart. In water, two lone pairs occupy space around oxygen. The two O–H bonds meet
+                    at about 104.5°, so water bends.
+                </div>
+            </section>
+            <section class="card" id="draw">
+                <h2>5. Predict before you check</h2>
+                <p>
+                    For each molecule, write the AXE pattern, both geometry names and a short reason. Open each example
+                    to check your prediction.
+                </p>
+                <details>
+                    <summary>BeCl₂ · Two neighbors, no lone pairs on Be</summary>
+                    <p>
+                        For an isolated BeCl₂ molecule, AX₂ gives linear electron and molecular geometry. The two bonds
+                        point in opposite directions. Be has only four electrons around it in this Lewis structure.
+                    </p>
+                </details>
+                <details>
+                    <summary>BCl₃ · Three B–Cl bonds, no lone pairs on B</summary>
+                    <p>
+                        AX₃ gives trigonal planar electron and molecular geometry. The Cl–B–Cl angles are 120°. Lone
+                        pairs on chlorine stay out of the count at boron.
+                    </p>
+                </details>
+                <details>
+                    <summary>PH₃ · Three P–H bonds and one lone pair on P</summary>
+                    <p>
+                        AX₃E gives tetrahedral electron geometry in the basic VSEPR model and a trigonal pyramidal
+                        molecule. Sharing a shape with ammonia does not imply identical bond angles.
+                    </p>
+                </details>
+                <details>
+                    <summary>SO₂ · Two oxygen neighbors and one lone pair on S</summary>
+                    <p>
+                        AX₂E gives trigonal planar electron geometry and a bent molecule. The model uses the
+                        expanded-octet Lewis drawing O=S=O with one lone pair on sulfur. The two S–O bonds are
+                        equivalent. You can also represent them with two resonance structures that swap the single and
+                        double bond positions. The molecule does not switch between those drawings. Each S–O connection
+                        counts once. Compare this with AX₂E₂ in water. The two molecules are both bent even though they
+                        have different numbers of electron regions.
+                    </p>
+                </details>
+            </section>
+            <section class="card" id="practice">
+                <h2>6. Practice and drills</h2>
+                <p>
+                    Sketch the arrangement before choosing an answer. Select <strong>Check answer</strong> for feedback.
+                    You can retry without affecting your quiz score.
+                </p>
+                <div class="practice" data-quiz="q1">
+                    <fieldset>
+                        <legend>1. Which idea explains the arrangement of electron regions in VSEPR theory?</legend>
+                        <label><input type="radio" name="q1" value="0" /> They cluster on one side of the atom.</label
+                        ><label><input type="radio" name="q1" value="1" /> They spread apart to reduce repulsion.</label
+                        ><label><input type="radio" name="q1" value="2" /> They all lie in the plane of the page.</label
+                        ><label
+                            ><input type="radio" name="q1" value="3" /> They line up according to atomic mass.</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q2">
+                    <fieldset>
+                        <legend>2. Which atom should you examine to predict the H–O–H angle in water?</legend>
+                        <label><input type="radio" name="q2" value="0" /> Either hydrogen</label
+                        ><label><input type="radio" name="q2" value="1" /> The hydrogen drawn on the left</label
+                        ><label><input type="radio" name="q2" value="2" /> Oxygen</label
+                        ><label><input type="radio" name="q2" value="3" /> The hydrogen drawn on the right</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q3">
+                    <fieldset>
+                        <legend>3. How many shared pairs and bonding regions surround C in O=C=O?</legend>
+                        <label><input type="radio" name="q3" value="0" /> Four shared pairs, two regions</label
+                        ><label><input type="radio" name="q3" value="1" /> Two shared pairs, two regions</label
+                        ><label><input type="radio" name="q3" value="2" /> Four shared pairs, four regions</label
+                        ><label><input type="radio" name="q3" value="3" /> Two shared pairs, four regions</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q4">
+                    <fieldset>
+                        <legend>
+                            4. Why do the lone pairs on the fluorine atoms in BF₃ stay out of the count at boron?
+                        </legend>
+                        <label><input type="radio" name="q4" value="0" /> Fluorine has no lone pairs.</label
+                        ><label><input type="radio" name="q4" value="1" /> Boron shares every pair on fluorine.</label
+                        ><label><input type="radio" name="q4" value="2" /> Only double bonds count.</label
+                        ><label><input type="radio" name="q4" value="3" /> Those pairs belong to outer atoms.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q5">
+                    <fieldset>
+                        <legend>
+                            5. An isolated BeCl₂ molecule has two Be–Cl bonds and no lone pairs on Be. What shape
+                            follows?
+                        </legend>
+                        <label><input type="radio" name="q5" value="0" /> Bent</label
+                        ><label><input type="radio" name="q5" value="1" /> Linear</label
+                        ><label><input type="radio" name="q5" value="2" /> Tetrahedral</label
+                        ><label><input type="radio" name="q5" value="3" /> Trigonal planar</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q6">
+                    <fieldset>
+                        <legend>6. Which bond angle fits a trigonal planar BCl₃ molecule?</legend>
+                        <label><input type="radio" name="q6" value="0" /> 90°</label
+                        ><label><input type="radio" name="q6" value="1" /> 109.5°</label
+                        ><label><input type="radio" name="q6" value="2" /> 120°</label
+                        ><label><input type="radio" name="q6" value="3" /> 180°</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q7">
+                    <fieldset>
+                        <legend>
+                            7. A student draws methane as a flat cross. What does the drawing correctly show?
+                        </legend>
+                        <label><input type="radio" name="q7" value="0" /> Four H atoms bonded to C</label
+                        ><label><input type="radio" name="q7" value="1" /> Four 90° H–C–H angles</label
+                        ><label><input type="radio" name="q7" value="2" /> Two lone pairs on C</label
+                        ><label><input type="radio" name="q7" value="3" /> All five atoms in one plane</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q8">
+                    <fieldset>
+                        <legend>
+                            8. PH₃ has three P–H bonds and one lone pair on P. Which molecular geometry fits?
+                        </legend>
+                        <label><input type="radio" name="q8" value="0" /> Trigonal planar</label
+                        ><label><input type="radio" name="q8" value="1" /> Tetrahedral</label
+                        ><label><input type="radio" name="q8" value="2" /> Bent</label
+                        ><label><input type="radio" name="q8" value="3" /> Trigonal pyramidal</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q9">
+                    <fieldset>
+                        <legend>9. Which combination describes H₂O?</legend>
+                        <label
+                            ><input type="radio" name="q9" value="0" /> Linear electron geometry, linear molecule</label
+                        ><label
+                            ><input type="radio" name="q9" value="1" /> Tetrahedral electron geometry, bent
+                            molecule</label
+                        ><label
+                            ><input type="radio" name="q9" value="2" /> Trigonal planar electron geometry, bent
+                            molecule</label
+                        ><label
+                            ><input type="radio" name="q9" value="3" /> Tetrahedral electron geometry, tetrahedral
+                            molecule</label
+                        >
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q10">
+                    <fieldset>
+                        <legend>10. Which central atom has exactly three electron regions?</legend>
+                        <label><input type="radio" name="q10" value="0" /> C in CH₄</label
+                        ><label><input type="radio" name="q10" value="1" /> N in NH₃</label
+                        ><label><input type="radio" name="q10" value="2" /> S in SO₂</label
+                        ><label><input type="radio" name="q10" value="3" /> O in H₂O</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q11">
+                    <fieldset>
+                        <legend>11. What do SO₂ and H₂O have in common?</legend>
+                        <label><input type="radio" name="q11" value="0" /> Both have bent molecular geometry.</label
+                        ><label><input type="radio" name="q11" value="1" /> Both have three electron regions.</label
+                        ><label><input type="radio" name="q11" value="2" /> Both have two central lone pairs.</label
+                        ><label><input type="radio" name="q11" value="3" /> Both have the same bond angle.</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q12">
+                    <fieldset>
+                        <legend>12. Which sequence lists bond angles from largest to smallest?</legend>
+                        <label><input type="radio" name="q12" value="0" /> H₂O, NH₃, CH₄</label
+                        ><label><input type="radio" name="q12" value="1" /> NH₃, CH₄, H₂O</label
+                        ><label><input type="radio" name="q12" value="2" /> CH₄, H₂O, NH₃</label
+                        ><label><input type="radio" name="q12" value="3" /> CH₄, NH₃, H₂O</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q13">
+                    <fieldset>
+                        <legend>13. A molecule has the notation AX₂E. What does E represent?</legend>
+                        <label><input type="radio" name="q13" value="0" /> A third bonded atom</label
+                        ><label><input type="radio" name="q13" value="1" /> One lone pair on A</label
+                        ><label><input type="radio" name="q13" value="2" /> A double bond to X</label
+                        ><label><input type="radio" name="q13" value="3" /> Two lone pairs on X</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q14">
+                    <fieldset>
+                        <legend>
+                            14. A classmate labels NH₃ trigonal planar because nitrogen has three neighbors. What
+                            information changes the prediction?
+                        </legend>
+                        <label><input type="radio" name="q14" value="0" /> The mass of nitrogen</label
+                        ><label><input type="radio" name="q14" value="1" /> The three hydrogen duets</label
+                        ><label><input type="radio" name="q14" value="2" /> The lone pair on nitrogen</label
+                        ><label><input type="radio" name="q14" value="3" /> The number of protons in hydrogen</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="practice" data-quiz="q15">
+                    <fieldset>
+                        <legend>
+                            15. In CH₂O, carbon has two single bonds to H, one double bond to O and no lone pairs.
+                            Predict the geometry at carbon.
+                        </legend>
+                        <label><input type="radio" name="q15" value="0" /> Trigonal planar</label
+                        ><label><input type="radio" name="q15" value="1" /> Tetrahedral</label
+                        ><label><input type="radio" name="q15" value="2" /> Trigonal pyramidal</label
+                        ><label><input type="radio" name="q15" value="3" /> Bent</label>
+                    </fieldset>
+                    <button type="button" data-check>Check answer</button>
+                    <div class="feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>7. Key takeaways</h2>
+                <ul>
+                    <li>Count each bonded neighbor once, then add the lone pairs on the central atom.</li>
+                    <li>Use every region for electron geometry. Use atom positions to name molecular geometry.</li>
+                    <li>
+                        Check for lone pairs before deciding that a three-atom molecule is linear or that three
+                        neighbors form a flat triangle.
+                    </li>
+                </ul>
+                <p class="small">
+                    LearnTrack Chemistry I · Based on ELE 121 Teacher’s Guide #23, “Molecular Geometry Using VSEPR
+                    Theory,” PHINMA Education.
+                </p>
+            </section>
+            <div class="quiz-area">
+                <button class="quiz-button" id="takeQuizBtn" type="button">Take the Lesson Quiz →</button>
+                <p class="notice" id="quizNotice" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+        <script>
+            const practiceAnswers = {
+                q1: {
+                    answer: "1",
+                    explanation:
+                        "Regions of electron density repel one another. Their arrangement tends to reduce this repulsion.",
+                },
+                q2: { answer: "2", explanation: "The middle symbol in H–O–H is oxygen. The two bonds meet there." },
+                q3: {
+                    answer: "0",
+                    explanation:
+                        "Each double bond contains two shared pairs directed toward one O atom. Two oxygen neighbors give two regions.",
+                },
+                q4: {
+                    answer: "3",
+                    explanation:
+                        "For the shape at B, count the three B–F bonding regions and any lone pairs on B. B has none here.",
+                },
+                q5: {
+                    answer: "1",
+                    explanation: "The two regions point in opposite directions, giving a Cl–Be–Cl angle of 180°.",
+                },
+                q6: {
+                    answer: "2",
+                    explanation: "Three equivalent regions in one plane divide a full turn into three angles of 120°.",
+                },
+                q7: {
+                    answer: "0",
+                    explanation:
+                        "The cross shows connectivity. The four bonds actually point toward tetrahedral corners about 109.5° apart.",
+                },
+                q8: {
+                    answer: "3",
+                    explanation:
+                        "Four regions give a tetrahedral electron geometry. The three bonded atoms form a trigonal pyramid with phosphorus at its apex.",
+                },
+                q9: {
+                    answer: "1",
+                    explanation:
+                        "Two O–H bonds and two lone pairs occupy four regions. Only the two H atoms and O define the molecular shape.",
+                },
+                q10: {
+                    answer: "2",
+                    explanation:
+                        "Sulfur in SO₂ has two oxygen neighbors and one lone pair. Each of the other central atoms has four regions.",
+                },
+                q11: {
+                    answer: "0",
+                    explanation:
+                        "Both have two bonded neighbors at an angle. Sulfur has one lone pair and oxygen in water has two.",
+                },
+                q12: {
+                    answer: "3",
+                    explanation:
+                        "The approximate angles are 109.5°, 107° and 104.5°. In this series, lone pairs compress the angles between bonds.",
+                },
+                q13: {
+                    answer: "1",
+                    explanation:
+                        "E represents a lone pair on the central atom. AX₂E has three regions and a bent molecular shape.",
+                },
+                q14: {
+                    answer: "2",
+                    explanation:
+                        "The lone pair adds a fourth region. Nitrogen sits above the plane of the three H atoms.",
+                },
+                q15: {
+                    answer: "0",
+                    explanation:
+                        "Two C–H regions and one C=O region give three regions. All three point toward atoms, so the geometry at C is trigonal planar.",
+                },
+            };
+            document.querySelectorAll("[data-quiz]").forEach((card) => {
+                card.querySelector("[data-check]").addEventListener("click", () => {
+                    const picked = card.querySelector("input:checked");
+                    const box = card.querySelector(".feedback");
+                    box.hidden = false;
+                    if (!picked) {
+                        box.textContent = "Choose an answer first, then check again.";
+                        return;
+                    }
+                    const item = practiceAnswers[card.dataset.quiz];
+                    box.textContent = (picked.value === item.answer ? "Correct. " : "Not quite. ") + item.explanation;
+                });
+            });
+            document.getElementById("takeQuizBtn").addEventListener("click", () => {
+                if (window.parent !== window) {
+                    window.parent.postMessage({ type: "openQuiz", quiz: "chemistry1_chapter6_lesson4_quiz.html" }, "*");
+                } else {
+                    document.getElementById("quizNotice").textContent =
+                        "Open this lesson inside LearnTrack to launch the quiz.";
+                }
+            });
+
+            const el = (id) => document.getElementById(id);
+            const models = [
+                [
+                    "C",
+                    "H",
+                    4,
+                    0,
+                    "AX₄",
+                    "Tetrahedral",
+                    "109.5°",
+                    "Four equivalent bonds point toward the corners of a tetrahedron.",
+                ],
+                [
+                    "N",
+                    "H",
+                    3,
+                    1,
+                    "AX₃E",
+                    "Trigonal pyramidal",
+                    "≈ 107°",
+                    "A lone pair occupies the fourth region above nitrogen.",
+                ],
+                [
+                    "O",
+                    "H",
+                    2,
+                    2,
+                    "AX₂E₂",
+                    "Bent",
+                    "≈ 104.5°",
+                    "Two lone pairs leave two bonding directions in a tetrahedral arrangement.",
+                ],
+                [
+                    "C",
+                    "O",
+                    2,
+                    0,
+                    "AX₂",
+                    "Linear",
+                    "180°",
+                    "Each pair of rods represents one C=O double bond. The two bonding regions point in opposite directions.",
+                ],
+                ["B", "F", 3, 0, "AX₃", "Trigonal planar", "120°", "All four atoms are in the same plane."],
+                [
+                    "S",
+                    "O",
+                    2,
+                    1,
+                    "AX₂E",
+                    "Bent",
+                    "slightly below 120°",
+                    "The two S–O bonds are equivalent. The paired rods follow the expanded-octet Lewis drawing. One lone pair on sulfur makes the molecule bent.",
+                ],
+            ];
+            const rad = Math.PI / 180;
+            function vectors(i) {
+                if (i === 3)
+                    return [
+                        [-1, 0, 0],
+                        [1, 0, 0],
+                    ];
+                if (i === 2 || i === 5) {
+                    const h = ((i === 2 ? 104.5 : 119.5) * rad) / 2,
+                        a = Math.sin(h),
+                        b = Math.cos(h);
+                    return [
+                        [-a, b, 0],
+                        [a, b, 0],
+                        ...(i === 2
+                            ? [
+                                  [0, -0.58, 0.815],
+                                  [0, -0.58, -0.815],
+                              ]
+                            : [[0, -1, 0]]),
+                    ];
+                }
+                if (i === 4)
+                    return [
+                        [0, -1, 0],
+                        [-Math.sqrt(0.75), 0.5, 0],
+                        [Math.sqrt(0.75), 0.5, 0],
+                    ];
+                const y = i === 0 ? 1 / 3 : Math.sqrt((1 + 2 * Math.cos(107 * rad)) / 3),
+                    r = Math.sqrt(1 - y * y);
+                return [0, 120, 240].map((t) => [r * Math.sin(t * rad), y, r * Math.cos(t * rad)]).concat([[0, -1, 0]]);
+            }
+            function render() {
+                const i = Number(el("mol").value),
+                    [A, X, n, k, pattern, shape, angle, why] = models[i];
+                const t = Number(el("turn").value) * rad,
+                    tilt = i < 2 ? -23 * rad : i === 2 ? 21 * rad : i === 3 ? 34 * rad : 0;
+                let spots = vectors(i)
+                    .map(([x, y, z], j) => {
+                        const u = x * Math.cos(t) + z * Math.sin(t),
+                            v = z * Math.cos(t) - x * Math.sin(t);
+                        const depth = v * Math.cos(tilt) + y * Math.sin(tilt),
+                            f = j < n ? 108 : 87;
+                        return {
+                            x: 170 + f * u,
+                            y: 147 + f * (y * Math.cos(tilt) - v * Math.sin(tilt)),
+                            z: depth,
+                            lp: j >= n,
+                        };
+                    })
+                    .filter((p) => !p.lp || el("pairs").checked);
+                spots.push({ x: 170, y: 147, z: 0, center: true });
+                let body = "";
+                for (const p of spots.sort((a, b) => a.z - b.z)) {
+                    const { x, y, z, lp, center } = p;
+                    if (lp) {
+                        body +=
+                            '<g transform="translate(' +
+                            x +
+                            " " +
+                            y +
+                            ')"><ellipse rx="28" ry="20" fill="#ffe19b" stroke="#97620d" stroke-dasharray="4 2"/><circle cx="-6" r="3.8" fill="#774700"/><circle cx="6" r="3.8" fill="#774700"/></g>';
+                        continue;
+                    }
+                    const r = center ? 26 : 20 + z * 3;
+                    if (!center) {
+                        const dx = x - 170,
+                            dy = y - 147,
+                            len = Math.hypot(dx, dy);
+                        const doubleBond = i === 3 || i === 5;
+                        if (len > 26)
+                            for (const offset of doubleBond ? [-6, 6] : [0]) {
+                                const u = dx / len,
+                                    v = dy / len,
+                                    start = Math.sqrt(26 * 26 - offset * offset);
+                                const sx = 170 + u * start - v * offset,
+                                    sy = 147 + v * start + u * offset;
+                                body +=
+                                    '<line x1="' +
+                                    sx +
+                                    '" y1="' +
+                                    sy +
+                                    '" x2="' +
+                                    (x - v * offset) +
+                                    '" y2="' +
+                                    (y + u * offset) +
+                                    '" stroke="#456580" stroke-width="' +
+                                    (doubleBond ? 4.8 : 9 + z * 2) +
+                                    '"/>';
+                            }
+                    }
+                    body +=
+                        '<circle cx="' +
+                        x +
+                        '" cy="' +
+                        y +
+                        '" r="' +
+                        r +
+                        '" fill="' +
+                        (center ? "#136f63" : "#174ea6") +
+                        '" stroke="white" stroke-width="2"/><text x="' +
+                        x +
+                        '" y="' +
+                        (y + 7) +
+                        '" font-size="21" text-anchor="middle" font-weight="bold" fill="white">' +
+                        (center ? A : X) +
+                        "</text>";
+                }
+                el("view").innerHTML =
+                    '<svg viewBox="0 0 340 294" role="img" aria-label="' +
+                    shape +
+                    " model, " +
+                    n +
+                    " " +
+                    X +
+                    " atoms around " +
+                    A +
+                    (i === 3 || i === 5 ? ", two double bonds shown, " : ", ") +
+                    (el("pairs").checked ? k : 0) +
+                    ' lone pairs shown">' +
+                    body +
+                    "</svg>";
+            }
+            function update() {
+                const [A, X, n, k, pattern, shape, angle, why] = models[Number(el("mol").value)];
+                el("shape").textContent = pattern + " · " + shape + " · " + angle;
+                el("counts").textContent =
+                    "Bonding regions · " + n + "   |   Lone pairs · " + k + "   |   Total · " + (n + k);
+                el("explain").textContent = why;
+                el("turn").value = 0;
+                el("pairs").checked = true;
+                render();
+            }
+            el("turn").oninput = render;
+            el("pairs").onchange = render;
+            el("mol").onchange = update;
+            el("restore").onclick = update;
+            update();
+        </script>
+    </body>
+</html>
